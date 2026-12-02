@@ -43,6 +43,8 @@ scripts/
   fetcher.py        RSS/Atom 수집 및 필터링
   builder.py        데일리 리포트 생성 로직
   weekly_builder.py 위클리 리포트 생성 로직
+  gemini_client.py  Gemini API 버전·모델·클라이언트 설정 (단일 관리 지점)
+  smoke_gemini.py   PR CI용 실제 Gemini 호출 스모크 테스트
   seen_links.json   중복 방지용 링크 저장소
 
 src/
@@ -80,6 +82,15 @@ GitHub Actions에 등록 필요:
 |--------|------|
 | `GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/apikey) 발급 |
 
+같은 `GEMINI_API_KEY`를 **Settings → Secrets and variables → Dependabot**에도 등록해야 합니다. Dependabot PR의 CI는 Actions 시크릿 대신 Dependabot 시크릿을 읽으며, 키가 없으면 Gemini 스모크 테스트가 실패해 자동 머지되지 않습니다.
+
+선택 변수 `GEMINI_MODEL_NAMES`(쉼표 구분, 뒤쪽은 400/404 시 폴백)로 모델을 바꿀 수 있습니다. 기본값과 API 버전(`v1beta`)은 `scripts/gemini_client.py`에서 관리합니다.
+
+## 의존성 관리
+
+- Python 의존성은 `scripts/requirements.in`에 직접 의존성만 적고, `pip-compile`로 고정한 `scripts/requirements.txt`를 CI가 설치합니다. 수정 후 `cd scripts && pip-compile requirements.in`으로 다시 생성하세요.
+- 업그레이드는 Dependabot이 매주 월요일 PR로 올립니다. 모든 PR은 CI(단위 테스트·사이트 빌드·실제 Gemini 스모크 테스트)를 통과해야 하며, Dependabot PR은 셋 다 통과한 경우에만 자동 머지됩니다.
+
 ## 기술 스택
 
 - **Python**: feedparser, google-genai
@@ -105,7 +116,7 @@ node --experimental-strip-types --test tests/discovery.test.ts
 npm run build
 ```
 
-Python 테스트 실행에는 개발 환경에 `pytest`가 필요합니다. 테스트는 실제 Gemini API를 호출하지 않습니다.
+Python 테스트 실행에는 개발 환경에 `pytest`가 필요합니다. 테스트는 실제 Gemini API를 호출하지 않습니다. 실제 호출 확인은 `GEMINI_API_KEY`를 설정하고 `python scripts/smoke_gemini.py`로 합니다(PR CI에서 자동 실행).
 
 ## 프롬프트 편집 기준
 
