@@ -220,7 +220,7 @@ def generate_quality_report(items, kind='daily', report_date=None, client=None, 
         key = os.getenv('GEMINI_API_KEY')
         if not key:
             raise ValueError('GEMINI_API_KEY is not set')
-        client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=180000))
+        client = genai.Client(api_key=key, http_options=types.HttpOptions(api_version='v1beta', timeout=180000))
     packet = source_packet(items)
     sources = json.dumps(packet, ensure_ascii=False)
     trace = trace_out if trace_out is not None else []

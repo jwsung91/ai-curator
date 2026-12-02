@@ -38,7 +38,7 @@ def main():
     items = weekly_builder._build_global_items(days)
     cases.append(('weekly-2026-W39', 'weekly', None, items, old_weekly.build_weekly_prompt(days, items)))
     model = os.getenv('GEMINI_MODEL_NAMES', 'gemini-flash-latest').split(',')[0].strip()
-    client = genai.Client(api_key=os.environ['GEMINI_API_KEY'], http_options=types.HttpOptions(timeout=180000))
+    client = genai.Client(api_key=os.environ['GEMINI_API_KEY'], http_options=types.HttpOptions(api_version='v1beta', timeout=180000))
     manifest = {'baseline': BASELINE, 'candidate': subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip(),
                 'modelRequested': model, 'startedAt': datetime.now(timezone.utc).isoformat(), 'results': []}
     for name, kind, date, items, before_prompt in cases:

@@ -73,7 +73,7 @@ def main():
     api_key = os.getenv('GEMINI_API_KEY')
     if not api_key:
         raise SystemExit('GEMINI_API_KEY is required')
-    client = genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=180000))
+    client = genai.Client(api_key=api_key, http_options=types.HttpOptions(api_version='v1beta', timeout=180000))
     for case_index, (name, inputs, prompts) in enumerate(cases):
         # Alternate variant order to reduce systematic order effects.
         order = ['before', 'after'] if case_index % 2 == 0 else ['after', 'before']
