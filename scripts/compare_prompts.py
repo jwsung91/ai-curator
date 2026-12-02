@@ -9,10 +9,10 @@ import time
 import types as module_types
 from datetime import datetime, timezone
 
-from google import genai
 from google.genai import types
 from dotenv import load_dotenv
 import builder
+from gemini_client import make_client, model_names
 import weekly_builder
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,7 +54,7 @@ def main():
         'baseline': args.baseline,
         'candidate': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
         'startedAt': datetime.now(timezone.utc).isoformat(),
-        'modelRequested': os.getenv('GEMINI_MODEL_NAMES', 'gemini-flash-latest').split(',')[0].strip(),
+        'modelRequested': model_names()[0],
         'config': {'response_mime_type': 'application/json', 'temperature': 0.2},
         'runsPerVariant': 1,
         'results': [],
@@ -73,7 +73,7 @@ def main():
     api_key = os.getenv('GEMINI_API_KEY')
     if not api_key:
         raise SystemExit('GEMINI_API_KEY is required')
-    client = genai.Client(api_key=api_key, http_options=types.HttpOptions(api_version='v1beta', timeout=180000))
+    client = make_client(api_key)
     for case_index, (name, inputs, prompts) in enumerate(cases):
         # Alternate variant order to reduce systematic order effects.
         order = ['before', 'after'] if case_index % 2 == 0 else ['after', 'before']

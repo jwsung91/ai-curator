@@ -1,0 +1,68 @@
+name: CI
+
+# Every PR (including Dependabot's) must pass unit tests, the site build and a live
+# Gemini smoke test before it can merge. Dependabot PRs are merged only after all three.
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: npm ci
+      - run: pip install -r scripts/requirements.txt pytest
+      - name: Python tests
+        run: python -m pytest -q tests/test_pipeline.py
+      - name: Frontend tests
+        run: node --experimental-strip-types --test tests/discovery.test.ts
+      - name: Build site
+        run: npm run build
+
+  gemini-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r scripts/requirements.txt
+      - name: Live Gemini request with the pipeline's client settings
+        run: python scripts/smoke_gemini.py
+        env:
+          # Dependabot-triggered runs read Dependabot secrets, not Actions secrets.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+  dependabot-merge:
+    needs: [test, gemini-smoke]
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Approve and merge
+        run: |
+          gh pr review --approve "$PR_URL"
+          gh pr merge --merge "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

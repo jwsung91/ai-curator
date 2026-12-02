@@ -1,14 +1,13 @@
 """Evaluate the quality-first pipeline with fixed regression data and a new daily case."""
 import json
-import os
 from pathlib import Path
 import sys
 from datetime import datetime, timezone
 import subprocess
 
-from google import genai
 from google.genai import types
 from compare_prompts import baseline_module
+from gemini_client import make_client, model_names
 from article_fetcher import enrich_items
 from quality_pipeline import generate_quality_report
 import weekly_builder
@@ -37,8 +36,8 @@ def main():
     days = weekly_builder.read_week_data(weekly_builder.get_week_dates(datetime(2026, 9, 26)))
     items = weekly_builder._build_global_items(days)
     cases.append(('weekly-2026-W39', 'weekly', None, items, old_weekly.build_weekly_prompt(days, items)))
-    model = os.getenv('GEMINI_MODEL_NAMES', 'gemini-flash-latest').split(',')[0].strip()
-    client = genai.Client(api_key=os.environ['GEMINI_API_KEY'], http_options=types.HttpOptions(api_version='v1beta', timeout=180000))
+    model = model_names()[0]
+    client = make_client()
     manifest = {'baseline': BASELINE, 'candidate': subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip(),
                 'modelRequested': model, 'startedAt': datetime.now(timezone.utc).isoformat(), 'results': []}
     for name, kind, date, items, before_prompt in cases:
