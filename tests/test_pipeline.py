@@ -764,7 +764,7 @@ def test_quality_pipeline_runs_three_stages_and_saves_review_changes(monkeypatch
     client = types.SimpleNamespace(models=types.SimpleNamespace(generate_content=generate))
     result = quality.generate_quality_report(items, client=client)
     assert len(calls) == 3
-    assert all(call['model'] == 'gemini-flash-latest' for call in calls)
+    assert all(call['model'] == 'gemini-3.8-flash' for call in calls)
     assert '2026-09-21' not in calls[0]['contents']
     assert '2026-09-21' not in calls[2]['contents']
     assert result['section_devtools'] == revised['section_devtools']

@@ -1,13 +1,11 @@
 """Evidence planning, drafting, and a separate grounded editorial review."""
 import json
 import hashlib
-import os
 import re
 import time
 from datetime import datetime, timezone
 
-from google import genai
-from google.genai import types
+from gemini_client import json_config, make_client, model_names
 from prompt_policy import ROLE, GROUNDING, SECTIONS, STYLE
 from source_utils import clean_summary, release_metadata
 
@@ -166,9 +164,7 @@ def _generate(client, models, prompt, schema=None):
     last_error = None
     for model in models:
         try:
-            return client.models.generate_content(model=model, contents=prompt,
-                config=types.GenerateContentConfig(response_mime_type='application/json', temperature=0.2,
-                                                   **({'response_json_schema': schema} if schema else {}))), model
+            return client.models.generate_content(model=model, contents=prompt, config=json_config(schema)), model
         except Exception as error:
             if getattr(error, 'code', None) not in (400, 404):
                 raise
@@ -213,14 +209,9 @@ def generate_quality_report(items, kind='daily', report_date=None, client=None, 
         raise ValueError('unknown report kind')
     if not items:
         raise ValueError('no source items')
-    model = [model] if model else [name.strip() for name in os.getenv('GEMINI_MODEL_NAMES', 'gemini-flash-latest').split(',') if name.strip()]
-    if not model:
-        raise ValueError('GEMINI_MODEL_NAMES contains no valid model names')
+    model = [model] if model else model_names()
     if client is None:
-        key = os.getenv('GEMINI_API_KEY')
-        if not key:
-            raise ValueError('GEMINI_API_KEY is not set')
-        client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=180000))
+        client = make_client()
     packet = source_packet(items)
     sources = json.dumps(packet, ensure_ascii=False)
     trace = trace_out if trace_out is not None else []
