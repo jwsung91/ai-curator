@@ -2,5 +2,5 @@
 #   cd scripts && pip-compile requirements.in
 # CI installs only the pinned requirements.txt.
 feedparser
-google-genai>=3.0,<4
+google-genai>=3.7.0,<4
 python-dotenv
