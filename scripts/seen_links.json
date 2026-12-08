@@ -1,24 +1,4 @@
 {
-  "2026-10-21": [
-    "https://discourse.openrobotics.org/t/help-us-make-image-transport-and-point-cloud-transport-better-for-makoa/58979",
-    "https://discourse.openrobotics.org/t/roscon-turkiye-2026/58981",
-    "https://discourse.openrobotics.org/t/amazon-robotics-open-positions/58967",
-    "https://discourse.openrobotics.org/t/gazebo-pmc-meeting-minutes-2026-10-19/58995",
-    "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-october-06-2026/58974",
-    "https://github.com/gazebosim/gz-sim/releases/tag/gz-sim11_11.0.0-pre3",
-    "https://openai.com/index/ted-taylor-restaurant",
-    "https://openai.com/index/openai-to-acquire-orchestra-bio",
-    "https://simonwillison.net/2026/Oct/20/battledrones/",
-    "https://simonwillison.net/2026/Oct/19/my-obituary-for-programming/",
-    "https://github.com/deepseek-ai/DeepInfer",
-    "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
-    "https://peec.ai/blog/publish-stats-get-cited-the-tactic-that-put-my-data-all-over-the-web",
-    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.17.0",
-    "https://github.com/BerriAI/litellm/releases/tag/v1.106.1",
-    "https://www.therobotreport.com/reservoir-launches-new-agricultural-robotics-incubator-for-washington-growers/",
-    "https://www.therobotreport.com/robobusiness-rebrands-as-robotics-summit-expo-west/",
-    "https://www.therobotreport.com/2027-trr50-robotics-innovation-awards-open-nominations/"
-  ],
   "2026-10-22": [
     "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-10-12/59003",
     "https://discourse.openrobotics.org/t/beyond-callback-scheduling-choosing-where-computation-executes-in-ros-2-with-c-26/59021",
@@ -296,5 +276,25 @@
     "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
     "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
     "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+  ],
+  "2026-12-08": [
+    "https://discourse.openrobotics.org/t/ros-2-logging-subsystem-redesign-requirements-ready-for-feedback/60666",
+    "https://discourse.openrobotics.org/t/what-torque-and-price-would-make-you-switch-actuators-75-nm-us-built-cycloidal-design-stage/60677",
+    "https://discourse.openrobotics.org/t/multimodal-uw-dataset-and-ros2-synchronization/60672",
+    "https://discourse.openrobotics.org/t/pre-commit-joint-feasibility-in-multi-fleet-scheduling-catching-window-collisions-while-aggregate-capacity-looks-green/60680",
+    "https://discourse.openrobotics.org/t/navrl-vs-openrmf-for-fleets/60704",
+    "https://github.com/ros2/rosbag2/releases/tag/0.33.5",
+    "https://github.com/ros2/rclpy/releases/tag/10.0.12",
+    "https://simonwillison.net/2026/Dec/7/llm/",
+    "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+    "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "https://getfrostbyte.dev/?via=hn",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.112.3",
+    "https://spectrum.ieee.org/robot-sounds",
+    "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+    "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
   ]
 }
