@@ -1,24 +1,4 @@
 {
-  "2026-10-22": [
-    "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-10-12/59003",
-    "https://discourse.openrobotics.org/t/beyond-callback-scheduling-choosing-where-computation-executes-in-ros-2-with-c-26/59021",
-    "https://discourse.openrobotics.org/t/ros-developer-studio-a-browser-based-workspace-for-ros-2-inspection-and-bag-analysis/59023",
-    "https://discourse.openrobotics.org/t/founding-robotics-engineer-subsea-autonomy/59020",
-    "https://discourse.openrobotics.org/t/webots-demo-8-supervisory-gate-multi-fault-lifecycle-watchdog-hardening-qerra-v2-classical/59014",
-    "https://openai.com/index/att-legal",
-    "https://openai.com/index/broad-access-through-consistent-standards",
-    "https://openai.com/index/openai-models-google-cloud",
-    "https://safedep.io/litellm-pypi-compromise-credential-stealer-backdoor/",
-    "https://claude.com/product/claude-duet",
-    "https://openai.com/index/openai-models-google-cloud/",
-    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.1.0",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.8",
-    "https://github.com/BerriAI/litellm/releases/tag/v1.106.2",
-    "https://www.therobotreport.com/agco-to-deploy-agility-digit-humanoid-in-kansas-factory/",
-    "https://www.therobotreport.com/a-guide-to-day-2-of-robobusiness-2026/",
-    "https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync/",
-    "https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure/"
-  ],
   "2026-10-23": [
     "https://discourse.openrobotics.org/t/recordings-now-available-for-roscon-global-2026-in-toronto/59071",
     "https://discourse.openrobotics.org/t/how-to-get-a-review-on-joystick-drivers/59049",
@@ -296,5 +276,26 @@
     "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
     "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
     "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+  ],
+  "2026-12-09": [
+    "https://discourse.openrobotics.org/t/rover-an-indoor-object-search-robot-on-ros-2-humble-with-the-safety-veto-kept-outside-ros-now-driving-itself-in-a-real-home/60742",
+    "https://discourse.openrobotics.org/t/ros2-openvino-toolkit-2026-5-openvino-inference-pipelines-for-ros-2-humble-jazzy-and-lyrical-on-intel-cpu-gpu-and-npu/60730",
+    "https://discourse.openrobotics.org/t/sbom-generation-for-ros-2-packages-existing-initiatives-and-collaboration-opportunities/60731",
+    "https://discourse.openrobotics.org/t/ros2gen-automatic-cmakelists-txt-package-xml-and-setup-py-for-ros-2/60707",
+    "https://github.com/ros2/launch/releases/tag/3.9.10",
+    "https://openai.com/index/vulnerability-response-with-ai",
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "https://openai.com/index/millennium-expands-openai-access",
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "https://simonwillison.net/2026/Dec/8/earshot/",
+    "https://simonwillison.net/2026/Dec/8/anthropic/",
+    "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.113.0",
+    "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+    "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+    "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
   ]
 }
