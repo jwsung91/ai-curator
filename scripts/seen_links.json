@@ -1,18 +1,4 @@
 {
-  "2026-10-23": [
-    "https://discourse.openrobotics.org/t/recordings-now-available-for-roscon-global-2026-in-toronto/59071",
-    "https://discourse.openrobotics.org/t/how-to-get-a-review-on-joystick-drivers/59049",
-    "https://discourse.openrobotics.org/t/conduit-3-sneak-peek-drive-robots-and-move-arms-from-your-iphone/59063",
-    "https://discourse.openrobotics.org/t/october-cwg-meeting-deep-venture-and-resq-rov-from-cots-to-capability/59056",
-    "https://openai.com/index/decisions-api",
-    "https://openai.com/index/uber-chatgpt-work-rollout",
-    "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-    "https://simonwillison.net/2026/Oct/22/donating-agent-skills/",
-    "https://simonwillison.net/2026/Oct/22/armin-ronacher/",
-    "https://www.therobotreport.com/dream-labs-raises-90m-and-launches-dream-api/",
-    "https://blogs.nvidia.com/blog/european-financial-services-organizations-open-models-proprietary-intelligence/",
-    "https://blogs.nvidia.com/blog/cosmos-open-train-evaluate-deploy-world-models/"
-  ],
   "2026-10-26": [
     "https://discourse.openrobotics.org/t/roscon-china-2026-a-tremendous-success-for-the-ros-community/59154",
     "https://discourse.openrobotics.org/t/radar-plugin-for-gazebo/59153",
@@ -297,5 +283,27 @@
     "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
     "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
     "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+  ],
+  "2026-12-10": [
+    "https://discourse.openrobotics.org/t/running-the-universal-robots-ros-2-driver-on-the-camera-oak-4-lite-tof-on-a-ur7e-wrist/60761",
+    "https://discourse.openrobotics.org/t/open-robotics-joins-the-space-grade-linux-foundation/60782",
+    "https://discourse.openrobotics.org/t/arm-planning-is-not-magic-a-free-interactive-open-source-course-on-robot-arm-motion-planning/60783",
+    "https://discourse.openrobotics.org/t/software-engineering-roles-machina-san-francisco-ca-on-site/60774",
+    "https://discourse.openrobotics.org/t/external-spatial-authorization-for-multi-fleet-interoperability/60778",
+    "https://github.com/ros2/rclcpp/releases/tag/33.2.2",
+    "https://github.com/ros2/rmw_cyclonedds/releases/tag/4.1.7",
+    "https://github.com/ros2/launch/releases/tag/3.11.0",
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+    "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.112.4",
+    "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+    "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+    "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/"
   ]
 }
