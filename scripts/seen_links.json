@@ -1,26 +1,4 @@
 {
-  "2026-10-26": [
-    "https://discourse.openrobotics.org/t/roscon-china-2026-a-tremendous-success-for-the-ros-community/59154",
-    "https://discourse.openrobotics.org/t/radar-plugin-for-gazebo/59153",
-    "https://discourse.openrobotics.org/t/robotheca-an-open-catalogue-of-475-buildable-open-source-robots-with-ros-2-support-urdfs-and-licences-checked/59166",
-    "https://discourse.openrobotics.org/t/can-a-social-reflex-stop-a-robot-but-never-restart-it-testing-a-dual-dwell-safety-gate-webots/59167",
-    "https://github.com/ros2/launch/releases/tag/3.10.3",
-    "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-    "https://openai.com/index/securing-our-frontier-model-training-environment",
-    "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-    "https://simonwillison.net/2026/Oct/24/battledrones/",
-    "https://simonwillison.net/2026/Oct/23/quick-study-painter/",
-    "https://simonwillison.net/2026/Oct/23/kimi-k31-pro/",
-    "https://lynchlab.net/llm-skin-cancer",
-    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.3.0",
-    "https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.11",
-    "https://github.com/BerriAI/litellm/releases/tag/v1.106.4",
-    "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
-    "https://www.therobotreport.com/teradyne-robotics-partners-sereact-scale-physical-ai-retail-logistics/",
-    "https://www.therobotreport.com/eka-robotics-raises-150m-scale-vision-force-action-model-robots/",
-    "https://www.therobotreport.com/webinar-discuss-how-fcc-robotics-ruling-affects-automation-buyers/"
-  ],
   "2026-10-27": [
     "https://discourse.openrobotics.org/t/new-project-lead-for-ros-pmc/59192",
     "https://discourse.openrobotics.org/t/robostack-moved-to-a-monorepo/59196",
@@ -305,5 +283,28 @@
     "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
     "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
     "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/"
+  ],
+  "2026-12-11": [
+    "https://discourse.openrobotics.org/t/tag-of-flag-an-open-source-robotics-game-proposal/60808",
+    "https://discourse.openrobotics.org/t/prebuilt-ros-2-humble-jazzy-and-kilted-for-macos-apple-silicon-via-homebrew-new-release/60803",
+    "https://discourse.openrobotics.org/t/opencv-5-gui-with-industrial-integrations/60801",
+    "https://discourse.openrobotics.org/t/community-meeting-69-january-4-2027-4pm-utc/60804",
+    "https://github.com/ros2/rosbag2/releases/tag/0.36.0",
+    "https://openai.com/index/investing-in-san-francisco-housing",
+    "https://openai.com/index/honoring-human-rights-defenders",
+    "https://openai.com/policies/au-privacy-information",
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "https://twitter.com/echinaceous/status/2130878499208724658",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
+    "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.108.30",
+    "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+    "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+    "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/"
   ]
 }
