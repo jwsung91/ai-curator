@@ -1,26 +1,4 @@
 {
-  "2026-10-28": [
-    "https://discourse.openrobotics.org/t/luxonis-new-silver-osra-member-and-a-new-product-release-that-you-can-win/59245",
-    "https://discourse.openrobotics.org/t/drone-companion-controller-prototype-arduino-mega-ina219-payload-release-looking-for-feedback/59242",
-    "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-october-20-2026/59241",
-    "https://discourse.openrobotics.org/t/new-course-agentic-robotics-with-ros-2-from-ai-agents-to-vla-models-code-on-github/59239",
-    "https://discourse.openrobotics.org/t/ros2-driver-for-blueprint-subsea-oculus-m3000d/59261",
-    "https://openai.com/index/retell-ai",
-    "https://openai.com/index/oracle-apps-in-chatgpt",
-    "https://openai.com/index/check-point-daybreak",
-    "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-    "https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge/",
-    "https://simonwillison.net/2026/Oct/26/gpt-61-terra/",
-    "https://simonwillison.net/2026/Oct/26/webframe-evaluation/",
-    "https://www.brangus.io/survival-llm",
-    "https://www.anthropic.com/research/early-progress-drug-development",
-    "https://www.anthropic.com/news/expanding-partnership-gsa",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.12",
-    "https://github.com/BerriAI/litellm/releases/tag/v1.106.5",
-    "https://www.therobotreport.com/anybotics-begins-delivering-anymal-x-legged-robot-explosive-atmospheres/",
-    "https://www.therobotreport.com/embotech-bmw-move-1m-vehicles-automated-driving-technology/",
-    "https://www.therobotreport.com/xpanner-launches-new-autonomous-pile-driver-solar-farm-contruction/"
-  ],
   "2026-10-29": [
     "https://discourse.openrobotics.org/t/kuka-sw-ai-open-positions/59282",
     "https://discourse.openrobotics.org/t/gpt-6-astra-meets-the-real-world/59268",
@@ -309,5 +287,24 @@
     "https://github.com/BerriAI/litellm/releases/tag/v1.113.4",
     "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
     "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/"
+  ],
+  "2026-12-16": [
+    "https://discourse.openrobotics.org/t/preparing-for-lyrical-patch-release-2026-12-17/60970",
+    "https://discourse.openrobotics.org/t/internship-gnc-engineer-rover-drone-for-contact-ndt-inspection-outrevol-merignac-france/60959",
+    "https://discourse.openrobotics.org/t/flight-autonomy-engineer-stratospheric-autonomous-aircraft/60957",
+    "https://discourse.openrobotics.org/t/mid-level-embedded-systems-robotics-engineer-c-linux-tracftech-sao-paulo-brazil-on-site/60972",
+    "https://discourse.openrobotics.org/t/moveit-community-meeting-december-16th-2026/60980",
+    "https://openai.com/index/enterprise-ai-in-2027",
+    "https://openai.com/index/norad-tracks-santa-2026",
+    "https://openai.com/index/meet-skydive",
+    "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "https://api-docs.deepseek.com/zh-cn/updates/",
+    "https://gemini.google/overview/agent/",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.113.5",
+    "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo"
   ]
 }
