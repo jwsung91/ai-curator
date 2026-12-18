@@ -1,24 +1,4 @@
 {
-  "2026-10-30": [
-    "https://discourse.openrobotics.org/t/dedicated-meeting-to-discuss-rep-0157-wednesday-4-november-2026/59331",
-    "https://discourse.openrobotics.org/t/fosdem-2027-robotics-simulation-devroom-3rd-edition/59333",
-    "https://discourse.openrobotics.org/t/string-command-and-state-interfaces-in-ros2-control/59304",
-    "https://discourse.openrobotics.org/t/ros-deliberation-community-group-meeting-november-2-2026/59323",
-    "https://discourse.openrobotics.org/t/community-meeting-how-otto-by-rockwell-automation-uses-gazebo/59334",
-    "https://openai.com/index/updated-model-spec",
-    "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-    "https://openai.com/index/ropes-gray-ai-diligence",
-    "https://simonwillison.net/2026/Oct/29/api-credits/",
-    "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/",
-    "https://simonwillison.net/2026/Oct/29/ben-hylak/",
-    "https://martinfowler.com/bliki/LLM-Voice.html",
-    "https://divergencelabs.com/publications/ige-preprint.pdf",
-    "https://fig.blue/posts/duet-is-the-future/",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.13",
-    "https://www.therobotreport.com/white-house-makes-section-232-determination-regarding-foreign-made-robots/",
-    "https://www.therobotreport.com/2026-robotics-handbook-looks-at-humanoids/",
-    "https://www.therobotreport.com/agibot-introduces-worken-measure-robot-productivity-innovation-day-2026/"
-  ],
   "2026-11-02": [
     "https://discourse.openrobotics.org/t/livox-gz-sim-livox-mid-360-and-hap-simulation-for-gazebo-harmonic/59418",
     "https://discourse.openrobotics.org/t/a-small-deterministic-gate-between-the-planner-and-the-wheels-ros-2-jazzy-node-simulation-and-ci-only/59400",
@@ -313,5 +293,18 @@
     "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
     "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
     "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/"
+  ],
+  "2026-12-18": [
+    "https://discourse.openrobotics.org/t/open-hardware-micro-lio-a-compact-rpi-cam-sized-3d-tof-lidar-imu-module-vl53l9cx-lsm6dsv16x-with-ros-2-driver/61107",
+    "https://discourse.openrobotics.org/t/canceled-apac-friendly-gazebo-contributors-meeting-dec-25-2026/61117",
+    "https://discourse.openrobotics.org/t/saidao-a-free-test-bench-for-robots-using-the-hospital-controller-ros-2-jazzy/61111",
+    "https://openai.com/index/global-post-election-report",
+    "https://openai.com/business/customer-stories/perfectted",
+    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+    "https://www.anthropic.com/conjectures",
+    "https://lukstei.com/dsh-plugins/",
+    "https://news.ycombinator.com/item?id=50933107",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.113.6"
   ]
 }
