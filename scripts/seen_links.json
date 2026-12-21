@@ -1,25 +1,4 @@
 {
-  "2026-11-02": [
-    "https://discourse.openrobotics.org/t/livox-gz-sim-livox-mid-360-and-hap-simulation-for-gazebo-harmonic/59418",
-    "https://discourse.openrobotics.org/t/a-small-deterministic-gate-between-the-planner-and-the-wheels-ros-2-jazzy-node-simulation-and-ci-only/59400",
-    "https://discourse.openrobotics.org/t/how-did-you-like-the-wordly-service-at-roscon-global/59408",
-    "https://discourse.openrobotics.org/t/open-source-dds-autodiag-v0-1-0-ros-2-dds-diagnostics-with-ai-assisted-troubleshooting/59419",
-    "https://github.com/ros2/rclcpp/releases/tag/33.2.0",
-    "https://openai.com/index/helping-websites-express-ai-training-preferences",
-    "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-    "https://openai.com/index/fair-use-benefits-everyone",
-    "https://simonwillison.net/2026/Nov/1/kyle-kingsbury/",
-    "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/",
-    "https://simonwillison.net/2026/Oct/31/datasette-llm/",
-    "https://simonwillison.net/2026/Oct/30/nesformer/",
-    "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
-    "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
-    "https://www.therobotreport.com/28-zero-day-findings-in-less-than-two-days-what-ai-speed-discovery-means-for-robotics/",
-    "https://www.therobotreport.com/why-physical-ai-next-lucrative-frontier/",
-    "https://www.therobotreport.com/solving-the-interconnect-challenge-in-modern-robotics-how-3m-is-engineering-for-motion-density-and-uptime/",
-    "https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals/",
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
-  ],
   "2026-11-03": [
     "https://discourse.openrobotics.org/t/intrinsic-core-released-open-source-ros-compatible-real-time-control-motion-planning-and-more/59457",
     "https://discourse.openrobotics.org/t/data-collection-framework-update-to-lyrical-jazzy-and-rolling/59439",
@@ -306,5 +285,25 @@
     "https://lukstei.com/dsh-plugins/",
     "https://news.ycombinator.com/item?id=50933107",
     "https://github.com/BerriAI/litellm/releases/tag/v1.113.6"
+  ],
+  "2026-12-21": [
+    "https://discourse.openrobotics.org/t/preparing-for-jazzy-sync-2026-12-21/61271",
+    "https://discourse.openrobotics.org/t/robotics-autonomy-contractor-for-hire-gnss-denied-navigation-slam-state-estimation-planning/61272",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "https://github.com/LEXUGE/robotic",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+    "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.114.2",
+    "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+    "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+    "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/"
   ]
 }
