@@ -43,7 +43,9 @@ scripts/
   fetcher.py        RSS/Atom 수집 및 필터링
   builder.py        데일리 리포트 생성 로직
   weekly_builder.py 위클리 리포트 생성 로직
+  llm_client.py     모델 제공자 선택 (AI_PROVIDER=gemini 기본, claude)
   gemini_client.py  Gemini API 버전·모델·클라이언트 설정 (단일 관리 지점)
+  claude_client.py  Claude(Anthropic API) 모델·effort·클라이언트 설정
   smoke_gemini.py   PR CI용 실제 Gemini 호출 스모크 테스트
   seen_links.json   중복 방지용 링크 저장소
 
@@ -85,6 +87,19 @@ GitHub Actions에 등록 필요:
 같은 `GEMINI_API_KEY`를 **Settings → Secrets and variables → Dependabot**에도 등록해야 합니다. Dependabot PR의 CI는 Actions 시크릿 대신 Dependabot 시크릿을 읽으며, 키가 없으면 Gemini 스모크 테스트가 실패해 자동 머지되지 않습니다.
 
 선택 변수 `GEMINI_MODEL_NAMES`(쉼표 구분, 뒤쪽은 400/404 시 폴백)로 모델을 바꿀 수 있습니다. 기본값과 API 버전(`v1beta`)은 `scripts/gemini_client.py`에서 관리합니다.
+
+### Claude로 실행하기
+
+리포트 생성(데일리·위클리)은 Gemini 대신 Claude(Anthropic API)로도 돌릴 수 있습니다.
+
+| 이름 | 종류 | 설명 |
+|------|------|------|
+| `AI_PROVIDER` | Variable | `claude`로 두면 Claude 사용. 비우거나 `gemini`면 기존대로 Gemini |
+| `ANTHROPIC_API_KEY` | Secret | [Claude Console](https://platform.claude.com/)에서 발급한 API 키 |
+| `CLAUDE_MODEL_NAMES` | Variable (선택) | 쉼표 구분, 뒤쪽은 400/404 시 폴백. 기본 `claude-opus-5-6` |
+| `CLAUDE_EFFORT` | Variable (선택) | `low`·`medium`·`high`·`xhigh`·`max`. 기본 `medium` |
+
+기본 모델 `claude-opus-5-6`은 조직의 데이터 보존 설정이 30일 보존이어야 쓸 수 있습니다(영구 미보존(ZDR) 조직이면 `CLAUDE_MODEL_NAMES`를 `claude-opus-5-5`로). 비용을 줄이려면 `claude-sonnet-5-6`이나 `claude-haiku-5-5`로 바꿀 수 있습니다. 안전 분류기가 요청을 거절하면 API가 분류에 맞는 다른 모델로 자동 재시도합니다(`fallbacks: "default"`). 로컬에서는 `export AI_PROVIDER=claude ANTHROPIC_API_KEY=...` 후 같은 명령으로 실행합니다. 프롬프트 비교(`compare_prompts.py`, `evaluate_quality.py`)와 PR 스모크 테스트는 계속 Gemini를 씁니다.
 
 ## 의존성 관리
 

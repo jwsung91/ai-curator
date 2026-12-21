@@ -5,7 +5,7 @@ import re
 import time
 from datetime import datetime, timezone
 
-from gemini_client import json_config, make_client, model_names
+from llm_client import json_config, make_client, model_names
 from prompt_policy import ROLE, GROUNDING, SECTIONS, STYLE
 from source_utils import clean_summary, release_metadata
 

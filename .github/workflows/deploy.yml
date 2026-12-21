@@ -98,6 +98,11 @@ jobs:
         run: npm run generate
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Repository variable AI_PROVIDER=claude switches the pipeline to the Anthropic API.
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL_NAMES: ${{ vars.CLAUDE_MODEL_NAMES }}
+          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
 
       - name: Run Weekly Pipeline
         id: weekly
@@ -105,6 +110,11 @@ jobs:
         run: npm run generate:weekly
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Repository variable AI_PROVIDER=claude switches the pipeline to the Anthropic API.
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL_NAMES: ${{ vars.CLAUDE_MODEL_NAMES }}
+          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
           
       - name: Commit and Push generated files
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
