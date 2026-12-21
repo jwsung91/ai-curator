@@ -115,28 +115,29 @@ jobs:
           file_pattern: "reports/daily reports/weekly scripts/seen_links.json"
 
       - name: Notify Issue (Daily)
-        if: steps.daily.outcome == 'success'
+        if: steps.daily.outputs.published != ''
         env:
+          REPORT_DATE: ${{ steps.daily.outputs.published }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          REPORT_DATE=$(TZ='Asia/Seoul' date +'%Y-%m-%d')
           BODY=$(printf '### 🗞️ 데일리 리포트 — %s\n\n🔗 [리포트 바로가기](https://jwsung91.github.io/ai-curator/curation/%s/)' "${REPORT_DATE}" "${REPORT_DATE}")
           gh issue comment 14 --repo ${{ github.repository }} --body "${BODY}"
 
       - name: Notify Issue (Weekly)
-        if: steps.weekly.outcome == 'success'
+        if: steps.weekly.outputs.published != ''
         env:
+          WEEK_LABEL: ${{ steps.weekly.outputs.published }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          WEEK_LABEL=$(TZ='Asia/Seoul' date +'%G-W%V')
           WEEK_ID=$(echo "$WEEK_LABEL" | tr '[:upper:]' '[:lower:]')
           BODY=$(printf '### 📚 위클리 리포트 — %s\n\n🔗 [리포트 바로가기](https://jwsung91.github.io/ai-curator/weekly/%s/)' "${WEEK_LABEL}" "${WEEK_ID}")
           gh issue comment 14 --repo ${{ github.repository }} --body "${BODY}"
 
       - name: Generate Job Summary (Daily)
-        if: always() && steps.daily.outcome == 'success'
+        if: always() && steps.daily.outputs.published != ''
+        env:
+          REPORT_DATE: ${{ steps.daily.outputs.published }}
         run: |
-          REPORT_DATE=$(TZ='Asia/Seoul' date +'%Y-%m-%d')
           PUBLISHED_AT=$(TZ='Asia/Seoul' date +'%Y-%m-%d %H:%M KST')
           echo "### 🗞️ AI Curator: Daily Report Ready" >> $GITHUB_STEP_SUMMARY
           echo "로보틱스/AI 기술 소식이 KST 06:00에 발행되었습니다." >> $GITHUB_STEP_SUMMARY
@@ -146,9 +147,10 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
 
       - name: Generate Job Summary (Weekly)
-        if: always() && steps.weekly.outcome == 'success'
+        if: always() && steps.weekly.outputs.published != ''
+        env:
+          WEEK_LABEL: ${{ steps.weekly.outputs.published }}
         run: |
-          WEEK_LABEL=$(TZ='Asia/Seoul' date +'%G-W%V')
           WEEK_ID=$(echo "$WEEK_LABEL" | tr '[:upper:]' '[:lower:]')
           echo "### 📚 AI Curator: Weekly Report Ready" >> $GITHUB_STEP_SUMMARY
           echo "월~금 리포트를 모은 위클리 리포트가 토요일 KST 09:00에 발행되었습니다." >> $GITHUB_STEP_SUMMARY

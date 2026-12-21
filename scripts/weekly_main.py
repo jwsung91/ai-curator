@@ -6,6 +6,7 @@ from dotenv import load_dotenv
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
+from ci_output import mark_published
 from weekly_builder import get_week_dates, read_week_data, generate_weekly_summary, save_weekly_to_markdown
 
 MIN_DAILY_REPORTS = 3
@@ -36,7 +37,7 @@ def main():
     week_data = read_week_data(week_dates)
 
     if len(week_data) < MIN_DAILY_REPORTS:
-        print(f'⚠️  Only {len(week_data)} daily reports found (minimum {MIN_DAILY_REPORTS}). Skipping.')
+        print(f'::warning::Weekly report {week_str} skipped: only {len(week_data)} daily reports found (minimum {MIN_DAILY_REPORTS}).')
         return
 
     total_items = sum(len(d['items']) for d in week_data)
@@ -48,6 +49,7 @@ def main():
 
         print('📝 Saving...')
         save_weekly_to_markdown(data, week_data, today)
+        mark_published(week_str)
         print('✅ Done!')
 
     except Exception as e:
