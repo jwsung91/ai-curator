@@ -39,3 +39,6 @@ __pycache__/
 /.claude/skills/review-change/
 /.claude/skills/validate-change/
 /.claude/skills/prepare-commit/
+
+# failing model traces (uploaded as a workflow artifact)
+artifacts/

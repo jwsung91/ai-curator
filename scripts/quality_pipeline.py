@@ -4,6 +4,7 @@ import hashlib
 import re
 import time
 from datetime import datetime, timezone
+from pathlib import Path
 
 from gemini_client import json_config, make_client, model_names
 from prompt_policy import ROLE, GROUNDING, SECTIONS, STYLE
@@ -13,6 +14,18 @@ SECTIONS_KEYS = ('section_robotics', 'section_devtools', 'section_industry')
 CITATION = re.compile(r'(?<!!)\[(\d+(?:,\s*\d+)*)\](?!\()')
 ISO_DATE = re.compile(r'\b\d{4}-\d{2}-\d{2}\b')
 OTHER_DATE = re.compile(r'\d{1,2}\s*월\s*\d{1,2}\s*일|\b\d{4}[/.]\d{1,2}[/.]\d{1,2}\b')
+TYPOGRAPHIC = str.maketrans({'\u2018': "'", '\u2019': "'", '\u201c': '"', '\u201d': '"',
+                             '\u2013': '-', '\u2014': '-', '\u00a0': ' '})
+TRACE_DIR = Path(__file__).resolve().parent.parent / 'artifacts' / 'quality-trace'
+
+
+def normalize_quote(text):
+    """Compare quotes the way a reader would: ignore whitespace runs, markdown emphasis/code marks,
+    typographic quotes and the stray space HTML stripping leaves before punctuation (`medium , since`)."""
+    text = text.translate(TYPOGRAPHIC).replace('`', '').replace('**', '')
+    text = ' '.join(text.split())
+    text = re.sub(r' ([,.;:!?)\]])', r'\1', text)
+    return re.sub(r'([(\[]) ', r'\1', text)
 
 POLICY = """정확성과 원문을 읽을 가치가 분량·토큰 절약보다 우선합니다.
 각 입력의 source는 보도·게시 주체이며 제품·도구의 제작자와 같다고 가정하지 마세요.
@@ -61,7 +74,6 @@ def validate_plan(plan, items):
         raise ValueError('plan requires entries and omitted arrays')
     accounted = []
     packets = source_packet(items)
-    normalize = lambda text: ' '.join(text.split())
     for entry_index, entry in enumerate(plan['entries']):
         if not isinstance(entry, dict) or entry.get('section') not in SECTIONS_KEYS:
             raise ValueError('invalid planned section')
@@ -74,7 +86,7 @@ def validate_plan(plan, items):
             if fact.get('source_id') not in ids or not isinstance(fact.get('statement'), str) or not fact['statement'].strip():
                 raise ValueError('fact must belong to its planned sources')
             quote = fact.get('quote', '')
-            if not isinstance(quote, str) or len(quote.strip()) < 8 or normalize(quote) not in normalize(evidence_pool(items[fact['source_id'] - 1])):
+            if not isinstance(quote, str) or len(quote.strip()) < 8 or normalize_quote(quote) not in normalize_quote(evidence_pool(items[fact['source_id'] - 1])):
                 raise ValueError(f'fact quote must be a literal source excerpt (source {fact.get("source_id")})')
         missing = set(ids) - {fact['source_id'] for fact in entry['facts']}
         if missing:
@@ -205,6 +217,29 @@ def request_json(client, model, prompt, validate, trace, stage, schema=None):
 
 
 def generate_quality_report(items, kind='daily', report_date=None, client=None, model=None, trace_out=None):
+    """Run plan, draft and review; on failure keep the raw model outputs for inspection."""
+    trace = trace_out if trace_out is not None else []
+    try:
+        return _generate_quality_report(items, kind, report_date, client, model, trace)
+    except Exception:
+        save_failure_trace(kind, trace)
+        raise
+
+
+def save_failure_trace(kind, trace):
+    if not trace:
+        return
+    try:
+        TRACE_DIR.mkdir(parents=True, exist_ok=True)
+        stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+        path = TRACE_DIR / f'{kind}-{stamp}.json'
+        path.write_text(json.dumps(trace, ensure_ascii=False, indent=2), encoding='utf-8')
+        print(f'  Quality: saved failing trace to {path.relative_to(TRACE_DIR.parent.parent)}', flush=True)
+    except OSError as error:
+        print(f'  Quality: could not save trace ({error})', flush=True)
+
+
+def _generate_quality_report(items, kind, report_date, client, model, trace_out):
     if kind not in ('daily', 'weekly'):
         raise ValueError('unknown report kind')
     if not items:
