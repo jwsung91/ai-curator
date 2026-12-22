@@ -24,6 +24,10 @@ on:
         description: 'Run Weekly Report'
         type: boolean
         default: false
+      weekly_week:
+        description: 'Regenerate a past weekly report, e.g. 2026-W51 (empty: current week)'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -102,9 +106,19 @@ jobs:
       - name: Run Weekly Pipeline
         id: weekly
         if: github.event.schedule == '0 0 * * 6' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_weekly == 'true')
-        run: npm run generate:weekly
+        run: npm run generate:weekly -- ${WEEKLY_WEEK:+--week "$WEEKLY_WEEK"}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          WEEKLY_WEEK: ${{ github.event.inputs.weekly_week }}
+
+      - name: Upload quality trace on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-trace
+          path: artifacts/quality-trace/
+          if-no-files-found: ignore
+          retention-days: 14
           
       - name: Commit and Push generated files
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
@@ -127,8 +141,9 @@ jobs:
         if: steps.weekly.outcome == 'success'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WEEKLY_WEEK: ${{ github.event.inputs.weekly_week }}
         run: |
-          WEEK_LABEL=$(TZ='Asia/Seoul' date +'%G-W%V')
+          WEEK_LABEL=$(echo "${WEEKLY_WEEK:-$(TZ='Asia/Seoul' date +'%G-W%V')}" | tr '[:lower:]' '[:upper:]')
           WEEK_ID=$(echo "$WEEK_LABEL" | tr '[:upper:]' '[:lower:]')
           BODY=$(printf '### 📚 위클리 리포트 — %s\n\n🔗 [리포트 바로가기](https://jwsung91.github.io/ai-curator/weekly/%s/)' "${WEEK_LABEL}" "${WEEK_ID}")
           gh issue comment 14 --repo ${{ github.repository }} --body "${BODY}"
@@ -147,8 +162,10 @@ jobs:
 
       - name: Generate Job Summary (Weekly)
         if: always() && steps.weekly.outcome == 'success'
+        env:
+          WEEKLY_WEEK: ${{ github.event.inputs.weekly_week }}
         run: |
-          WEEK_LABEL=$(TZ='Asia/Seoul' date +'%G-W%V')
+          WEEK_LABEL=$(echo "${WEEKLY_WEEK:-$(TZ='Asia/Seoul' date +'%G-W%V')}" | tr '[:lower:]' '[:upper:]')
           WEEK_ID=$(echo "$WEEK_LABEL" | tr '[:upper:]' '[:lower:]')
           echo "### 📚 AI Curator: Weekly Report Ready" >> $GITHUB_STEP_SUMMARY
           echo "월~금 리포트를 모은 위클리 리포트가 토요일 KST 09:00에 발행되었습니다." >> $GITHUB_STEP_SUMMARY
