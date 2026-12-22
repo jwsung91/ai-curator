@@ -1,7 +1,9 @@
 name: CI
 
-# Every PR (including Dependabot's) must pass unit tests, the site build and a live
-# Gemini smoke test before it can merge. Dependabot PRs are merged only after all three.
+# Every PR must pass unit tests, the site build and a live Gemini smoke test before it can
+# merge. Dependabot PRs are merged automatically once these pass. A Dependabot PR that only
+# bumps npm packages can't change the Gemini request, so its smoke step is skipped; Python
+# dependency bumps still need it, which needs GEMINI_API_KEY in the Dependabot secrets.
 on:
   pull_request:
     branches: [main]
@@ -38,14 +40,39 @@ jobs:
   gemini-smoke:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: read
     steps:
+      - name: Decide whether this PR can affect the Gemini request
+        id: scope
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          if [ "$AUTHOR" != "dependabot[bot]" ]; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          FILES=$(gh api "repos/${{ github.repository }}/pulls/$PR/files" --paginate --jq '.[].filename')
+          echo "$FILES"
+          if echo "$FILES" | grep -qvE '^(package\.json|package-lock\.json)$'; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "npm-only Dependabot update: the Gemini request is unchanged, skipping the live smoke test."
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v4
+        if: steps.scope.outputs.needed == 'true'
       - uses: actions/setup-python@v5
+        if: steps.scope.outputs.needed == 'true'
         with:
           python-version: '3.12'
           cache: pip
       - run: pip install -r scripts/requirements.txt
+        if: steps.scope.outputs.needed == 'true'
       - name: Live Gemini request with the pipeline's client settings
+        if: steps.scope.outputs.needed == 'true'
         run: python scripts/smoke_gemini.py
         env:
           # Dependabot-triggered runs read Dependabot secrets, not Actions secrets.
@@ -61,7 +88,8 @@ jobs:
     steps:
       - name: Approve and merge
         run: |
-          gh pr review --approve "$PR_URL"
+          # Approval is a record only; the repo setting that lets Actions approve PRs may be off.
+          gh pr review --approve "$PR_URL" || echo "Could not approve; merging anyway"
           gh pr merge --merge "$PR_URL"
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
