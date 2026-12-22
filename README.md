@@ -90,27 +90,17 @@ GitHub Actions에 등록 필요:
 
 ### Claude로 실행하기
 
-리포트 생성(데일리·위클리)은 Gemini 대신 Claude(Anthropic API)로도 돌릴 수 있습니다. API 키를 저장하지 않고, Actions 작업의 GitHub OIDC 토큰을 Claude Console의 Workload Identity Federation(WIF)으로 짧게 쓰는 Anthropic 토큰과 바꿔 씁니다.
+GitHub Actions의 리포트 생성(데일리·위클리)은 기본으로 Claude(Anthropic API)를 씁니다. Gemini로 되돌리려면 저장소 변수 `AI_PROVIDER`를 `gemini`로 둡니다. API 키는 저장하지 않고, Actions 작업의 GitHub OIDC 토큰을 Claude Console의 Workload Identity Federation(WIF)으로 짧게 쓰는 Anthropic 토큰과 바꿔 씁니다.
 
-**1. Claude Console** ([Workload identity](https://platform.claude.com/keys/workload-identity) → **Connect workload** → **GitHub Actions**, 조직 관리자 권한 필요)
+Console의 federation 규칙([Workload identity](https://platform.claude.com/keys/workload-identity))은 issuer `https://token.actions.githubusercontent.com`, subject prefix `repo:jwsung91/ai-curator:ref:refs/heads/main`, audience `https://api.anthropic.com`, scope `workspace:developer`로 만들어져 있습니다. 예약 실행과 main에서의 수동 실행만 이 규칙에 맞고, PR이나 포크에서 도는 작업은 맞지 않습니다. 규칙·조직·서비스 계정·워크스페이스 ID는 비밀값이 아니라서 `.github/workflows/deploy.yml`에 직접 적혀 있습니다. 규칙을 새로 만들면 그 파일의 ID를 바꿉니다.
 
-- Issuer: `https://token.actions.githubusercontent.com` (discovery)
-- Rule 조건: subject prefix `repo:jwsung91/ai-curator:ref:refs/heads/main`, audience `https://api.anthropic.com`, claim `repository_owner = jwsung91`
-- 대상: 마법사가 만드는 서비스 계정, 리포트를 돌릴 워크스페이스, scope `workspace:developer`
-
-예약 실행과 main에서의 수동 실행은 subject가 `ref:refs/heads/main`이라 이 규칙에 맞습니다. PR이나 포크에서 도는 작업은 맞지 않습니다.
-
-**2. 저장소 변수** (Settings → Secrets and variables → Actions → **Variables**. 비밀값이 아니라 ID라 Secret이 아닌 Variable로 둡니다)
+선택 변수(Settings → Secrets and variables → Actions → **Variables**):
 
 | 이름 | 설명 |
 |------|------|
-| `AI_PROVIDER` | `claude`로 두면 Claude 사용. 비우거나 `gemini`면 기존대로 Gemini |
-| `ANTHROPIC_FEDERATION_RULE_ID` | `fdrl_...` (Console의 federation rule) |
-| `ANTHROPIC_ORGANIZATION_ID` | 조직 UUID ([Organization](https://platform.claude.com/settings/organization) 페이지) |
-| `ANTHROPIC_SERVICE_ACCOUNT_ID` | (선택) `svac_...` |
-| `ANTHROPIC_WORKSPACE_ID` | (선택) `wrkspc_...`. 규칙에 워크스페이스가 여러 개면 필수 |
-| `CLAUDE_MODEL_NAMES` | (선택) 쉼표 구분, 뒤쪽은 400/404 시 폴백. 기본 `claude-opus-5-6` |
-| `CLAUDE_EFFORT` | (선택) `low`·`medium`·`high`·`xhigh`·`max`. 기본 `medium` |
+| `AI_PROVIDER` | 비우면 `claude`. `gemini`로 두면 Gemini 사용 |
+| `CLAUDE_MODEL_NAMES` | 쉼표 구분, 뒤쪽은 400/404 시 폴백. 기본 `claude-opus-5-6` |
+| `CLAUDE_EFFORT` | `low`·`medium`·`high`·`xhigh`·`max`. 기본 `medium` |
 
 워크플로는 이미 `permissions: id-token: write`를 갖고 있어 따로 바꿀 것은 없습니다. `scripts/claude_client.py`는 토큰을 교환할 때마다 GitHub OIDC 토큰을 새로 받아 씁니다(GitHub 토큰은 약 5분 뒤 만료되고 한 번만 쓸 수 있음). 교환이 실패하면 `401 Authentication failed`만 나오므로, 원인은 Console의 [인증 기록](https://platform.claude.com/keys/workload-identity?tab=history)에서 확인합니다.
 

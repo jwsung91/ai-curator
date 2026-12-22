@@ -102,14 +102,15 @@ jobs:
         run: npm run generate
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          # Repository variable AI_PROVIDER=claude switches the pipeline to the Anthropic API.
+          # Reports run on Claude unless the repository variable AI_PROVIDER says gemini.
           # No API key: the job's GitHub OIDC token (id-token: write above) is exchanged for a
           # short-lived Anthropic token through the Console's Workload Identity Federation rule.
-          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
-          ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
-          ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
-          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
-          ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+          # These IDs are not secrets; the rule only accepts runs on refs/heads/main.
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'claude' }}
+          ANTHROPIC_FEDERATION_RULE_ID: fdrl_01BPpohEGxiQyMETsuh73nVe
+          ANTHROPIC_ORGANIZATION_ID: 2cb3381f-840e-4108-b170-e474e2e736e5
+          ANTHROPIC_SERVICE_ACCOUNT_ID: svac_01WzQS4nc2N9Y11n3nzSC9kJ
+          ANTHROPIC_WORKSPACE_ID: wrkspc_01KHimm93i52Rb6xdbze6JbF
           CLAUDE_MODEL_NAMES: ${{ vars.CLAUDE_MODEL_NAMES }}
           CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
 
@@ -119,14 +120,15 @@ jobs:
         run: npm run generate:weekly -- ${WEEKLY_WEEK:+--week "$WEEKLY_WEEK"}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          # Repository variable AI_PROVIDER=claude switches the pipeline to the Anthropic API.
+          # Reports run on Claude unless the repository variable AI_PROVIDER says gemini.
           # No API key: the job's GitHub OIDC token (id-token: write above) is exchanged for a
           # short-lived Anthropic token through the Console's Workload Identity Federation rule.
-          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
-          ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
-          ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
-          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
-          ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+          # These IDs are not secrets; the rule only accepts runs on refs/heads/main.
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'claude' }}
+          ANTHROPIC_FEDERATION_RULE_ID: fdrl_01BPpohEGxiQyMETsuh73nVe
+          ANTHROPIC_ORGANIZATION_ID: 2cb3381f-840e-4108-b170-e474e2e736e5
+          ANTHROPIC_SERVICE_ACCOUNT_ID: svac_01WzQS4nc2N9Y11n3nzSC9kJ
+          ANTHROPIC_WORKSPACE_ID: wrkspc_01KHimm93i52Rb6xdbze6JbF
           CLAUDE_MODEL_NAMES: ${{ vars.CLAUDE_MODEL_NAMES }}
           CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
           WEEKLY_WEEK: ${{ github.event.inputs.weekly_week }}
