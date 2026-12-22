@@ -102,6 +102,11 @@ jobs:
         run: npm run generate
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Repository variable AI_PROVIDER=claude switches the pipeline to the Anthropic API.
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL_NAMES: ${{ vars.CLAUDE_MODEL_NAMES }}
+          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
 
       - name: Run Weekly Pipeline
         id: weekly
@@ -109,6 +114,11 @@ jobs:
         run: npm run generate:weekly -- ${WEEKLY_WEEK:+--week "$WEEKLY_WEEK"}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Repository variable AI_PROVIDER=claude switches the pipeline to the Anthropic API.
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL_NAMES: ${{ vars.CLAUDE_MODEL_NAMES }}
+          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
           WEEKLY_WEEK: ${{ github.event.inputs.weekly_week }}
 
       - name: Upload quality trace on failure
