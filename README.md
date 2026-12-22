@@ -90,16 +90,31 @@ GitHub Actions에 등록 필요:
 
 ### Claude로 실행하기
 
-리포트 생성(데일리·위클리)은 Gemini 대신 Claude(Anthropic API)로도 돌릴 수 있습니다.
+리포트 생성(데일리·위클리)은 Gemini 대신 Claude(Anthropic API)로도 돌릴 수 있습니다. API 키를 저장하지 않고, Actions 작업의 GitHub OIDC 토큰을 Claude Console의 Workload Identity Federation(WIF)으로 짧게 쓰는 Anthropic 토큰과 바꿔 씁니다.
 
-| 이름 | 종류 | 설명 |
-|------|------|------|
-| `AI_PROVIDER` | Variable | `claude`로 두면 Claude 사용. 비우거나 `gemini`면 기존대로 Gemini |
-| `ANTHROPIC_API_KEY` | Secret | [Claude Console](https://platform.claude.com/)에서 발급한 API 키 |
-| `CLAUDE_MODEL_NAMES` | Variable (선택) | 쉼표 구분, 뒤쪽은 400/404 시 폴백. 기본 `claude-opus-5-6` |
-| `CLAUDE_EFFORT` | Variable (선택) | `low`·`medium`·`high`·`xhigh`·`max`. 기본 `medium` |
+**1. Claude Console** ([Workload identity](https://platform.claude.com/keys/workload-identity) → **Connect workload** → **GitHub Actions**, 조직 관리자 권한 필요)
 
-기본 모델 `claude-opus-5-6`은 조직의 데이터 보존 설정이 30일 보존이어야 쓸 수 있습니다(영구 미보존(ZDR) 조직이면 `CLAUDE_MODEL_NAMES`를 `claude-opus-5-5`로). 비용을 줄이려면 `claude-sonnet-5-6`이나 `claude-haiku-5-5`로 바꿀 수 있습니다. 안전 분류기가 요청을 거절하면 API가 분류에 맞는 다른 모델로 자동 재시도합니다(`fallbacks: "default"`). 로컬에서는 `export AI_PROVIDER=claude ANTHROPIC_API_KEY=...` 후 같은 명령으로 실행합니다. 프롬프트 비교(`compare_prompts.py`, `evaluate_quality.py`)와 PR 스모크 테스트는 계속 Gemini를 씁니다.
+- Issuer: `https://token.actions.githubusercontent.com` (discovery)
+- Rule 조건: subject prefix `repo:jwsung91/ai-curator:ref:refs/heads/main`, audience `https://api.anthropic.com`, claim `repository_owner = jwsung91`
+- 대상: 마법사가 만드는 서비스 계정, 리포트를 돌릴 워크스페이스, scope `workspace:developer`
+
+예약 실행과 main에서의 수동 실행은 subject가 `ref:refs/heads/main`이라 이 규칙에 맞습니다. PR이나 포크에서 도는 작업은 맞지 않습니다.
+
+**2. 저장소 변수** (Settings → Secrets and variables → Actions → **Variables**. 비밀값이 아니라 ID라 Secret이 아닌 Variable로 둡니다)
+
+| 이름 | 설명 |
+|------|------|
+| `AI_PROVIDER` | `claude`로 두면 Claude 사용. 비우거나 `gemini`면 기존대로 Gemini |
+| `ANTHROPIC_FEDERATION_RULE_ID` | `fdrl_...` (Console의 federation rule) |
+| `ANTHROPIC_ORGANIZATION_ID` | 조직 UUID ([Organization](https://platform.claude.com/settings/organization) 페이지) |
+| `ANTHROPIC_SERVICE_ACCOUNT_ID` | (선택) `svac_...` |
+| `ANTHROPIC_WORKSPACE_ID` | (선택) `wrkspc_...`. 규칙에 워크스페이스가 여러 개면 필수 |
+| `CLAUDE_MODEL_NAMES` | (선택) 쉼표 구분, 뒤쪽은 400/404 시 폴백. 기본 `claude-opus-5-6` |
+| `CLAUDE_EFFORT` | (선택) `low`·`medium`·`high`·`xhigh`·`max`. 기본 `medium` |
+
+워크플로는 이미 `permissions: id-token: write`를 갖고 있어 따로 바꿀 것은 없습니다. `scripts/claude_client.py`는 토큰을 교환할 때마다 GitHub OIDC 토큰을 새로 받아 씁니다(GitHub 토큰은 약 5분 뒤 만료되고 한 번만 쓸 수 있음). 교환이 실패하면 `401 Authentication failed`만 나오므로, 원인은 Console의 [인증 기록](https://platform.claude.com/keys/workload-identity?tab=history)에서 확인합니다.
+
+기본 모델 `claude-opus-5-6`은 조직의 데이터 보존 설정이 30일 보존이어야 쓸 수 있습니다(영구 미보존(ZDR) 조직이면 `CLAUDE_MODEL_NAMES`를 `claude-opus-5-5`로). 비용을 줄이려면 `claude-sonnet-5-6`이나 `claude-haiku-5-5`로 바꿀 수 있습니다. 안전 분류기가 요청을 거절하면 API가 분류에 맞는 다른 모델로 자동 재시도합니다(`fallbacks: "default"`). 로컬에서는 `ant auth login`(또는 `ANTHROPIC_API_KEY` 설정, [ant CLI](https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart)) 뒤 `AI_PROVIDER=claude`로 같은 명령을 실행합니다. 프롬프트 비교(`compare_prompts.py`, `evaluate_quality.py`)와 PR 스모크 테스트는 계속 Gemini를 씁니다.
 
 ## 의존성 관리
 

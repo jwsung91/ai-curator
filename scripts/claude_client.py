@@ -5,7 +5,10 @@ model=..., contents=..., config=...)` returning an object with `.text`, `.model_
 `.usage_metadata`. `ClaudeClient` gives the Anthropic Messages API that same shape, so the
 plan/draft/review stages and their validation stay provider-neutral.
 """
+import json
 import os
+import urllib.parse
+import urllib.request
 
 import anthropic
 
@@ -17,6 +20,8 @@ DEFAULT_EFFORT = 'medium'
 MAX_TOKENS = 64000
 # On a safety refusal the API re-runs the request on a fallback model it picks by category.
 FALLBACK_BETA = 'server-side-fallback-2026-07-01'
+# Audience the Console's GitHub Actions federation rule expects.
+OIDC_AUDIENCE = 'https://api.anthropic.com'
 
 
 class ClaudeError(Exception):
@@ -50,10 +55,46 @@ def model_names():
 
 
 def make_client(api_key=None):
+    """Pick a credential without storing a secret in CI.
+
+    1. An explicit key or ANTHROPIC_API_KEY (local runs, or if you ever prefer a key).
+    2. GitHub Actions with ANTHROPIC_FEDERATION_RULE_ID set: Workload Identity Federation.
+       Each token exchange fetches a fresh GitHub OIDC token, because GitHub's tokens
+       expire after about 5 minutes and Anthropic accepts each one only once.
+    3. Otherwise the SDK's own lookup: a federation token file or an `ant auth login`
+       sign-in on your own computer.
+    """
     key = api_key or os.getenv('ANTHROPIC_API_KEY')
-    if not key:
-        raise ValueError('ANTHROPIC_API_KEY is not set')
-    return ClaudeClient(anthropic.Anthropic(api_key=key))
+    if key:
+        return ClaudeClient(anthropic.Anthropic(api_key=key))
+    if os.getenv('ANTHROPIC_FEDERATION_RULE_ID') and os.getenv('ACTIONS_ID_TOKEN_REQUEST_URL'):
+        organization_id = os.getenv('ANTHROPIC_ORGANIZATION_ID')
+        if not organization_id:
+            raise ValueError('ANTHROPIC_ORGANIZATION_ID is not set')
+        credentials = anthropic.WorkloadIdentityCredentials(
+            identity_token_provider=github_oidc_token,
+            federation_rule_id=os.environ['ANTHROPIC_FEDERATION_RULE_ID'],
+            organization_id=organization_id,
+            service_account_id=os.getenv('ANTHROPIC_SERVICE_ACCOUNT_ID') or None,
+            workspace_id=os.getenv('ANTHROPIC_WORKSPACE_ID') or None,
+        )
+        return ClaudeClient(anthropic.Anthropic(credentials=credentials))
+    return ClaudeClient(anthropic.Anthropic())
+
+
+def github_oidc_token():
+    """A fresh GitHub Actions OIDC token for the Anthropic audience (needs `id-token: write`)."""
+    url = os.getenv('ACTIONS_ID_TOKEN_REQUEST_URL')
+    request_token = os.getenv('ACTIONS_ID_TOKEN_REQUEST_TOKEN')
+    if not url or not request_token:
+        raise ValueError('GitHub OIDC token is unavailable: give the job `permissions: id-token: write`')
+    parts = urllib.parse.urlsplit(url)
+    query = urllib.parse.parse_qsl(parts.query) + [('audience', OIDC_AUDIENCE)]
+    request = urllib.request.Request(
+        urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(query))),
+        headers={'Authorization': f'Bearer {request_token}'})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.load(response)['value']
 
 
 def json_config(schema=None):
