@@ -26,6 +26,7 @@ class _APIConnectionError(Exception):
 
 fake_anthropic = types.ModuleType('anthropic')
 fake_anthropic.Anthropic = lambda **kwargs: kwargs
+fake_anthropic.WorkloadIdentityCredentials = lambda **kwargs: ('wif', kwargs)
 fake_anthropic.APIStatusError = _APIStatusError
 fake_anthropic.RateLimitError = _RateLimitError
 fake_anthropic.APIConnectionError = _APIConnectionError
@@ -109,9 +110,6 @@ def test_provider_switch(monkeypatch):
     monkeypatch.setenv('AI_PROVIDER', 'Claude')
     monkeypatch.setenv('CLAUDE_MODEL_NAMES', 'claude-opus-5-6, claude-sonnet-5-6')
     assert llm_client.model_names() == ['claude-opus-5-6', 'claude-sonnet-5-6']
-    monkeypatch.delenv('ANTHROPIC_API_KEY', raising=False)
-    with pytest.raises(ValueError, match='ANTHROPIC_API_KEY'):
-        llm_client.make_client()
     monkeypatch.setenv('AI_PROVIDER', 'openai')
     with pytest.raises(ValueError, match='AI_PROVIDER'):
         llm_client.provider()
@@ -132,3 +130,64 @@ def test_quality_report_runs_end_to_end_on_claude(monkeypatch):
     monkeypatch.setenv('AI_PROVIDER', 'claude')
     result = quality_pipeline.generate_quality_report(items, 'daily', client=claude_client.ClaudeClient(sdk))
     assert result['section_devtools'] == report['section_devtools']
+
+
+FEDERATION_ENV = ('ANTHROPIC_API_KEY', 'ANTHROPIC_FEDERATION_RULE_ID', 'ANTHROPIC_ORGANIZATION_ID',
+                  'ANTHROPIC_SERVICE_ACCOUNT_ID', 'ANTHROPIC_WORKSPACE_ID',
+                  'ACTIONS_ID_TOKEN_REQUEST_URL', 'ACTIONS_ID_TOKEN_REQUEST_TOKEN')
+
+
+def _clear_credentials(monkeypatch):
+    for name in FEDERATION_ENV:
+        monkeypatch.delenv(name, raising=False)
+
+
+def test_api_key_wins_when_set(monkeypatch):
+    _clear_credentials(monkeypatch)
+    monkeypatch.setenv('ANTHROPIC_API_KEY', 'sk-test')
+    monkeypatch.setenv('ANTHROPIC_FEDERATION_RULE_ID', 'fdrl_1')
+    assert claude_client.make_client()._client == {'api_key': 'sk-test'}
+
+
+def test_github_actions_uses_workload_identity_without_a_key(monkeypatch):
+    _clear_credentials(monkeypatch)
+    monkeypatch.setenv('ANTHROPIC_FEDERATION_RULE_ID', 'fdrl_1')
+    monkeypatch.setenv('ANTHROPIC_ORGANIZATION_ID', '00000000-0000-0000-0000-000000000000')
+    monkeypatch.setenv('ANTHROPIC_WORKSPACE_ID', 'wrkspc_1')
+    monkeypatch.setenv('ACTIONS_ID_TOKEN_REQUEST_URL', 'https://gha.example/token?api-version=2.0')
+    monkeypatch.setenv('ACTIONS_ID_TOKEN_REQUEST_TOKEN', 'req-token')
+    kind, credentials = claude_client.make_client()._client['credentials']
+    assert kind == 'wif'
+    assert credentials['federation_rule_id'] == 'fdrl_1'
+    assert credentials['workspace_id'] == 'wrkspc_1' and credentials['service_account_id'] is None
+    assert credentials['identity_token_provider'] is claude_client.github_oidc_token
+    monkeypatch.delenv('ANTHROPIC_ORGANIZATION_ID')
+    with pytest.raises(ValueError, match='ANTHROPIC_ORGANIZATION_ID'):
+        claude_client.make_client()
+
+
+def test_github_oidc_token_requests_the_anthropic_audience_each_time(monkeypatch):
+    import io
+    import json as _json
+    seen = []
+
+    def urlopen(request, timeout):
+        seen.append((request.full_url, request.get_header('Authorization')))
+        return io.BytesIO(_json.dumps({'value': f'jwt-{len(seen)}'}).encode())
+
+    monkeypatch.setattr(claude_client.urllib.request, 'urlopen', urlopen)
+    monkeypatch.setenv('ACTIONS_ID_TOKEN_REQUEST_URL', 'https://gha.example/token?api-version=2.0')
+    monkeypatch.setenv('ACTIONS_ID_TOKEN_REQUEST_TOKEN', 'req-token')
+    assert claude_client.github_oidc_token() == 'jwt-1'
+    assert claude_client.github_oidc_token() == 'jwt-2'
+    url, auth = seen[0]
+    assert url == 'https://gha.example/token?api-version=2.0&audience=https%3A%2F%2Fapi.anthropic.com'
+    assert auth == 'Bearer req-token'
+    monkeypatch.delenv('ACTIONS_ID_TOKEN_REQUEST_TOKEN')
+    with pytest.raises(ValueError, match='id-token: write'):
+        claude_client.github_oidc_token()
+
+
+def test_without_key_or_actions_falls_back_to_sdk_lookup(monkeypatch):
+    _clear_credentials(monkeypatch)
+    assert claude_client.make_client()._client == {}
