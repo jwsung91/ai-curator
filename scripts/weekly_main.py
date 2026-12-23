@@ -12,12 +12,21 @@ from weekly_builder import get_week_dates, read_week_data, generate_weekly_summa
 MIN_DAILY_REPORTS = 3
 
 
+def week_reference(argv, tz):
+    """`--week 2026-W51` regenerates a past week (its Friday is the reference); default is now."""
+    if '--week' not in argv:
+        return datetime.now(tz)
+    label = argv[argv.index('--week') + 1]
+    year, week = label.upper().split('-W')
+    return datetime.fromisocalendar(int(year), int(week), 5).replace(tzinfo=tz)
+
+
 def main():
     load_dotenv()
     force = '--force' in sys.argv
 
     kst   = timezone(timedelta(hours=9))
-    today = datetime.now(kst)
+    today = week_reference(sys.argv, kst)
 
     monday_dt   = today - timedelta(days=today.weekday())
     iso         = monday_dt.isocalendar()

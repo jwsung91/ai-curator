@@ -946,3 +946,40 @@ def test_notifications_depend_on_a_written_report():
     workflow = (REPO_ROOT / '.github' / 'workflows' / 'deploy.yml').read_text(encoding='utf-8')
     assert ".outcome == 'success'" not in workflow
     assert workflow.count("outputs.published != ''") == 4
+
+
+def test_plan_quote_matching_ignores_formatting_noise():
+    from quality_pipeline import normalize_quote, validate_plan
+    evidence = 'Set a default effort to keep medium , since adaptive thinking (#55707 ) bills more'
+    assert normalize_quote('keep medium, since adaptive thinking (#55707) bills') in normalize_quote(evidence)
+    assert normalize_quote('keep `medium`, since') in normalize_quote(evidence)
+    assert normalize_quote('it\u2019s here') == normalize_quote("it's here")
+    items, plan, _ = quality_fixture()
+    plan['entries'][0]['facts'][0]['quote'] = 'Invented dates and vendor statements'
+    with pytest.raises(ValueError, match='literal source'):
+        validate_plan(plan, items)
+
+
+def test_failed_quality_report_keeps_trace(tmp_path, monkeypatch):
+    import json as _json
+    import quality_pipeline
+    monkeypatch.setattr(quality_pipeline, 'TRACE_DIR', tmp_path)
+
+    def failing(items, kind, report_date, client, model, trace):
+        trace.append({'stage': 'plan', 'raw': '{}', 'validation': 'bad quote'})
+        raise ValueError('plan failed validation')
+
+    monkeypatch.setattr(quality_pipeline, '_generate_quality_report', failing)
+    with pytest.raises(ValueError, match='plan failed'):
+        quality_pipeline.generate_quality_report([{'title': 'x'}], 'weekly')
+    saved = list(tmp_path.glob('weekly-*.json'))
+    assert len(saved) == 1 and _json.loads(saved[0].read_text())[0]['validation'] == 'bad quote'
+
+
+def test_weekly_backfill_week_argument():
+    from datetime import timezone, timedelta
+    import weekly_main
+    kst = timezone(timedelta(hours=9))
+    ref = weekly_main.week_reference(['weekly_main.py', '--week', '2026-W51'], kst)
+    assert weekly_builder.get_week_dates(ref) == ['2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18']
+    assert weekly_main.week_reference(['weekly_main.py'], kst).tzinfo == kst

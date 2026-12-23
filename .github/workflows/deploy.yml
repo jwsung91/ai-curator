@@ -24,6 +24,10 @@ on:
         description: 'Run Weekly Report'
         type: boolean
         default: false
+      weekly_week:
+        description: 'Regenerate a past weekly report, e.g. 2026-W51 (empty: current week)'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -98,13 +102,45 @@ jobs:
         run: npm run generate
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Reports run on Claude unless the repository variable AI_PROVIDER says gemini.
+          # No API key: the job's GitHub OIDC token (id-token: write above) is exchanged for a
+          # short-lived Anthropic token through the Console's Workload Identity Federation rule.
+          # These IDs are not secrets; the rule only accepts runs on refs/heads/main.
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'claude' }}
+          ANTHROPIC_FEDERATION_RULE_ID: fdrl_01BPpohEGxiQyMETsuh73nVe
+          ANTHROPIC_ORGANIZATION_ID: 2cb3381f-840e-4108-b170-e474e2e736e5
+          ANTHROPIC_SERVICE_ACCOUNT_ID: svac_01WzQS4nc2N9Y11n3nzSC9kJ
+          ANTHROPIC_WORKSPACE_ID: wrkspc_01KHimm93i52Rb6xdbze6JbF
+          CLAUDE_MODEL_NAMES: ${{ vars.CLAUDE_MODEL_NAMES }}
+          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
 
       - name: Run Weekly Pipeline
         id: weekly
         if: github.event.schedule == '0 0 * * 6' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_weekly == 'true')
-        run: npm run generate:weekly
+        run: npm run generate:weekly -- ${WEEKLY_WEEK:+--week "$WEEKLY_WEEK"}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Reports run on Claude unless the repository variable AI_PROVIDER says gemini.
+          # No API key: the job's GitHub OIDC token (id-token: write above) is exchanged for a
+          # short-lived Anthropic token through the Console's Workload Identity Federation rule.
+          # These IDs are not secrets; the rule only accepts runs on refs/heads/main.
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'claude' }}
+          ANTHROPIC_FEDERATION_RULE_ID: fdrl_01BPpohEGxiQyMETsuh73nVe
+          ANTHROPIC_ORGANIZATION_ID: 2cb3381f-840e-4108-b170-e474e2e736e5
+          ANTHROPIC_SERVICE_ACCOUNT_ID: svac_01WzQS4nc2N9Y11n3nzSC9kJ
+          ANTHROPIC_WORKSPACE_ID: wrkspc_01KHimm93i52Rb6xdbze6JbF
+          CLAUDE_MODEL_NAMES: ${{ vars.CLAUDE_MODEL_NAMES }}
+          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
+          WEEKLY_WEEK: ${{ github.event.inputs.weekly_week }}
+
+      - name: Upload quality trace on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-trace
+          path: artifacts/quality-trace/
+          if-no-files-found: ignore
+          retention-days: 14
           
       - name: Commit and Push generated files
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
