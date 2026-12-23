@@ -15,6 +15,7 @@ from fetcher import (
     fetch_ieee_robotics, fetch_the_robot_report,
 )
 from article_fetcher import enrich_items
+from ci_output import mark_published
 from builder import generate_summary, save_to_markdown, validate_daily_report, build_daily_archive
 
 SOURCES = [
@@ -128,6 +129,7 @@ def main():
         )
 
         save_seen(seen, date_str, [item['link'] for item in all_items])
+        mark_published(date_str)
         print("✅ Done!")
 
     except Exception as e:

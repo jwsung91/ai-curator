@@ -1,3 +1,4 @@
+import re
 import sys
 import types
 from datetime import datetime
@@ -23,6 +24,7 @@ import builder
 import fetcher
 import main as daily_main
 import weekly_builder
+import weekly_main
 from builder import save_to_markdown, validate_daily_report
 from summary_utils import compact_summary
 from weekly_builder import (
@@ -903,6 +905,47 @@ def test_review_can_reclassify_but_cannot_drop_selected_source():
     report['section_industry'] = ''
     with pytest.raises(ValueError, match='preserve selected entry'):
         validate_grounded_report(report, items, 'daily', plan, reviewed=True)
+
+
+def _run_weekly(monkeypatch, tmp_path, daily_count):
+    output = tmp_path / 'github_output'
+    output.touch()
+    monkeypatch.setenv('GITHUB_OUTPUT', str(output))
+    monkeypatch.setattr(sys, 'argv', ['weekly_main.py'])
+    # Report paths are resolved from __file__, so point the module at an empty repo.
+    monkeypatch.setattr(weekly_main, '__file__', str(tmp_path / 'scripts' / 'weekly_main.py'))
+    monkeypatch.setattr(weekly_main, 'read_week_data', lambda dates: [{'items': []}] * daily_count)
+    monkeypatch.setattr(weekly_main, 'generate_weekly_summary', lambda data: {})
+    monkeypatch.setattr(weekly_main, 'save_weekly_to_markdown', lambda *args: None)
+    weekly_main.main()
+    return output.read_text()
+
+
+def test_skipped_weekly_is_not_marked_published(monkeypatch, tmp_path, capsys):
+    assert _run_weekly(monkeypatch, tmp_path, daily_count=0) == ''
+    assert '::warning::' in capsys.readouterr().out
+
+
+def test_saved_weekly_is_marked_published(monkeypatch, tmp_path):
+    published = _run_weekly(monkeypatch, tmp_path, daily_count=3)
+    assert re.fullmatch(r'published=\d{4}-W\d{2}\n', published)
+
+
+def test_existing_daily_is_not_marked_published(monkeypatch, tmp_path):
+    output = tmp_path / 'github_output'
+    output.touch()
+    monkeypatch.setenv('GITHUB_OUTPUT', str(output))
+    monkeypatch.setattr(sys, 'argv', ['main.py'])
+    monkeypatch.setattr(daily_main, '__file__', str(tmp_path / 'scripts' / 'main.py'))
+    monkeypatch.setattr(Path, 'exists', lambda self: True)
+    daily_main.main()
+    assert output.read_text() == ''
+
+
+def test_notifications_depend_on_a_written_report():
+    workflow = (REPO_ROOT / '.github' / 'workflows' / 'deploy.yml').read_text(encoding='utf-8')
+    assert ".outcome == 'success'" not in workflow
+    assert workflow.count("outputs.published != ''") == 4
 
 
 def test_plan_quote_matching_ignores_formatting_noise():
