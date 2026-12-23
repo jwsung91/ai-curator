@@ -191,3 +191,14 @@ def test_github_oidc_token_requests_the_anthropic_audience_each_time(monkeypatch
 def test_without_key_or_actions_falls_back_to_sdk_lookup(monkeypatch):
     _clear_credentials(monkeypatch)
     assert claude_client.make_client()._client == {}
+
+
+def test_prompt_parts_cache_the_shared_prefix():
+    client, calls = _client(_message('{"status": "ok"}'))
+    schema = {'type': 'object', 'properties': {}, 'additionalProperties': False}
+    client.models.generate_content(model='m', contents=['instructions and sources', 'stage text'], config={'schema': schema})
+    blocks = calls[0]['messages'][0]['content']
+    assert blocks[0] == {'type': 'text', 'text': 'instructions and sources', 'cache_control': {'type': 'ephemeral'}}
+    assert blocks[1] == {'type': 'text', 'text': 'stage text'}
+    client.models.generate_content(model='m', contents='one prompt', config={'schema': schema})
+    assert calls[1]['messages'][0]['content'] == [{'type': 'text', 'text': 'one prompt'}]

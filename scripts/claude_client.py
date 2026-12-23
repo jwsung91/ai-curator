@@ -101,7 +101,23 @@ def json_config(schema=None):
     return {'schema': schema}
 
 
+def content_blocks(contents):
+    """A prompt string, or a list of parts, as text blocks.
+
+    With more than one part, the first part (the instructions and sources that the plan and
+    review stages share) gets a cache breakpoint, so the second stage reads it from cache.
+    """
+    parts = [contents] if isinstance(contents, str) else [part for part in contents if part]
+    blocks = [{'type': 'text', 'text': part} for part in parts]
+    if len(blocks) > 1:
+        blocks[0]['cache_control'] = {'type': 'ephemeral'}
+    return blocks
+
+
 class ClaudeClient:
+    # quality_pipeline sends prompts as parts to clients that set this, so the shared prefix can be cached.
+    accepts_parts = True
+
     def __init__(self, client, effort=None):
         self._client = client
         self.effort = effort or os.getenv('CLAUDE_EFFORT', DEFAULT_EFFORT)
@@ -112,8 +128,9 @@ class ClaudeClient:
         output_config = {'effort': self.effort}
         if schema:
             output_config['format'] = {'type': 'json_schema', 'schema': schema}
-        else:
-            contents += '\n\nReturn a single JSON value and nothing else.'
+        blocks = content_blocks(contents)
+        if not schema:
+            blocks.append({'type': 'text', 'text': 'Return a single JSON value and nothing else.'})
         try:
             with self._client.beta.messages.stream(
                 model=model,
@@ -121,7 +138,7 @@ class ClaudeClient:
                 betas=[FALLBACK_BETA],
                 fallbacks='default',
                 output_config=output_config,
-                messages=[{'role': 'user', 'content': contents}],
+                messages=[{'role': 'user', 'content': blocks}],
             ) as stream:
                 message = stream.get_final_message()
         except anthropic.RateLimitError as error:
