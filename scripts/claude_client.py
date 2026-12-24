@@ -48,7 +48,9 @@ class _Response:
 
 
 def model_names():
-    names = [name.strip() for name in os.getenv('CLAUDE_MODEL_NAMES', DEFAULT_MODELS).split(',') if name.strip()]
+    # An unset repository variable reaches the workflow env as '', not as a missing key.
+    configured = os.getenv('CLAUDE_MODEL_NAMES', '').strip() or DEFAULT_MODELS
+    names = [name.strip() for name in configured.split(',') if name.strip()]
     if not names:
         raise ValueError('CLAUDE_MODEL_NAMES contains no valid model names')
     return names
@@ -120,7 +122,7 @@ class ClaudeClient:
 
     def __init__(self, client, effort=None):
         self._client = client
-        self.effort = effort or os.getenv('CLAUDE_EFFORT', DEFAULT_EFFORT)
+        self.effort = effort or os.getenv('CLAUDE_EFFORT', '').strip() or DEFAULT_EFFORT
         self.models = self
 
     def generate_content(self, model, contents, config=None):

@@ -115,6 +115,14 @@ def test_provider_switch(monkeypatch):
         llm_client.provider()
 
 
+def test_unset_repository_variables_use_the_defaults(monkeypatch):
+    # GitHub Actions passes `${{ vars.X }}` as an empty string when the variable is not set.
+    monkeypatch.setenv('CLAUDE_MODEL_NAMES', '')
+    monkeypatch.setenv('CLAUDE_EFFORT', '')
+    assert claude_client.model_names() == [claude_client.DEFAULT_MODELS]
+    assert claude_client.ClaudeClient(None).effort == claude_client.DEFAULT_EFFORT
+
+
 def test_quality_report_runs_end_to_end_on_claude(monkeypatch):
     """The plan/draft/review stages need nothing Gemini-specific from the client."""
     import quality_pipeline
