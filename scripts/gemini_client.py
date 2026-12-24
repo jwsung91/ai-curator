@@ -18,7 +18,7 @@ TIMEOUT_MS = 180000
 
 
 def model_names():
-    names = [name.strip() for name in os.getenv('GEMINI_MODEL_NAMES', DEFAULT_MODELS).split(',') if name.strip()]
+    names = [name.strip() for name in (os.getenv('GEMINI_MODEL_NAMES') or DEFAULT_MODELS).split(',') if name.strip()]
     if not names:
         raise ValueError('GEMINI_MODEL_NAMES contains no valid model names')
     return names

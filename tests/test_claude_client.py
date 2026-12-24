@@ -202,3 +202,11 @@ def test_prompt_parts_cache_the_shared_prefix():
     assert blocks[1] == {'type': 'text', 'text': 'stage text'}
     client.models.generate_content(model='m', contents='one prompt', config={'schema': schema})
     assert calls[1]['messages'][0]['content'] == [{'type': 'text', 'text': 'one prompt'}]
+
+def test_empty_repository_variables_fall_back_to_defaults(monkeypatch):
+    # GitHub passes an unset `vars.X` to the job as an empty string.
+    monkeypatch.setenv('CLAUDE_MODEL_NAMES', '')
+    monkeypatch.setenv('CLAUDE_EFFORT', '')
+    assert claude_client.model_names() == [claude_client.DEFAULT_MODELS]
+    client, _ = _client(_message('{}'))
+    assert claude_client.ClaudeClient(object()).effort == claude_client.DEFAULT_EFFORT
