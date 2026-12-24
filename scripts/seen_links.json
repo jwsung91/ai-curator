@@ -1,21 +1,4 @@
 {
-  "2026-11-03": [
-    "https://discourse.openrobotics.org/t/intrinsic-core-released-open-source-ros-compatible-real-time-control-motion-planning-and-more/59457",
-    "https://discourse.openrobotics.org/t/data-collection-framework-update-to-lyrical-jazzy-and-rolling/59439",
-    "https://discourse.openrobotics.org/t/gsoc-2026-scalable-multi-robot-simulation-in-ros-2-and-gazebo/59454",
-    "https://github.com/gazebosim/gz-sim/releases/tag/gz-sim10_10.6.0",
-    "https://openai.com/index/scaling-git-at-openai",
-    "https://openai.com/index/grid-protectors-program",
-    "https://openai.com/index/lifeval",
-    "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-    "https://simonwillison.net/2026/Nov/2/llm/",
-    "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
-    "https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/",
-    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.4.0",
-    "https://www.therobotreport.com/agility-robotics-shareholders-approve-25b-humanoid-spac/",
-    "https://www.therobotreport.com/tutor-intelligence-raises-series-b-to-scale-model-training-robot-deployments/",
-    "https://www.therobotreport.com/gentherm-designs-thermaffyx-protect-move-patients-during-robotic-surgeries/"
-  ],
   "2026-11-04": [
     "https://discourse.openrobotics.org/t/topic-statistics-and-libstatistics-collector-removed-from-rclcpp-in-rolling-makoa-mata-mata/59481",
     "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-10-26/59500",
@@ -305,5 +288,36 @@
     "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
     "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
     "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/"
+  ],
+  "2026-12-24": [
+    "https://discourse.openrobotics.org/t/no-december-cwg-meeting-next-meeting-in-jan-2027/61393",
+    "https://discourse.openrobotics.org/t/risk-based-maintenance-prediction-using-enriched-digital-twins-pundit-project-demo-january-11-2027/61381",
+    "https://discourse.openrobotics.org/t/robotool-cad-native-robotics-kinematics-and-pinocchio-integration-in-freecad/61405",
+    "https://discourse.openrobotics.org/t/2027-ros-winter-school-changsha-hunan-university-jan-17-20-free-training/61401",
+    "https://discourse.openrobotics.org/t/happy-holidays-from-open-rmf-next-gen-prototype-demos/61407",
+    "https://github.com/ros2/rclcpp/releases/tag/33.3.0",
+    "https://github.com/gazebosim/gz-sim/releases/tag/gz-sim10_10.8.0",
+    "https://github.com/ros2/rmw_fastrtps/releases/tag/9.6.4",
+    "https://github.com/ros2/rmw_cyclonedds/releases/tag/4.2.4",
+    "https://github.com/ros2/rosbag2/releases/tag/0.33.6",
+    "https://github.com/ros2/launch/releases/tag/3.11.1",
+    "https://github.com/ros2/rclpy/releases/tag/11.1.1",
+    "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common/releases/tag/v5.2-0",
+    "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros/releases/tag/v5.2-0",
+    "https://openai.com/index/animating-worlds",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "https://pion.ly/blog/the-tragedy-of-webrtc/",
+    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.108.35",
+    "https://spectrum.ieee.org/top-robots-stories-2026",
+    "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
   ]
 }
