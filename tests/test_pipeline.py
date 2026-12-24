@@ -983,3 +983,43 @@ def test_weekly_backfill_week_argument():
     ref = weekly_main.week_reference(['weekly_main.py', '--week', '2026-W51'], kst)
     assert weekly_builder.get_week_dates(ref) == ['2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18']
     assert weekly_main.week_reference(['weekly_main.py'], kst).tzinfo == kst
+
+
+def test_plan_and_review_share_a_cacheable_prefix():
+    import json
+    import quality_pipeline as quality
+    items, plan, report = quality_fixture()
+    responses = iter([plan, report, {'verified': True, 'findings': [], 'removed_entries': [], 'report': report}])
+    calls = []
+
+    def generate(**kwargs):
+        calls.append(kwargs)
+        return types.SimpleNamespace(text=json.dumps(next(responses)))
+
+    client = types.SimpleNamespace(accepts_parts=True, models=types.SimpleNamespace(generate_content=generate))
+    quality.generate_quality_report(items, client=client)
+    plan_parts, draft_parts, review_parts = (call['contents'] for call in calls)
+    assert len(plan_parts) == 2 and plan_parts[0] == review_parts[0]
+    assert '<sources>' in plan_parts[0] and plan_parts[0].rstrip().endswith('</sources>')
+    assert '원문 입력:' not in draft_parts[0] and '<plan>' in draft_parts[0]
+    assert '<plan>' in review_parts[1] and '<draft>' in review_parts[1]
+
+
+def test_stage_prompts_carry_selection_priorities_and_one_item_rule():
+    import json
+    import quality_pipeline as quality
+    from prompt_policy import STYLE
+    items, plan, report = quality_fixture()
+    responses = iter([plan, report, {'verified': True, 'findings': [], 'removed_entries': [], 'report': report}])
+    calls = []
+
+    def generate(**kwargs):
+        calls.append(kwargs)
+        return types.SimpleNamespace(text=json.dumps(next(responses)))
+
+    client = types.SimpleNamespace(models=types.SimpleNamespace(generate_content=generate))
+    quality.generate_quality_report(items, client=client)
+    prompt = calls[0]['contents']
+    assert '## 선별 기준' in prompt
+    assert '긴 설명은 생략' not in prompt and '1~3문장' in STYLE
+    assert '같은 source_id의 evidence에서 그대로 복사' in prompt
