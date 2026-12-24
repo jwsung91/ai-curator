@@ -174,8 +174,7 @@ def output_schema(kind, stage):
 def _generate(client, models, prompt, schema=None):
     """`prompt` is a string or a list of parts whose concatenation is the whole prompt.
 
-    A client that sets `accepts_parts` gets the list, so it can cache the first part (the
-    instructions and sources that the plan and review stages share); others get one string.
+    A client that sets `accepts_parts` gets the list as separate text blocks; others get one string.
     """
     if isinstance(prompt, str):
         prompt = [prompt]
@@ -260,7 +259,7 @@ def _generate_quality_report(items, kind, report_date, client, model, trace_out)
     sources = json.dumps(packet, ensure_ascii=False)
     trace = trace_out if trace_out is not None else []
     instructions = f'{ROLE}\n{GROUNDING}\n{SELECTION}\n{SECTIONS}\n{STYLE}\n{POLICY}\n'
-    # Plan and review both start with exactly this text, so Claude can read it from cache the second time.
+    # Plan and review both start with this text (instructions, then the sources).
     shared = instructions + '\n원문 입력:\n<sources>\n' + sources + '\n</sources>\n'
     plan_prompt = [shared, '''
 지금은 선별·근거 추출 단계입니다. 리포트를 쓰지 말고 모든 입력의 채택/제외를 결정하세요.

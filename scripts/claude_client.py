@@ -104,18 +104,16 @@ def json_config(schema=None):
 def content_blocks(contents):
     """A prompt string, or a list of parts, as text blocks.
 
-    With more than one part, the first part (the instructions and sources that the plan and
-    review stages share) gets a cache breakpoint, so the second stage reads it from cache.
+    No cache breakpoint: on the Dec 24 run the plan and review stages each wrote the shared
+    part to the cache and never read it (their output schemas differ), so the 1.25x cache
+    write only added cost.
     """
     parts = [contents] if isinstance(contents, str) else [part for part in contents if part]
-    blocks = [{'type': 'text', 'text': part} for part in parts]
-    if len(blocks) > 1:
-        blocks[0]['cache_control'] = {'type': 'ephemeral'}
-    return blocks
+    return [{'type': 'text', 'text': part} for part in parts]
 
 
 class ClaudeClient:
-    # quality_pipeline sends prompts as parts to clients that set this, so the shared prefix can be cached.
+    # quality_pipeline sends prompts as parts to clients that set this.
     accepts_parts = True
 
     def __init__(self, client, effort=None):
