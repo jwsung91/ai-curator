@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T10:09:59+09:00",
+  "items": [
+    {
+      "title": "rost2: the ros2 CLI rewritten in Rust, with a diagnose command for AI agents",
+      "link": "https://discourse.openrobotics.org/t/rost2-the-ros2-cli-rewritten-in-rust-with-a-diagnose-command-for-ai-agents/61437",
+      "summary": "Hi all, I rewrote the ros2 command line in Rust. It is called rost2. It has all 20 commands of ROS 2 Lyrical, it is one file, and it does not need Python. ros2 topic list takes 0.52 s on my computer, rost2 topic list takes 0.006 s. I also added some commands for AI agents. rost2 diagnose watches the robot for a few seconds and tells you what is wrong, for example a publisher that is BEST_EFFORT while the subscriber wants RELIABLE. rost2 mcp gives this to Claude or Codex. It can look at the robot but it cannot move it. I tested it with the same AI (Claude Sonnet) on the same broken robot, 12 different problems, 3 runs each: with the ros2 CLI: usually 79 seconds to find the problem, slowest 14 minutes with rost2: usually 26 seconds, slowest 2 minutes Both found the problem every time. What you should know: The robot in this test is simulated, and I made the 12 problems myself. I compared rost2 with the real ros2 in 2,889 checks on Lyrical. It works on older distros too, but the help texts and some output look like Lyrical. Python launch files that import rclpy or numpy do not load yet. It is version 0.1.0. While comparing I also found some bugs in ros2 itself. For example ros2 interf",
+      "publishedAt": "2026-12-24T20:59:38+00:00",
+      "updatedAt": "2026-12-24T20:59:38+00:00",
+      "source": "ROS2 Discourse",
+      "section_hint": "로보틱스",
+      "articleText": "rost2: the ros2 CLI rewritten in Rust, with a diagnose command for AI agents - Projects - Open Robotics Discourse rost2: the ros2 CLI rewritten in Rust, with a diagnose command for AI agents Projects tools , agent , cli , release , ros2 NelsenEW December 24, 2026, 8:59pm 1 Hi all, I rewrote the ros2 command line in Rust. It is called rost2. It has all 20 commands of ROS 2 Lyrical, it is one file, and it does not need Python. ros2 topic list takes 0.52 s on my computer, rost2 topic list takes 0.006 s. I also added some commands for AI agents. rost2 diagnose watches the robot for a few seconds and tells you what is wrong, for example a publisher that is BEST_EFFORT while the subscriber wants RELIABLE. rost2 mcp gives this to Claude or Codex. It can look at the robot but it cannot move it. I tested it with the same AI (Claude Sonnet) on the same broken robot, 12 different problems, 3 runs each: with the ros2 CLI: usually 79 seconds to find the problem, slowest 14 minutes with rost2: usually 26 seconds, slowest 2 minutes Both found the problem every time. What you should know: The robot in this test is simulated, and I made the 12 problems myself. I compared rost2 with the real ros2 in 2,889 checks on Lyrical. It works on older distros too, but the help texts and some output look like Lyrical. Python launch files that import rclpy or numpy do not load yet. It is version 0.1.0. While comparing I also found some bugs in ros2 itself. For example ros2 interface show sensor_msgs/msg/Image prints CompressedImage. The list is in the README. Install, benchmark and how I tested it: GitHub - NelsenEW/rost2: The ros2 command line in Rust, made for AI agents. One call finds what is wrong with a robot. All 20 ros2 commands, one file, no Python. · GitHub If you have a real robot, please run your usual command in both. If the output is different, that is a bug and I want to know. Nelsen peci1 December 25, 2026, 12:30am 2 NelsenEW: For example ros2 interface show sensor_msgs/msg/Image prints CompressedImage. Outch! I can confirm this on Lyrical… Related topics Topic Replies Views Activity Scry — debug your ROS 2 robot from your phone, with an AI assistant Projects ros2 0 185 June 21, 2026 Ros2-detective: LLM-powered CLI that diagnoses TF and transform failures from your running robot Projects 0 55 December 18, 2026 `ros2ai` next-gen command line interface ROS General ros2 , openai , cli , ai 8 4696 April 17, 2024 Built a free CLI to diagnose ROS2 multi-machine setups: pip install ros2forge ROS Ideas ros2 , cli 2 126 May 23, 2026 Amazing ROS 2 MCP: Native ROS 2 MCP server for AI-assisted robotics agents Projects ros2 , ai , mcp 0 369 June 4, 2026",
+      "articleUrl": "https://discourse.openrobotics.org/t/rost2-the-ros2-cli-rewritten-in-rust-with-a-diagnose-command-for-ai-agents/61437",
+      "articleFetchedAt": "2026-12-25T01:10:11.004377+00:00",
+      "articleStatus": "fetched"
+    },
+    {
+      "title": "ROS PMC Minutes for December 22, 2026",
+      "link": "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-22-2026/61422",
+      "summary": "The ROS PMC meeting for this week was on Tuesday, December 22, 2026. The notes from the meeting are available at ROS PMC weekly meeting agenda . Attendance was low because of the holidays, so several items were deferred to January. ROS PMC Business [@ahcorde ] Changes to the ROS 2 charter for PMC member status (osra-policies-and-procedures#26 ) There is general agreement on the changes. The formal vote will be in January 2027. No meeting on Dec 29, 2026. @ahcorde will check whether enough people can attend on Jan 5, 2027. Regular Business Buildfarm update The buildfarm builds and tests ROS packages across all supported distributions and platforms. This section covers new issues, current priorities, and infrastructure changes that affect maintainers. [@miguelgonrod ] ROS 2 buildfarm wrapped: a look back at the year’s buildfarm issues link . Issues: geometry2#1066 : tf2_ros_test_transform_listener times out without any output in the Connext nightly builds on Ubuntu Jammy and Noble (Humble and Jazzy). No similar logs had been seen before. Priorities: PTAL Buildfarm Issues Dashboard , known issues tab (25 old open issues). Waffle note-taker Waffle is a weekly meeting where maintainers ",
+      "publishedAt": "2026-12-24T15:26:21+00:00",
+      "updatedAt": "2026-12-24T15:26:21+00:00",
+      "source": "ROS2 Discourse",
+      "section_hint": "로보틱스",
+      "articleText": "ROS PMC Minutes for December 22, 2026 - Projects - Open Robotics Discourse ROS PMC Minutes for December 22, 2026 Projects ahcorde December 24, 2026, 3:26pm 1 The ROS PMC meeting for this week was on Tuesday, December 22, 2026. The notes from the meeting are available at ROS PMC weekly meeting agenda . Attendance was low because of the holidays, so several items were deferred to January. ROS PMC Business [@ahcorde ] Changes to the ROS 2 charter for PMC member status (osra-policies-and-procedures#26 ) There is general agreement on the changes. The formal vote will be in January 2027. No meeting on Dec 29, 2026. @ahcorde will check whether enough people can attend on Jan 5, 2027. Regular Business Buildfarm update The buildfarm builds and tests ROS packages across all supported distributions and platforms. This section covers new issues, current priorities, and infrastructure changes that affect maintainers. [@miguelgonrod ] ROS 2 buildfarm wrapped: a look back at the year’s buildfarm issues link . Issues: geometry2#1066 : tf2_ros_test_transform_listener times out without any output in the Connext nightly builds on Ubuntu Jammy and Noble (Humble and Jazzy). No similar logs had been seen before. Priorities: PTAL Buildfarm Issues Dashboard , known issues tab (25 old open issues). Waffle note-taker Waffle is a weekly meeting where maintainers triage incoming issues and pull requests that haven’t been otherwise acted upon. One person per week is assigned to be the “waffle note-taker” to both take notes in the meeting to keep the meeting as efficient as possible. Baffle maker Dec 10, 2026 - @andrew_symington Jan 7, 2027 - [TBD] Rosdistro assignments Rosdistro is a weekly assignment to monitor incoming issues and pull requests in GitHub - ros/rosdistro . Two people per week are assigned to be the rosdistro maintainers. Dec 15, 2026 - Dec 22, 2026 - @ahcorde and Michael [SURNAME] Dec 22, 2026 - Jan 5, 2027 - @ahcorde will do a rosdistro pass over the holidays. Release Management Release Management tracks the status of upcoming releases, patches, and syncs across the active ROS distributions. Christophe Bédard (Humble) No update. Yadunund Vijay (Rolling) No update. @marcogg (Jazzy) Jazzy sync is out (Dec 22, 2026). @cottsay (Kilted) End-of-Life. Shane Loretz (Lyrical) No update. Working Group Updates ROS Office Hours Last Meeting: Dec 11, 2026 Next Meeting: Dec 25, 2026 [TO CONFIRM] Client Library Working Group (Skyler Medeiros) Last Meeting: Dec 18, 2026 @jmachowinski : two PRs need to be escalated to the PMC. They are postponed to January because of low attendance, and @ahcorde will add them to the first January agenda ([LINK], [LINK]). Accelerated Memory Transport Working Group (@ahcorde ) Last Meeting: Dec 9, 2026 Next Meeting: Dec 23, 2026 A new benchmark runs on every vendor’s hardware. Implementing rosidl buffer backends inside Gazebo, with Zenoh, significantly improved performance. This was presented to the Gazebo PMC for possible cross-project integration, and @ahcorde will present it to the ROS PMC after the holidays. ROSGraph Working Group (Emerson Knapp) Last Meeting: Dec 8, 2026 Next Meeting: Dec 22, 2026, 12:00 PM SIG Physical AI (@yadunund ) Last Meeting: Dec 9, 2026 Next Meeting: Jan 8, 2027 [@tfoote ] The TGC approved turning the SIG into a full project, Project EAiSy, expected to start in January 2027. FYI only, no action needed from the PMC. Agenda [@tfoote ] Rewrite of the rosdistro cache crawler (rosdistro#209 , WIP for CI validation) The cache now holds much more: package.xml files, launch files, changelogs, READMEs, metadata, GitHub stars and ROS Index data. Fetches run in parallel. The ROS Index job went from 4.5 hours on four buildfarm executors to 35 to 45 minutes on a GitHub runner, with no extra network access. The design is modular, so it can later track URDF references and NoDL definitions. @tfoote will split it into smaller stacked PRs for the infrastructure team to review. Proof-of-concept AI plugins for Claude and Antigravity use the cache to answer package questions locally (rosdistro_agy ). MCP servers, embedded in the plugins or hosted separately, can serve all of index.ros.org ’s content without network requests. @tfoote will test and refine them before announcing them on Discourse. [@claraberendsen ] rosdistro-conformity (repo ) An experimental policy-as-code check with OPA and Rego rules. It checks package.xml conformity (REP 149) and finds undeclared transitive dependencies, daily, for every repository in the active ROS 2 distributions. @andrew_symington : strict dependency checks are essential for Bazel, and will greatly reduce the number of patches needed. @tfoote and @cottsay discussed integrating it with the new cache, and noted circular dependency problems in Rolling. @claraberendsen will formalize the checks for rosdistro_reviewer , and work with @tfoote on using the new cache. The results could also show up as compliance reports on ROS Index. Please try it out and send feedback. The cache crawler and plugins will come back to a meeting with more PMC members present. Related topics Topic Replies Views Activity ROS PMC Minutes for March 3, 2026 ROS PMC 0 159 March 5, 2026 ROS PMC Minutes for December 15, 2026 Projects ros2 , pmc 0 76 December 15, 2026 ROS PMC Minutes for December 8, 2026 Projects ros2 , pmc 0 61 December 11, 2026 ROS PMC Minutes for July 14, 2026 ROS PMC ros , minutes , pmc 0 154 July 14, 2026 ROS PMC Minutes for March 17, 2026 ROS PMC 0 159 March 17, 2026",
+      "articleUrl": "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-22-2026/61422",
+      "articleFetchedAt": "2026-12-25T01:10:11.009269+00:00",
+      "articleStatus": "fetched"
+    },
+    {
+      "title": "Ollama v0.40.26",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "summary": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API (#20733 ) /v1/chat/completions no longer returns an error when an earlier tool call has empty arguments (#20595 ) Fixed the macOS install script failing to launch Ollama on some systems (#16640 ) Clearer docs on cloud model authentication (#20763 ) New Contributors @BeauDevCode made their first contribution in #16640 Full Changelog : v0.40.25...v0.40.26",
+      "source": "GitHub (Ollama)",
+      "updatedAt": "2026-12-25T00:38:52+00:00",
+      "releaseTag": "v0.40.26",
+      "isPrerelease": false,
+      "section_hint": "AI",
+      "articleStatus": "unavailable:HTTPError"
+    },
+    {
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective customers wary. Some robotics companies are therefore taking a different approach: robots with humanlike upper bodies but wheeled bases instead of legs and feet. Such designs aren’t ideal for deployment in less structured environments like homes, which are full of such things as stairs and narrow doorways, but they’re well suited for more predictable environments like factories and warehouses. The hope is that trading off some capability will yield more near-term scalability. One of the leading companies betting on wheels is Walden Robotics , which emerged from stealth in July 2026 as a spin-off of",
+      "publishedAt": "2026-12-24T14:00:03+00:00",
+      "updatedAt": "2026-12-24T14:00:03+00:00",
+      "source": "IEEE Spectrum",
+      "section_hint": "트렌드",
+      "articleText": "Robotics Magazine Feature Humanoid Robots Humanoid Robots Take a Step Back From Legs 2027 will see more wheeled humanoids in a bid to improve safety Evan Ackerman 5h 5 min read Walden Robotics believes that its humanoid robot, which uses a wheeled base, is a more practical and safer approach than a robot with legs. Walden Robotics The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective customers wary. Some robotics companies are therefore taking a different approach: robots with humanlike upper bodies but wheeled bases instead of legs and feet. Such designs aren’t ideal for deployment in less structured environments like homes, which are full of such things as stairs and narrow doorways, but they’re well suited for more predictable environments like factories and warehouses. The hope is that trading off some capability will yield more near-term scalability. One of the leading companies betting on wheels is Walden Robotics , which emerged from stealth in July 2026 as a spin-off of Toyota Research Institute . In 2027, Walden plans to scale the production version of its Walden 1 wheeled humanoid, and expand commercial partnerships with companies that include Toyota and Samsung . “There are many reasons to build a robot with legs,” says Walden cofounder and CEO Russ Tedrake . “But the question is, what’s the addressable market, and what percentage of it is covered by a wheeled base? I think it’s a very high percentage.” The Case for Wheeled Humanoids There are also many reasons to avoid legged humanoids. One issue is battery life. Legs have to constantly work just to hold the robot upright, whereas wheels don’t consume power when they’re not moving. What’s more, a bipedal robot that’s powerful enough to match a human in lifting capacity needs a large battery, which needs a heavy frame and more powerful motors, which in turn require an even larger battery. Legged robots are also inherently unstable. They rely on dynamic stability, which means that the robot must continuously make small adjustments to its position to keep from falling. Even so, falling is inevitable. “With a bipedal robot, falling is the event that sets the requirements on all of your components—they will experience forces during a fall that they never would during normal operation,” Tedrake explains. “If you can have a robot that doesn’t fall, that changes the design space considerably.” Greater design flexibility can mean increased efficiency and reliability, along with lower cost. If a legged robot falls, it can damage itself and, more importantly, anyone nearby. That’s why bipedal humanoids deployed in warehouses or factories are typically required to remain behind safety barriers. To date, the only bipedal humanoid to directly address this safety issue is Agility Robotics’ recently announced Digit 5 , which will lower itself to the ground and disable its motors whenever it detects a person approaching. It’s an effective solution, if not an elegant one. Wheeled robots don’t have these issues. An Emerging Market for Wheeled Humanoids? “I think a lot of people underestimate safety,” says Tedrake. “The biggest advantage for a humanoid robot with wheels is that factories already have safety cases built around autonomous mobile robots with wheels. We can piggyback on that. Legged robots cannot.” Nick Paine , CTO of the Austin, Texas–based robotics company Apptronik , agrees. “There are more mature standards out there for wheel platforms than there are for legged platforms.” The companies building legged humanoids can’t simply make their platforms safe by applying existing technology, says Paine. “It’s a bit of a science project. It’s possible, but there’s nondeterministic work involved to get there.” While Apptronik offers a legged version of its Apollo robot, the wheeled option offers many advantages where legs aren’t necessary. Apptronik Apptronik, a spin-off of the Human Centered Robotics Lab at the University of Texas at Austin , has been developing legged humanoid robots since 2016 but is now also pursuing wheeled robots. The company’s most recent humanoid robot, Apollo 2 , can use either legs or a wheeled base. Paine says that, for now, most of the company’s customers aren’t looking for legs. “In the environments where you can safely deploy these robots, we’re hearing from the market that a wheeled base is a more desirable and higher performing product than we could field today with a legged platform.” Walden and Apptronik aren’t the only companies commercializing wheeled humanoids. Among the major players, Sunday , based in California, is developing its behatted wheeled humanoid for household use. China is also also investing heavily in this form factor, backing big humanoid companies, including Agibot , Galbot , and Sharpa . Even Agility Robotics , which deployed the first commercial bipedal humanoid robot in 2024 , is starting to consider alternatives to legs, showing an artistic concept of a wheeled base as part of its September 2026 announcement of Digit 5. The Case for Humanoids With Legs Still, there are many contexts in which legs are better than wheels. Legs can navigate stairs, ladders, and complex terrain, while wheels can run into trouble with things most humans might not even notice, like cords, floormats, or the seams in a concrete floor. In 2023, Amazon began testing Agility’s Digit humanoids in one of its older warehouses, looking for a way to add automation to human spaces. “Our buildings are easy for people to navigate,” then director of engineering at Amazon Global Robotics Emily Vetterick explained at the time. “But even small obstructions become barriers that a wheeled robot might struggle with, and where a walking robot might not.” AGIBOT G2 wheeled humanoids work on a consumer electronics assembly line. Mobility keeps the robots flexible, but legs are unnecessary in these kinds of environments. AGIBOT Legged robots are also more adaptable in the way they handle loads. They can alter their base of support in the same way that humans can—by, say, extending a leg to provide extra stability when picking up something in front of them. This is an important feature for robots that have to lift heavy objects, especially if those objects are near the floor or high on a shelf. More broadly, robots that can do work the way that people do are easier for customers to fit into existing workflows built around humans. As Agility cofounder Jonathan Hurst wrote in a 2019 IEEE Spectrum article , “In a world designed for bipeds, no mobility platform could be as versatile as a legged robot.” A final reason why we’re seeing so many bipedal robots is that robots that look like people and have the same capabilities as we do have captured the imagination of investors and the public. This is more of an emotional argument for legs, but it could be the most influential of all. One Small Step for Humanoids In the long term, both Paine and Tedrake are optimistic about the bipedal humanoid design. “I still do believe that legs are the ultimate version of humanoids that have practical benefit,” Paine says. Tedrake agrees: “If the goal is to achieve a general-purpose capability, maybe that’s legs. But in the short term, it’s really about what customers are ready for.” Walden and Apptronik are proceeding carefully. Moving from wheeled bases to legs will require safety standards and certifications. The International Organization for Standardization is currently developing ISO 25785-1 , a set of requirements that addresses the “safety requirements for dynamically stable industrial mobile robots,” but it likely won’t be finalized until 2028. Even then, a general-purpose humanoid may be more of a technological aspiration than a mass-market product. “It’s ironic,” Tedrake says. “I thought about legs for 20 years. That’s the class I teach at MIT . But at some point, we just have to be practical. How much does it cost? What jobs can it do? How fast can it do them? And is it safe? I like my chances better with wheels.” From Your Site Articles The Robot I Didn’t Expect to Build › Hello Robot Sets the Standard for Practical, Safe Home Robots › Walden Robotics Partners With Toyota on Practical Humanoids › Related Articles Around the Web Wheeled Humanoid Robots — Catalog 2026 | HumanoidHub › Wheels in Humanoid Robots - Capabilities & Functions › Wheels - ROBOTS: Your Guide to the World of Robotics › legged robots wheeled robots bipedal robots industrial robots humanoid robots Evan Ackerman Evan Ackerman is a senior editor at IEEE Spectrum . Since 2007, he has written over 6,000 articles on robotics and technology. He has a degree in Martian geology and is excellent at playing bagpipes. Telecommunications News The Top 5 Telecom Stories of 2026 4h 4 min read AI Energy Sponsored Article Computing Can Microfluidics Solve the Biggest Data Center Cooling Challenges? 23 Dec 2026 9 min read AI Magazine Feature Computing AI’s Next New Thing Could Be an Old Idea 22 Dec 2026 7 min read",
+      "articleUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "articleFetchedAt": "2026-12-25T01:10:10.964522+00:00",
+      "articleStatus": "fetched"
+    }
+  ],
+  "report": {
+    "one_sentence_summary": "ROS PMC 회의록의 Kilted End-of-Life 표기와 Jazzy sync, Rust 기반 ros2 CLI 대안 rost2 0.1.0, Ollama v0.40.26의 tool calling 관련 오류 수정, 휠 기반 휴머노이드의 장단점 비교",
+    "cross_insight": "- 해석: ROS PMC 회의록의 개념 증명 AI 플러그인은 패키지 관련 질문에, rost2 mcp는 로봇 상태 조회에 초점을 두어, 두 사례 모두 Claude 같은 AI 도구에 ROS 정보를 제공하는 접근을 보여줍니다 [1, 2]",
+    "section_robotics": "- **ROS PMC 회의록: Kilted End-of-Life 표기, Jazzy sync, rosdistro 캐시 크롤러 재작성**: 릴리스 관리 항목에서 Kilted가 End-of-Life로 표기되고 Jazzy sync가 나왔으며, Humble·Jazzy의 Connext nightly 빌드(Ubuntu Jammy·Noble)에서는 tf2_ros_test_transform_listener가 출력 없이 타임아웃되는 문제(geometry2#1066)가 보고되었습니다. 재작성 중인 rosdistro 캐시 크롤러(rosdistro#209, WIP)로 ROS Index 작업이 buildfarm executor 4개 기준 4.5시간에서 GitHub runner 기준 35~45분으로 줄었다고 하며, 이 캐시로 패키지 질문에 로컬에서 답하는 Claude·Antigravity용 개념 증명 플러그인은 정식 공지 전 테스트와 개선이 예정되어 있습니다. OPA·Rego 규칙으로 package.xml의 REP 149 적합성과 선언되지 않은 전이 의존성을 검사하는 실험적 도구 rosdistro-conformity, Gazebo 내부에 Zenoh와 함께 rosidl buffer backend를 구현해 성능이 크게 개선되었다는 Accelerated Memory Transport Working Group의 보고도 다룹니다 [2]\n- **rost2 0.1.0: Rust로 다시 작성한 ros2 CLI와 diagnose 명령**: ROS 2 Lyrical의 명령 20개를 Python 없이 단일 파일로 제공하고(작성자 컴퓨터에서 topic list는 ros2 0.52초, rost2 0.006초), rost2 diagnose는 로봇을 몇 초간 관찰해 BEST_EFFORT publisher와 RELIABLE을 요구하는 subscriber의 불일치 같은 문제를 알려주며, rost2 mcp는 이를 Claude나 Codex에 제공하되 로봇을 조회만 할 뿐 움직일 수는 없습니다. 작성자가 직접 만든 문제 12개를 시뮬레이션 로봇에서 Claude Sonnet으로 3회씩 시험한 결과 ros2 CLI는 보통 79초(최장 14분), rost2는 보통 26초(최장 2분)가 걸렸고 양쪽 모두 매번 문제를 찾았습니다. Lyrical에서 실제 ros2와 2,889개 검사로 비교했고 이전 배포판에서도 동작하지만 도움말과 일부 출력은 Lyrical 형식이며, rclpy나 numpy를 import하는 Python launch 파일은 아직 로드되지 않고, 비교 중 ros2 interface show sensor_msgs/msg/Image가 CompressedImage를 출력하는 ros2 자체 버그도 발견해 다른 사용자가 Lyrical에서 이를 확인했습니다 [1]",
+    "section_devtools": "- **Ollama v0.40.26: tool calling 안정성, MLX runner 프롬프트 캐시, API 오류 수정**: 이전 tool call의 인수가 비어 있을 때 /v1/chat/completions가 오류를 반환하던 문제와 일부 시스템에서 macOS 설치 스크립트가 Ollama를 실행하지 못하던 문제를 수정하고, Muse Glimmer 1.0과 1.5의 tool calling 안정성을 개선했습니다. 릴리스 설명에 따르면 MLX runner는 클라이언트가 응답을 수정해 다시 보내도 프롬프트 캐시를 유지해 Claude Code의 응답이 빨라졌고, OpenAI 호환 Responses API에서는 긴 응답의 스트리밍이 빨라졌습니다 [3]",
+    "section_industry": "- **휠 기반 휴머노이드: Walden Robotics와 Apptronik이 말하는 바퀴의 장점과 한계**: 휴머노이드가 아직 대규모 상업 환경에 배치된 적이 없다고 설명하며, 휠 기반은 공장·창고처럼 예측 가능한 환경에 적합하지만 계단과 좁은 문이 있는 가정에는 이상적이지 않고 전선이나 바닥 매트 같은 작은 장애물에서도 문제를 겪을 수 있다고 비교합니다. Walden CEO Russ Tedrake는 공장에 이미 바퀴형 자율이동로봇 중심의 안전 근거가 있다는 점을 가장 큰 장점으로 꼽았고, Walden은 2027년에 Walden 1 양산 버전을 확대하고 Toyota, Samsung 등과의 상업 파트너십을 넓힐 계획이며, 다리와 휠 베이스를 모두 지원하는 Apollo 2를 내놓은 Apptronik의 CTO Nick Paine은 현재 고객 대부분이 다리를 찾지 않는다고 말합니다. 동적으로 안정화되는 산업용 이동 로봇의 안전 요구사항인 ISO 25785-1은 개발 중으로, 2028년 이전에는 확정되지 않을 가능성이 높다고 합니다 [4]"
+  },
+  "qualityAudit": {
+    "version": 2,
+    "plan": {
+      "entries": [
+        {
+          "title": "ROS PMC 회의록(2026-12-22): Kilted End-of-Life 표기, Jazzy sync, rosdistro 캐시 크롤러 재작성",
+          "section": "section_robotics",
+          "reason": "Kilted의 End-of-Life 상태와 Jazzy sync 등 배포판 운영에 필요한 정보와 함께, rosdistro 캐시 재작성·의존성 검사 도구 등 ROS 패키지 인프라의 변경 방향을 확인할 수 있습니다.",
+          "source_ids": [
+            2
+          ],
+          "facts": [
+            {
+              "source_id": 2,
+              "statement": "릴리스 관리 항목에서 Kilted는 End-of-Life로 표기되었습니다.",
+              "quote": "(Kilted) End-of-Life."
+            },
+            {
+              "source_id": 2,
+              "statement": "Jazzy sync가 2026-12-22에 나왔습니다.",
+              "quote": "Jazzy sync is out (Dec 22, 2026)."
+            },
+            {
+              "source_id": 2,
+              "statement": "Connext nightly 빌드(Ubuntu Jammy·Noble, Humble·Jazzy)에서 tf2_ros_test_transform_listener가 출력 없이 타임아웃되는 문제(geometry2#1066)가 보고되었습니다.",
+              "quote": "times out without any output in the Connext nightly builds on Ubuntu Jammy and Noble (Humble and Jazzy)"
+            },
+            {
+              "source_id": 2,
+              "statement": "재작성 중인 rosdistro 캐시 크롤러(rosdistro#209, CI 검증을 위한 WIP)로 ROS Index 작업 시간이 buildfarm executor 4개 기준 4.5시간에서 GitHub runner 기준 35~45분으로 줄었다고 보고되었습니다.",
+              "quote": "The ROS Index job went from 4.5 hours on four buildfarm executors to 35 to 45 minutes on a GitHub runner, with no extra network access."
+            },
+            {
+              "source_id": 2,
+              "statement": "Claude와 Antigravity용 개념 증명 AI 플러그인이 이 캐시를 사용해 패키지 관련 질문에 로컬에서 답합니다. 정식 공지 전에 테스트와 개선이 예정되어 있습니다.",
+              "quote": "Proof-of-concept AI plugins for Claude and Antigravity use the cache to answer package questions locally"
+            },
+            {
+              "source_id": 2,
+              "statement": "실험적 도구 rosdistro-conformity는 OPA와 Rego 규칙으로 package.xml 적합성(REP 149)을 검사하고 선언되지 않은 전이 의존성을 찾습니다.",
+              "quote": "An experimental policy-as-code check with OPA and Rego rules."
+            },
+            {
+              "source_id": 2,
+              "statement": "Accelerated Memory Transport Working Group은 Gazebo 내부에 Zenoh와 함께 rosidl buffer backend를 구현해 성능이 크게 개선되었다고 보고했습니다.",
+              "quote": "Implementing rosidl buffer backends inside Gazebo, with Zenoh, significantly improved performance."
+            }
+          ]
+        },
+        {
+          "title": "rost2 0.1.0: Rust로 다시 작성한 ros2 CLI와 AI 에이전트용 diagnose 명령",
+          "section": "section_robotics",
+          "reason": "Python 없이 단일 파일로 동작하는 ros2 CLI 대안과 QoS 불일치 등을 찾는 진단 명령을 소개하며, 작성자가 테스트 조건과 미지원 사항을 함께 공개해 도입 여부를 판단하는 데 도움이 됩니다.",
+          "source_ids": [
+            1
+          ],
+          "facts": [
+            {
+              "source_id": 1,
+              "statement": "rost2는 ROS 2 Lyrical의 명령 20개를 모두 제공하는 단일 파일 도구이며 Python이 필요하지 않습니다.",
+              "quote": "It has all 20 commands of ROS 2 Lyrical, it is one file, and it does not need Python."
+            },
+            {
+              "source_id": 1,
+              "statement": "작성자의 컴퓨터에서 ros2 topic list는 0.52초, rost2 topic list는 0.006초가 걸렸습니다.",
+              "quote": "ros2 topic list takes 0.52 s on my computer, rost2 topic list takes 0.006 s."
+            },
+            {
+              "source_id": 1,
+              "statement": "rost2 diagnose는 로봇을 몇 초간 관찰해 BEST_EFFORT publisher와 RELIABLE을 요구하는 subscriber의 불일치 같은 문제를 알려줍니다.",
+              "quote": "rost2 diagnose watches the robot for a few seconds and tells you what is wrong"
+            },
+            {
+              "source_id": 1,
+              "statement": "rost2 mcp는 이 기능을 Claude나 Codex에 제공하며, 로봇을 조회할 수 있지만 움직일 수는 없습니다.",
+              "quote": "It can look at the robot but it cannot move it."
+            },
+            {
+              "source_id": 1,
+              "statement": "작성자가 Claude Sonnet으로 문제 12개를 3회씩 시험한 결과, 문제를 찾는 데 ros2 CLI는 보통 79초(최장 14분), rost2는 보통 26초(최장 2분)가 걸렸고 양쪽 모두 매번 문제를 찾았습니다.",
+              "quote": "with rost2: usually 26 seconds, slowest 2 minutes Both found the problem every time."
+            },
+            {
+              "source_id": 1,
+              "statement": "시험에 쓴 로봇은 시뮬레이션이며 문제 12개는 작성자가 직접 만들었습니다.",
+              "quote": "The robot in this test is simulated, and I made the 12 problems myself."
+            },
+            {
+              "source_id": 1,
+              "statement": "이전 배포판에서도 동작하지만 도움말과 일부 출력은 Lyrical 형식으로 표시됩니다.",
+              "quote": "It works on older distros too, but the help texts and some output look like Lyrical."
+            },
+            {
+              "source_id": 1,
+              "statement": "rclpy나 numpy를 import하는 Python launch 파일은 아직 로드되지 않습니다. 버전은 0.1.0입니다.",
+              "quote": "Python launch files that import rclpy or numpy do not load yet. It is version 0.1.0."
+            },
+            {
+              "source_id": 1,
+              "statement": "비교 과정에서 ros2 자체의 버그도 발견되었으며, 예로 ros2 interface show sensor_msgs/msg/Image가 CompressedImage를 출력합니다.",
+              "quote": "ros2 interface show sensor_msgs/msg/Image prints CompressedImage."
+            }
+          ]
+        },
+        {
+          "title": "Ollama v0.40.26: tool calling 안정성, MLX runner 프롬프트 캐시, API 오류 수정",
+          "section": "section_devtools",
+          "reason": "빈 인수의 tool call로 인한 /v1/chat/completions 오류와 macOS 설치 스크립트 문제를 수정하고, Claude Code·Responses API 사용 시의 응답 속도 개선을 담아 로컬 추론 사용자가 업데이트를 판단하는 데 유용합니다.",
+          "source_ids": [
+            3
+          ],
+          "facts": [
+            {
+              "source_id": 3,
+              "statement": "이전 tool call의 인수가 비어 있을 때 /v1/chat/completions가 오류를 반환하던 문제가 수정되었습니다.",
+              "quote": "/v1/chat/completions no longer returns an error when an earlier tool call has empty arguments"
+            },
+            {
+              "source_id": 3,
+              "statement": "Muse Glimmer 1.0과 1.5의 tool calling 안정성이 개선되었습니다.",
+              "quote": "More reliable tool calling with Muse Glimmer 1.0 and 1.5"
+            },
+            {
+              "source_id": 3,
+              "statement": "MLX runner에서 클라이언트가 응답을 수정해 다시 보내도 프롬프트 캐시가 유지되어 Claude Code의 응답이 빨라졌다고 설명합니다.",
+              "quote": "the prompt cache is now kept when a client edits a reply before sending it back"
+            },
+            {
+              "source_id": 3,
+              "statement": "OpenAI 호환 Responses API에서 긴 응답의 스트리밍이 빨라졌다고 설명합니다.",
+              "quote": "Faster streaming of long responses through the OpenAI-compatible Responses API"
+            },
+            {
+              "source_id": 3,
+              "statement": "일부 시스템에서 macOS 설치 스크립트가 Ollama를 실행하지 못하던 문제가 수정되었습니다.",
+              "quote": "Fixed the macOS install script failing to launch Ollama on some systems"
+            }
+          ]
+        },
+        {
+          "title": "휠 기반 휴머노이드: Walden Robotics와 Apptronik이 다리 대신 바퀴를 택하는 이유",
+          "section": "section_industry",
+          "reason": "안전 표준, 배터리, 비용, 적용 환경을 기준으로 휠 기반과 이족 보행 휴머노이드의 장단점을 업계 인터뷰와 함께 비교해 상용화 방향과 플랫폼 선택을 이해하는 데 도움이 됩니다.",
+          "source_ids": [
+            4
+          ],
+          "facts": [
+            {
+              "source_id": 4,
+              "statement": "기사는 휴머노이드 로봇이 아직 대규모 상업 환경에 배치된 적이 없다고 설명합니다.",
+              "quote": "humanoid robots have yet to be deployed in any large-scale commercial setting"
+            },
+            {
+              "source_id": 4,
+              "statement": "휠 기반 설계는 계단과 좁은 문이 있는 가정처럼 덜 구조화된 환경에는 이상적이지 않지만 공장·창고 같은 예측 가능한 환경에는 적합하다고 설명합니다.",
+              "quote": "they’re well suited for more predictable environments like factories and warehouses"
+            },
+            {
+              "source_id": 4,
+              "statement": "Walden은 2027년에 휠 기반 휴머노이드 Walden 1의 양산 버전을 확대하고 Toyota, Samsung 등과의 상업 파트너십을 넓힐 계획입니다.",
+              "quote": "Walden plans to scale the production version of its Walden 1 wheeled humanoid"
+            },
+            {
+              "source_id": 4,
+              "statement": "Walden CEO Russ Tedrake는 공장에 이미 바퀴형 자율이동로봇 중심의 안전 근거가 마련되어 있다는 점을 휠 기반의 가장 큰 장점으로 꼽았습니다.",
+              "quote": "factories already have safety cases built around autonomous mobile robots with wheels"
+            },
+            {
+              "source_id": 4,
+              "statement": "Apptronik의 Apollo 2는 다리 또는 휠 베이스를 사용할 수 있습니다.",
+              "quote": "can use either legs or a wheeled base"
+            },
+            {
+              "source_id": 4,
+              "statement": "다리는 계단, 사다리, 복잡한 지형을 이동할 수 있는 반면 바퀴는 전선이나 바닥 매트 같은 작은 장애물에서도 문제를 겪을 수 있습니다.",
+              "quote": "Legs can navigate stairs, ladders, and complex terrain"
+            },
+            {
+              "source_id": 4,
+              "statement": "동적으로 안정화되는 산업용 이동 로봇의 안전 요구사항인 ISO 25785-1이 개발 중이며, 2028년 이전에는 확정되지 않을 가능성이 높다고 합니다.",
+              "quote": "it likely won’t be finalized until 2028"
+            }
+          ]
+        }
+      ],
+      "omitted": []
+    },
+    "draft": {
+      "one_sentence_summary": "ROS PMC 회의록의 Kilted End-of-Life 표기와 Jazzy sync, Rust 기반 ros2 CLI 대안 rost2 0.1.0, Ollama v0.40.26의 tool calling 오류 수정, 휠 기반 휴머노이드의 장단점 비교",
+      "cross_insight": "- 해석: ROS PMC 회의록의 개념 증명 AI 플러그인은 패키지 관련 질문에, rost2 mcp는 로봇 상태 조회에 초점을 두어, 두 사례 모두 Claude 같은 AI 도구에 ROS 정보를 제공하는 접근을 보여줍니다 [1, 2]",
+      "section_robotics": "- **ROS PMC 회의록: Kilted End-of-Life 표기, Jazzy sync, rosdistro 캐시 크롤러 재작성**: 릴리스 관리 항목에서 Kilted가 End-of-Life로 표기되고 Jazzy sync가 나왔으며, Humble·Jazzy의 Connext nightly 빌드(Ubuntu Jammy·Noble)에서는 tf2_ros_test_transform_listener가 출력 없이 타임아웃되는 문제(geometry2#1066)가 보고되었습니다. 재작성 중인 rosdistro 캐시 크롤러(rosdistro#209, WIP)로 ROS Index 작업이 buildfarm executor 4개 기준 4.5시간에서 GitHub runner 기준 35~45분으로 줄었다고 하며, 이 캐시로 패키지 질문에 로컬에서 답하는 Claude·Antigravity용 개념 증명 플러그인은 정식 공지 전 테스트와 개선이 예정되어 있습니다. OPA·Rego 규칙으로 package.xml의 REP 149 적합성과 선언되지 않은 전이 의존성을 검사하는 실험적 도구 rosdistro-conformity, Gazebo 내부에 Zenoh와 함께 rosidl buffer backend를 구현해 성능이 크게 개선되었다는 Accelerated Memory Transport Working Group의 보고도 다룹니다 [2]\n- **rost2 0.1.0: Rust로 다시 작성한 ros2 CLI와 diagnose 명령**: ROS 2 Lyrical의 명령 20개를 Python 없이 단일 파일로 제공하며, 작성자의 컴퓨터에서 topic list는 ros2 0.52초, rost2 0.006초가 걸렸습니다. rost2 diagnose는 로봇을 몇 초간 관찰해 BEST_EFFORT publisher와 RELIABLE을 요구하는 subscriber의 불일치 같은 문제를 알려주고, rost2 mcp는 이를 Claude나 Codex에 제공하되 로봇을 조회만 할 뿐 움직일 수는 없습니다. 작성자가 직접 만든 문제 12개를 시뮬레이션 로봇에서 Claude Sonnet으로 3회씩 시험한 결과 ros2 CLI는 보통 79초(최장 14분), rost2는 보통 26초(최장 2분)가 걸렸고 양쪽 모두 매번 문제를 찾았으며, 이전 배포판에서는 도움말과 일부 출력이 Lyrical 형식으로 표시되고 rclpy나 numpy를 import하는 Python launch 파일은 아직 로드되지 않습니다. 비교 과정에서 ros2 interface show sensor_msgs/msg/Image가 CompressedImage를 출력하는 등 ros2 자체의 버그도 발견했다고 합니다 [1]",
+      "section_devtools": "- **Ollama v0.40.26: tool calling 안정성, MLX runner 프롬프트 캐시, API 오류 수정**: 이전 tool call의 인수가 비어 있을 때 /v1/chat/completions가 오류를 반환하던 문제와 일부 시스템에서 macOS 설치 스크립트가 Ollama를 실행하지 못하던 문제를 수정하고, Muse Glimmer 1.0과 1.5의 tool calling 안정성을 개선했습니다. 릴리스 설명에 따르면 MLX runner는 클라이언트가 응답을 수정해 다시 보내도 프롬프트 캐시를 유지해 Claude Code의 응답이 빨라졌고, OpenAI 호환 Responses API에서는 긴 응답의 스트리밍이 빨라졌습니다 [3]",
+      "section_industry": "- **휠 기반 휴머노이드: Walden Robotics와 Apptronik이 다리 대신 바퀴를 택하는 이유**: 휴머노이드가 아직 대규모 상업 환경에 배치된 적이 없다고 설명하며, 휠 기반은 공장·창고처럼 예측 가능한 환경에 적합하지만 계단과 좁은 문이 있는 가정에는 이상적이지 않고 전선이나 바닥 매트 같은 작은 장애물에서도 문제를 겪을 수 있다고 비교합니다. Walden CEO Russ Tedrake는 공장에 이미 바퀴형 자율이동로봇 중심의 안전 근거가 있다는 점을 가장 큰 장점으로 꼽았고, Walden은 2027년에 Walden 1 양산 버전을 확대하고 Toyota, Samsung 등과의 상업 파트너십을 넓힐 계획이며, Apptronik의 Apollo 2는 다리 또는 휠 베이스를 사용할 수 있습니다. 동적으로 안정화되는 산업용 이동 로봇의 안전 요구사항인 ISO 25785-1은 개발 중으로, 2028년 이전에는 확정되지 않을 가능성이 높다고 합니다 [4]"
+    },
+    "findings": [
+      "rost2 항목이 4문장이어서 항목당 1~3문장 기준에 맞게 3문장으로 재구성했습니다.",
+      "rost2 항목에서 이전 배포판에서도 동작한다는 원문 내용이 빠지고 출력 형식의 제약만 남아 있어, 동작한다는 사실과 제약을 함께 적었습니다.",
+      "rost2가 Lyrical에서 실제 ros2와 2,889개 검사로 비교되었다는 검증 조건을 추가했습니다.",
+      "sensor_msgs/msg/Image 출력 버그는 작성자의 주장에 더해 같은 스레드의 다른 사용자도 Lyrical에서 확인했으므로 이를 반영했습니다.",
+      "휠 기반 휴머노이드 항목명은 Apptronik이 다리를 포기한 것처럼 읽힐 수 있었습니다. Apollo 2는 다리와 휠 베이스를 모두 지원하므로 항목명을 고치고, 현재 고객 대부분이 다리를 찾지 않는다는 설명은 Apptronik CTO의 발언으로 표시했습니다.",
+      "PMC 회의록의 ROS Index 작업 시간 단축은 실행 환경도 buildfarm executor 4개에서 GitHub runner로 바뀐 수치이므로 두 환경을 함께 표기한 초안을 유지했습니다.",
+      "날짜, 버전, 수치, 섹션 분류를 원문과 대조한 결과 추가로 고칠 오류는 없었으며, 제외된 항목이 없어 복원할 항목도 없습니다."
+    ],
+    "removedEntries": [],
+    "trace": [
+      {
+        "stage": "plan",
+        "attempt": 1,
+        "modelVersion": "claude-opus-5-6",
+        "seconds": 28.43,
+        "raw": "{\"entries\":[{\"title\":\"ROS PMC 회의록(2026-12-22): Kilted End-of-Life 표기, Jazzy sync, rosdistro 캐시 크롤러 재작성\",\"section\":\"section_robotics\",\"reason\":\"Kilted의 End-of-Life 상태와 Jazzy sync 등 배포판 운영에 필요한 정보와 함께, rosdistro 캐시 재작성·의존성 검사 도구 등 ROS 패키지 인프라의 변경 방향을 확인할 수 있습니다.\",\"source_ids\":[2],\"facts\":[{\"source_id\":2,\"statement\":\"릴리스 관리 항목에서 Kilted는 End-of-Life로 표기되었습니다.\",\"quote\":\"(Kilted) End-of-Life.\"},{\"source_id\":2,\"statement\":\"Jazzy sync가 2026-12-22에 나왔습니다.\",\"quote\":\"Jazzy sync is out (Dec 22, 2026).\"},{\"source_id\":2,\"statement\":\"Connext nightly 빌드(Ubuntu Jammy·Noble, Humble·Jazzy)에서 tf2_ros_test_transform_listener가 출력 없이 타임아웃되는 문제(geometry2#1066)가 보고되었습니다.\",\"quote\":\"times out without any output in the Connext nightly builds on Ubuntu Jammy and Noble (Humble and Jazzy)\"},{\"source_id\":2,\"statement\":\"재작성 중인 rosdistro 캐시 크롤러(rosdistro#209, CI 검증을 위한 WIP)로 ROS Index 작업 시간이 buildfarm executor 4개 기준 4.5시간에서 GitHub runner 기준 35~45분으로 줄었다고 보고되었습니다.\",\"quote\":\"The ROS Index job went from 4.5 hours on four buildfarm executors to 35 to 45 minutes on a GitHub runner, with no extra network access.\"},{\"source_id\":2,\"statement\":\"Claude와 Antigravity용 개념 증명 AI 플러그인이 이 캐시를 사용해 패키지 관련 질문에 로컬에서 답합니다. 정식 공지 전에 테스트와 개선이 예정되어 있습니다.\",\"quote\":\"Proof-of-concept AI plugins for Claude and Antigravity use the cache to answer package questions locally\"},{\"source_id\":2,\"statement\":\"실험적 도구 rosdistro-conformity는 OPA와 Rego 규칙으로 package.xml 적합성(REP 149)을 검사하고 선언되지 않은 전이 의존성을 찾습니다.\",\"quote\":\"An experimental policy-as-code check with OPA and Rego rules.\"},{\"source_id\":2,\"statement\":\"Accelerated Memory Transport Working Group은 Gazebo 내부에 Zenoh와 함께 rosidl buffer backend를 구현해 성능이 크게 개선되었다고 보고했습니다.\",\"quote\":\"Implementing rosidl buffer backends inside Gazebo, with Zenoh, significantly improved performance.\"}]},{\"title\":\"rost2 0.1.0: Rust로 다시 작성한 ros2 CLI와 AI 에이전트용 diagnose 명령\",\"section\":\"section_robotics\",\"reason\":\"Python 없이 단일 파일로 동작하는 ros2 CLI 대안과 QoS 불일치 등을 찾는 진단 명령을 소개하며, 작성자가 테스트 조건과 미지원 사항을 함께 공개해 도입 여부를 판단하는 데 도움이 됩니다.\",\"source_ids\":[1],\"facts\":[{\"source_id\":1,\"statement\":\"rost2는 ROS 2 Lyrical의 명령 20개를 모두 제공하는 단일 파일 도구이며 Python이 필요하지 않습니다.\",\"quote\":\"It has all 20 commands of ROS 2 Lyrical, it is one file, and it does not need Python.\"},{\"source_id\":1,\"statement\":\"작성자의 컴퓨터에서 ros2 topic list는 0.52초, rost2 topic list는 0.006초가 걸렸습니다.\",\"quote\":\"ros2 topic list takes 0.52 s on my computer, rost2 topic list takes 0.006 s.\"},{\"source_id\":1,\"statement\":\"rost2 diagnose는 로봇을 몇 초간 관찰해 BEST_EFFORT publisher와 RELIABLE을 요구하는 subscriber의 불일치 같은 문제를 알려줍니다.\",\"quote\":\"rost2 diagnose watches the robot for a few seconds and tells you what is wrong\"},{\"source_id\":1,\"statement\":\"rost2 mcp는 이 기능을 Claude나 Codex에 제공하며, 로봇을 조회할 수 있지만 움직일 수는 없습니다.\",\"quote\":\"It can look at the robot but it cannot move it.\"},{\"source_id\":1,\"statement\":\"작성자가 Claude Sonnet으로 문제 12개를 3회씩 시험한 결과, 문제를 찾는 데 ros2 CLI는 보통 79초(최장 14분), rost2는 보통 26초(최장 2분)가 걸렸고 양쪽 모두 매번 문제를 찾았습니다.\",\"quote\":\"with rost2: usually 26 seconds, slowest 2 minutes Both found the problem every time.\"},{\"source_id\":1,\"statement\":\"시험에 쓴 로봇은 시뮬레이션이며 문제 12개는 작성자가 직접 만들었습니다.\",\"quote\":\"The robot in this test is simulated, and I made the 12 problems myself.\"},{\"source_id\":1,\"statement\":\"이전 배포판에서도 동작하지만 도움말과 일부 출력은 Lyrical 형식으로 표시됩니다.\",\"quote\":\"It works on older distros too, but the help texts and some output look like Lyrical.\"},{\"source_id\":1,\"statement\":\"rclpy나 numpy를 import하는 Python launch 파일은 아직 로드되지 않습니다. 버전은 0.1.0입니다.\",\"quote\":\"Python launch files that import rclpy or numpy do not load yet. It is version 0.1.0.\"},{\"source_id\":1,\"statement\":\"비교 과정에서 ros2 자체의 버그도 발견되었으며, 예로 ros2 interface show sensor_msgs/msg/Image가 CompressedImage를 출력합니다.\",\"quote\":\"ros2 interface show sensor_msgs/msg/Image prints CompressedImage.\"}]},{\"title\":\"Ollama v0.40.26: tool calling 안정성, MLX runner 프롬프트 캐시, API 오류 수정\",\"section\":\"section_devtools\",\"reason\":\"빈 인수의 tool call로 인한 /v1/chat/completions 오류와 macOS 설치 스크립트 문제를 수정하고, Claude Code·Responses API 사용 시의 응답 속도 개선을 담아 로컬 추론 사용자가 업데이트를 판단하는 데 유용합니다.\",\"source_ids\":[3],\"facts\":[{\"source_id\":3,\"statement\":\"이전 tool call의 인수가 비어 있을 때 /v1/chat/completions가 오류를 반환하던 문제가 수정되었습니다.\",\"quote\":\"/v1/chat/completions no longer returns an error when an earlier tool call has empty arguments\"},{\"source_id\":3,\"statement\":\"Muse Glimmer 1.0과 1.5의 tool calling 안정성이 개선되었습니다.\",\"quote\":\"More reliable tool calling with Muse Glimmer 1.0 and 1.5\"},{\"source_id\":3,\"statement\":\"MLX runner에서 클라이언트가 응답을 수정해 다시 보내도 프롬프트 캐시가 유지되어 Claude Code의 응답이 빨라졌다고 설명합니다.\",\"quote\":\"the prompt cache is now kept when a client edits a reply before sending it back\"},{\"source_id\":3,\"statement\":\"OpenAI 호환 Responses API에서 긴 응답의 스트리밍이 빨라졌다고 설명합니다.\",\"quote\":\"Faster streaming of long responses through the OpenAI-compatible Responses API\"},{\"source_id\":3,\"statement\":\"일부 시스템에서 macOS 설치 스크립트가 Ollama를 실행하지 못하던 문제가 수정되었습니다.\",\"quote\":\"Fixed the macOS install script failing to launch Ollama on some systems\"}]},{\"title\":\"휠 기반 휴머노이드: Walden Robotics와 Apptronik이 다리 대신 바퀴를 택하는 이유\",\"section\":\"section_industry\",\"reason\":\"안전 표준, 배터리, 비용, 적용 환경을 기준으로 휠 기반과 이족 보행 휴머노이드의 장단점을 업계 인터뷰와 함께 비교해 상용화 방향과 플랫폼 선택을 이해하는 데 도움이 됩니다.\",\"source_ids\":[4],\"facts\":[{\"source_id\":4,\"statement\":\"기사는 휴머노이드 로봇이 아직 대규모 상업 환경에 배치된 적이 없다고 설명합니다.\",\"quote\":\"humanoid robots have yet to be deployed in any large-scale commercial setting\"},{\"source_id\":4,\"statement\":\"휠 기반 설계는 계단과 좁은 문이 있는 가정처럼 덜 구조화된 환경에는 이상적이지 않지만 공장·창고 같은 예측 가능한 환경에는 적합하다고 설명합니다.\",\"quote\":\"they’re well suited for more predictable environments like factories and warehouses\"},{\"source_id\":4,\"statement\":\"Walden은 2027년에 휠 기반 휴머노이드 Walden 1의 양산 버전을 확대하고 Toyota, Samsung 등과의 상업 파트너십을 넓힐 계획입니다.\",\"quote\":\"Walden plans to scale the production version of its Walden 1 wheeled humanoid\"},{\"source_id\":4,\"statement\":\"Walden CEO Russ Tedrake는 공장에 이미 바퀴형 자율이동로봇 중심의 안전 근거가 마련되어 있다는 점을 휠 기반의 가장 큰 장점으로 꼽았습니다.\",\"quote\":\"factories already have safety cases built around autonomous mobile robots with wheels\"},{\"source_id\":4,\"statement\":\"Apptronik의 Apollo 2는 다리 또는 휠 베이스를 사용할 수 있습니다.\",\"quote\":\"can use either legs or a wheeled base\"},{\"source_id\":4,\"statement\":\"다리는 계단, 사다리, 복잡한 지형을 이동할 수 있는 반면 바퀴는 전선이나 바닥 매트 같은 작은 장애물에서도 문제를 겪을 수 있습니다.\",\"quote\":\"Legs can navigate stairs, ladders, and complex terrain\"},{\"source_id\":4,\"statement\":\"동적으로 안정화되는 산업용 이동 로봇의 안전 요구사항인 ISO 25785-1이 개발 중이며, 2028년 이전에는 확정되지 않을 가능성이 높다고 합니다.\",\"quote\":\"it likely won’t be finalized until 2028\"}]}],\"omitted\":[]}",
+        "promptSha256": "7fb53d49aab821ad944c61a57cdc9b308aed021aa1c034a339c248890df0cfb6",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "fallback_credit": null,
+          "inference_geo": "global",
+          "input_tokens": 13846,
+          "iterations": [
+            {
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 0,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "input_tokens": 13846,
+              "model": null,
+              "output_tokens": 4164,
+              "type": "message"
+            }
+          ],
+          "output_tokens": 4164,
+          "output_tokens_details": {
+            "thinking_tokens": 281
+          },
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "validation": "pass"
+      },
+      {
+        "stage": "draft",
+        "attempt": 1,
+        "modelVersion": "claude-opus-5-6",
+        "seconds": 13.9,
+        "raw": "{\"one_sentence_summary\": \"ROS PMC 회의록의 Kilted End-of-Life 표기와 Jazzy sync, Rust 기반 ros2 CLI 대안 rost2 0.1.0, Ollama v0.40.26의 tool calling 오류 수정, 휠 기반 휴머노이드의 장단점 비교\", \"cross_insight\": \"- 해석: ROS PMC 회의록의 개념 증명 AI 플러그인은 패키지 관련 질문에, rost2 mcp는 로봇 상태 조회에 초점을 두어, 두 사례 모두 Claude 같은 AI 도구에 ROS 정보를 제공하는 접근을 보여줍니다 [1, 2]\", \"section_robotics\": \"- **ROS PMC 회의록: Kilted End-of-Life 표기, Jazzy sync, rosdistro 캐시 크롤러 재작성**: 릴리스 관리 항목에서 Kilted가 End-of-Life로 표기되고 Jazzy sync가 나왔으며, Humble·Jazzy의 Connext nightly 빌드(Ubuntu Jammy·Noble)에서는 tf2_ros_test_transform_listener가 출력 없이 타임아웃되는 문제(geometry2#1066)가 보고되었습니다. 재작성 중인 rosdistro 캐시 크롤러(rosdistro#209, WIP)로 ROS Index 작업이 buildfarm executor 4개 기준 4.5시간에서 GitHub runner 기준 35~45분으로 줄었다고 하며, 이 캐시로 패키지 질문에 로컬에서 답하는 Claude·Antigravity용 개념 증명 플러그인은 정식 공지 전 테스트와 개선이 예정되어 있습니다. OPA·Rego 규칙으로 package.xml의 REP 149 적합성과 선언되지 않은 전이 의존성을 검사하는 실험적 도구 rosdistro-conformity, Gazebo 내부에 Zenoh와 함께 rosidl buffer backend를 구현해 성능이 크게 개선되었다는 Accelerated Memory Transport Working Group의 보고도 다룹니다 [2]\\n- **rost2 0.1.0: Rust로 다시 작성한 ros2 CLI와 diagnose 명령**: ROS 2 Lyrical의 명령 20개를 Python 없이 단일 파일로 제공하며, 작성자의 컴퓨터에서 topic list는 ros2 0.52초, rost2 0.006초가 걸렸습니다. rost2 diagnose는 로봇을 몇 초간 관찰해 BEST_EFFORT publisher와 RELIABLE을 요구하는 subscriber의 불일치 같은 문제를 알려주고, rost2 mcp는 이를 Claude나 Codex에 제공하되 로봇을 조회만 할 뿐 움직일 수는 없습니다. 작성자가 직접 만든 문제 12개를 시뮬레이션 로봇에서 Claude Sonnet으로 3회씩 시험한 결과 ros2 CLI는 보통 79초(최장 14분), rost2는 보통 26초(최장 2분)가 걸렸고 양쪽 모두 매번 문제를 찾았으며, 이전 배포판에서는 도움말과 일부 출력이 Lyrical 형식으로 표시되고 rclpy나 numpy를 import하는 Python launch 파일은 아직 로드되지 않습니다. 비교 과정에서 ros2 interface show sensor_msgs/msg/Image가 CompressedImage를 출력하는 등 ros2 자체의 버그도 발견했다고 합니다 [1]\", \"section_devtools\": \"- **Ollama v0.40.26: tool calling 안정성, MLX runner 프롬프트 캐시, API 오류 수정**: 이전 tool call의 인수가 비어 있을 때 /v1/chat/completions가 오류를 반환하던 문제와 일부 시스템에서 macOS 설치 스크립트가 Ollama를 실행하지 못하던 문제를 수정하고, Muse Glimmer 1.0과 1.5의 tool calling 안정성을 개선했습니다. 릴리스 설명에 따르면 MLX runner는 클라이언트가 응답을 수정해 다시 보내도 프롬프트 캐시를 유지해 Claude Code의 응답이 빨라졌고, OpenAI 호환 Responses API에서는 긴 응답의 스트리밍이 빨라졌습니다 [3]\", \"section_industry\": \"- **휠 기반 휴머노이드: Walden Robotics와 Apptronik이 다리 대신 바퀴를 택하는 이유**: 휴머노이드가 아직 대규모 상업 환경에 배치된 적이 없다고 설명하며, 휠 기반은 공장·창고처럼 예측 가능한 환경에 적합하지만 계단과 좁은 문이 있는 가정에는 이상적이지 않고 전선이나 바닥 매트 같은 작은 장애물에서도 문제를 겪을 수 있다고 비교합니다. Walden CEO Russ Tedrake는 공장에 이미 바퀴형 자율이동로봇 중심의 안전 근거가 있다는 점을 가장 큰 장점으로 꼽았고, Walden은 2027년에 Walden 1 양산 버전을 확대하고 Toyota, Samsung 등과의 상업 파트너십을 넓힐 계획이며, Apptronik의 Apollo 2는 다리 또는 휠 베이스를 사용할 수 있습니다. 동적으로 안정화되는 산업용 이동 로봇의 안전 요구사항인 ISO 25785-1은 개발 중으로, 2028년 이전에는 확정되지 않을 가능성이 높다고 합니다 [4]\"}",
+        "promptSha256": "43b88007634ba87667e0910427033450bfc61063662fbdd0365552bc15345ba9",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "fallback_credit": null,
+          "inference_geo": "global",
+          "input_tokens": 7956,
+          "iterations": [
+            {
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 0,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "input_tokens": 7956,
+              "model": null,
+              "output_tokens": 2069,
+              "type": "message"
+            }
+          ],
+          "output_tokens": 2069,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "validation": "pass"
+      },
+      {
+        "stage": "review",
+        "attempt": 1,
+        "modelVersion": "claude-opus-5-6",
+        "seconds": 23.56,
+        "raw": "{\"verified\":true,\"findings\":[\"rost2 항목이 4문장이어서 항목당 1~3문장 기준에 맞게 3문장으로 재구성했습니다.\",\"rost2 항목에서 이전 배포판에서도 동작한다는 원문 내용이 빠지고 출력 형식의 제약만 남아 있어, 동작한다는 사실과 제약을 함께 적었습니다.\",\"rost2가 Lyrical에서 실제 ros2와 2,889개 검사로 비교되었다는 검증 조건을 추가했습니다.\",\"sensor_msgs/msg/Image 출력 버그는 작성자의 주장에 더해 같은 스레드의 다른 사용자도 Lyrical에서 확인했으므로 이를 반영했습니다.\",\"휠 기반 휴머노이드 항목명은 Apptronik이 다리를 포기한 것처럼 읽힐 수 있었습니다. Apollo 2는 다리와 휠 베이스를 모두 지원하므로 항목명을 고치고, 현재 고객 대부분이 다리를 찾지 않는다는 설명은 Apptronik CTO의 발언으로 표시했습니다.\",\"PMC 회의록의 ROS Index 작업 시간 단축은 실행 환경도 buildfarm executor 4개에서 GitHub runner로 바뀐 수치이므로 두 환경을 함께 표기한 초안을 유지했습니다.\",\"날짜, 버전, 수치, 섹션 분류를 원문과 대조한 결과 추가로 고칠 오류는 없었으며, 제외된 항목이 없어 복원할 항목도 없습니다.\"],\"removed_entries\":[],\"report\":{\"one_sentence_summary\":\"ROS PMC 회의록의 Kilted End-of-Life 표기와 Jazzy sync, Rust 기반 ros2 CLI 대안 rost2 0.1.0, Ollama v0.40.26의 tool calling 관련 오류 수정, 휠 기반 휴머노이드의 장단점 비교\",\"cross_insight\":\"- 해석: ROS PMC 회의록의 개념 증명 AI 플러그인은 패키지 관련 질문에, rost2 mcp는 로봇 상태 조회에 초점을 두어, 두 사례 모두 Claude 같은 AI 도구에 ROS 정보를 제공하는 접근을 보여줍니다 [1, 2]\",\"section_robotics\":\"- **ROS PMC 회의록: Kilted End-of-Life 표기, Jazzy sync, rosdistro 캐시 크롤러 재작성**: 릴리스 관리 항목에서 Kilted가 End-of-Life로 표기되고 Jazzy sync가 나왔으며, Humble·Jazzy의 Connext nightly 빌드(Ubuntu Jammy·Noble)에서는 tf2_ros_test_transform_listener가 출력 없이 타임아웃되는 문제(geometry2#1066)가 보고되었습니다. 재작성 중인 rosdistro 캐시 크롤러(rosdistro#209, WIP)로 ROS Index 작업이 buildfarm executor 4개 기준 4.5시간에서 GitHub runner 기준 35~45분으로 줄었다고 하며, 이 캐시로 패키지 질문에 로컬에서 답하는 Claude·Antigravity용 개념 증명 플러그인은 정식 공지 전 테스트와 개선이 예정되어 있습니다. OPA·Rego 규칙으로 package.xml의 REP 149 적합성과 선언되지 않은 전이 의존성을 검사하는 실험적 도구 rosdistro-conformity, Gazebo 내부에 Zenoh와 함께 rosidl buffer backend를 구현해 성능이 크게 개선되었다는 Accelerated Memory Transport Working Group의 보고도 다룹니다 [2]\\n- **rost2 0.1.0: Rust로 다시 작성한 ros2 CLI와 diagnose 명령**: ROS 2 Lyrical의 명령 20개를 Python 없이 단일 파일로 제공하고(작성자 컴퓨터에서 topic list는 ros2 0.52초, rost2 0.006초), rost2 diagnose는 로봇을 몇 초간 관찰해 BEST_EFFORT publisher와 RELIABLE을 요구하는 subscriber의 불일치 같은 문제를 알려주며, rost2 mcp는 이를 Claude나 Codex에 제공하되 로봇을 조회만 할 뿐 움직일 수는 없습니다. 작성자가 직접 만든 문제 12개를 시뮬레이션 로봇에서 Claude Sonnet으로 3회씩 시험한 결과 ros2 CLI는 보통 79초(최장 14분), rost2는 보통 26초(최장 2분)가 걸렸고 양쪽 모두 매번 문제를 찾았습니다. Lyrical에서 실제 ros2와 2,889개 검사로 비교했고 이전 배포판에서도 동작하지만 도움말과 일부 출력은 Lyrical 형식이며, rclpy나 numpy를 import하는 Python launch 파일은 아직 로드되지 않고, 비교 중 ros2 interface show sensor_msgs/msg/Image가 CompressedImage를 출력하는 ros2 자체 버그도 발견해 다른 사용자가 Lyrical에서 이를 확인했습니다 [1]\",\"section_devtools\":\"- **Ollama v0.40.26: tool calling 안정성, MLX runner 프롬프트 캐시, API 오류 수정**: 이전 tool call의 인수가 비어 있을 때 /v1/chat/completions가 오류를 반환하던 문제와 일부 시스템에서 macOS 설치 스크립트가 Ollama를 실행하지 못하던 문제를 수정하고, Muse Glimmer 1.0과 1.5의 tool calling 안정성을 개선했습니다. 릴리스 설명에 따르면 MLX runner는 클라이언트가 응답을 수정해 다시 보내도 프롬프트 캐시를 유지해 Claude Code의 응답이 빨라졌고, OpenAI 호환 Responses API에서는 긴 응답의 스트리밍이 빨라졌습니다 [3]\",\"section_industry\":\"- **휠 기반 휴머노이드: Walden Robotics와 Apptronik이 말하는 바퀴의 장점과 한계**: 휴머노이드가 아직 대규모 상업 환경에 배치된 적이 없다고 설명하며, 휠 기반은 공장·창고처럼 예측 가능한 환경에 적합하지만 계단과 좁은 문이 있는 가정에는 이상적이지 않고 전선이나 바닥 매트 같은 작은 장애물에서도 문제를 겪을 수 있다고 비교합니다. Walden CEO Russ Tedrake는 공장에 이미 바퀴형 자율이동로봇 중심의 안전 근거가 있다는 점을 가장 큰 장점으로 꼽았고, Walden은 2027년에 Walden 1 양산 버전을 확대하고 Toyota, Samsung 등과의 상업 파트너십을 넓힐 계획이며, 다리와 휠 베이스를 모두 지원하는 Apollo 2를 내놓은 Apptronik의 CTO Nick Paine은 현재 고객 대부분이 다리를 찾지 않는다고 말합니다. 동적으로 안정화되는 산업용 이동 로봇의 안전 요구사항인 ISO 25785-1은 개발 중으로, 2028년 이전에는 확정되지 않을 가능성이 높다고 합니다 [4]\"}}",
+        "promptSha256": "3830178068822190efa6bd95e0c3456efcfe67ffc049cd6274ef61e6dd0cffc5",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "fallback_credit": null,
+          "inference_geo": "global",
+          "input_tokens": 19332,
+          "iterations": [
+            {
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 0,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "input_tokens": 19332,
+              "model": null,
+              "output_tokens": 3378,
+              "type": "message"
+            }
+          ],
+          "output_tokens": 3378,
+          "output_tokens_details": {
+            "thinking_tokens": 655
+          },
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "validation": "pass"
+      }
+    ],
+    "completedAt": "2026-12-25T01:11:17.974890+00:00"
+  },
+  "selectedItems": [
+    {
+      "title": "rost2: the ros2 CLI rewritten in Rust, with a diagnose command for AI agents",
+      "link": "https://discourse.openrobotics.org/t/rost2-the-ros2-cli-rewritten-in-rust-with-a-diagnose-command-for-ai-agents/61437",
+      "summary": "Hi all, I rewrote the ros2 command line in Rust. It is called rost2. It has all 20 commands of ROS 2 Lyrical, it is one file, and it does not need Python. ros2 topic list takes 0.52 s on my computer, rost2 topic list takes 0.006 s. I also added some commands for AI agents. rost2 diagnose watches the robot for a few seconds and tells you what is wrong, for example a publisher that is BEST_EFFORT while the subscriber wants RELIABLE. rost2 mcp gives this to Claude or Codex. It can look at the robot but it cannot move it. I tested it with the same AI (Claude Sonnet) on the same broken robot, 12 different problems, 3 runs each: with the ros2 CLI: usually 79 seconds to find the problem, slowest 14 minutes with rost2: usually 26 seconds, slowest 2 minutes Both found the problem every time. What you should know: The robot in this test is simulated, and I made the 12 problems myself. I compared rost2 with the real ros2 in 2,889 checks on Lyrical. It works on older distros too, but the help texts and some output look like Lyrical. Python launch files that import rclpy or numpy do not load yet. It is version 0.1.0. While comparing I also found some bugs in ros2 itself. For example ros2 interf",
+      "publishedAt": "2026-12-24T20:59:38+00:00",
+      "updatedAt": "2026-12-24T20:59:38+00:00",
+      "source": "ROS2 Discourse",
+      "section_hint": "로보틱스",
+      "articleText": "rost2: the ros2 CLI rewritten in Rust, with a diagnose command for AI agents - Projects - Open Robotics Discourse rost2: the ros2 CLI rewritten in Rust, with a diagnose command for AI agents Projects tools , agent , cli , release , ros2 NelsenEW December 24, 2026, 8:59pm 1 Hi all, I rewrote the ros2 command line in Rust. It is called rost2. It has all 20 commands of ROS 2 Lyrical, it is one file, and it does not need Python. ros2 topic list takes 0.52 s on my computer, rost2 topic list takes 0.006 s. I also added some commands for AI agents. rost2 diagnose watches the robot for a few seconds and tells you what is wrong, for example a publisher that is BEST_EFFORT while the subscriber wants RELIABLE. rost2 mcp gives this to Claude or Codex. It can look at the robot but it cannot move it. I tested it with the same AI (Claude Sonnet) on the same broken robot, 12 different problems, 3 runs each: with the ros2 CLI: usually 79 seconds to find the problem, slowest 14 minutes with rost2: usually 26 seconds, slowest 2 minutes Both found the problem every time. What you should know: The robot in this test is simulated, and I made the 12 problems myself. I compared rost2 with the real ros2 in 2,889 checks on Lyrical. It works on older distros too, but the help texts and some output look like Lyrical. Python launch files that import rclpy or numpy do not load yet. It is version 0.1.0. While comparing I also found some bugs in ros2 itself. For example ros2 interface show sensor_msgs/msg/Image prints CompressedImage. The list is in the README. Install, benchmark and how I tested it: GitHub - NelsenEW/rost2: The ros2 command line in Rust, made for AI agents. One call finds what is wrong with a robot. All 20 ros2 commands, one file, no Python. · GitHub If you have a real robot, please run your usual command in both. If the output is different, that is a bug and I want to know. Nelsen peci1 December 25, 2026, 12:30am 2 NelsenEW: For example ros2 interface show sensor_msgs/msg/Image prints CompressedImage. Outch! I can confirm this on Lyrical… Related topics Topic Replies Views Activity Scry — debug your ROS 2 robot from your phone, with an AI assistant Projects ros2 0 185 June 21, 2026 Ros2-detective: LLM-powered CLI that diagnoses TF and transform failures from your running robot Projects 0 55 December 18, 2026 `ros2ai` next-gen command line interface ROS General ros2 , openai , cli , ai 8 4696 April 17, 2024 Built a free CLI to diagnose ROS2 multi-machine setups: pip install ros2forge ROS Ideas ros2 , cli 2 126 May 23, 2026 Amazing ROS 2 MCP: Native ROS 2 MCP server for AI-assisted robotics agents Projects ros2 , ai , mcp 0 369 June 4, 2026",
+      "articleUrl": "https://discourse.openrobotics.org/t/rost2-the-ros2-cli-rewritten-in-rust-with-a-diagnose-command-for-ai-agents/61437",
+      "articleFetchedAt": "2026-12-25T01:10:11.004377+00:00",
+      "articleStatus": "fetched",
+      "citationIndex": 1
+    },
+    {
+      "title": "ROS PMC Minutes for December 22, 2026",
+      "link": "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-22-2026/61422",
+      "summary": "The ROS PMC meeting for this week was on Tuesday, December 22, 2026. The notes from the meeting are available at ROS PMC weekly meeting agenda . Attendance was low because of the holidays, so several items were deferred to January. ROS PMC Business [@ahcorde ] Changes to the ROS 2 charter for PMC member status (osra-policies-and-procedures#26 ) There is general agreement on the changes. The formal vote will be in January 2027. No meeting on Dec 29, 2026. @ahcorde will check whether enough people can attend on Jan 5, 2027. Regular Business Buildfarm update The buildfarm builds and tests ROS packages across all supported distributions and platforms. This section covers new issues, current priorities, and infrastructure changes that affect maintainers. [@miguelgonrod ] ROS 2 buildfarm wrapped: a look back at the year’s buildfarm issues link . Issues: geometry2#1066 : tf2_ros_test_transform_listener times out without any output in the Connext nightly builds on Ubuntu Jammy and Noble (Humble and Jazzy). No similar logs had been seen before. Priorities: PTAL Buildfarm Issues Dashboard , known issues tab (25 old open issues). Waffle note-taker Waffle is a weekly meeting where maintainers ",
+      "publishedAt": "2026-12-24T15:26:21+00:00",
+      "updatedAt": "2026-12-24T15:26:21+00:00",
+      "source": "ROS2 Discourse",
+      "section_hint": "로보틱스",
+      "articleText": "ROS PMC Minutes for December 22, 2026 - Projects - Open Robotics Discourse ROS PMC Minutes for December 22, 2026 Projects ahcorde December 24, 2026, 3:26pm 1 The ROS PMC meeting for this week was on Tuesday, December 22, 2026. The notes from the meeting are available at ROS PMC weekly meeting agenda . Attendance was low because of the holidays, so several items were deferred to January. ROS PMC Business [@ahcorde ] Changes to the ROS 2 charter for PMC member status (osra-policies-and-procedures#26 ) There is general agreement on the changes. The formal vote will be in January 2027. No meeting on Dec 29, 2026. @ahcorde will check whether enough people can attend on Jan 5, 2027. Regular Business Buildfarm update The buildfarm builds and tests ROS packages across all supported distributions and platforms. This section covers new issues, current priorities, and infrastructure changes that affect maintainers. [@miguelgonrod ] ROS 2 buildfarm wrapped: a look back at the year’s buildfarm issues link . Issues: geometry2#1066 : tf2_ros_test_transform_listener times out without any output in the Connext nightly builds on Ubuntu Jammy and Noble (Humble and Jazzy). No similar logs had been seen before. Priorities: PTAL Buildfarm Issues Dashboard , known issues tab (25 old open issues). Waffle note-taker Waffle is a weekly meeting where maintainers triage incoming issues and pull requests that haven’t been otherwise acted upon. One person per week is assigned to be the “waffle note-taker” to both take notes in the meeting to keep the meeting as efficient as possible. Baffle maker Dec 10, 2026 - @andrew_symington Jan 7, 2027 - [TBD] Rosdistro assignments Rosdistro is a weekly assignment to monitor incoming issues and pull requests in GitHub - ros/rosdistro . Two people per week are assigned to be the rosdistro maintainers. Dec 15, 2026 - Dec 22, 2026 - @ahcorde and Michael [SURNAME] Dec 22, 2026 - Jan 5, 2027 - @ahcorde will do a rosdistro pass over the holidays. Release Management Release Management tracks the status of upcoming releases, patches, and syncs across the active ROS distributions. Christophe Bédard (Humble) No update. Yadunund Vijay (Rolling) No update. @marcogg (Jazzy) Jazzy sync is out (Dec 22, 2026). @cottsay (Kilted) End-of-Life. Shane Loretz (Lyrical) No update. Working Group Updates ROS Office Hours Last Meeting: Dec 11, 2026 Next Meeting: Dec 25, 2026 [TO CONFIRM] Client Library Working Group (Skyler Medeiros) Last Meeting: Dec 18, 2026 @jmachowinski : two PRs need to be escalated to the PMC. They are postponed to January because of low attendance, and @ahcorde will add them to the first January agenda ([LINK], [LINK]). Accelerated Memory Transport Working Group (@ahcorde ) Last Meeting: Dec 9, 2026 Next Meeting: Dec 23, 2026 A new benchmark runs on every vendor’s hardware. Implementing rosidl buffer backends inside Gazebo, with Zenoh, significantly improved performance. This was presented to the Gazebo PMC for possible cross-project integration, and @ahcorde will present it to the ROS PMC after the holidays. ROSGraph Working Group (Emerson Knapp) Last Meeting: Dec 8, 2026 Next Meeting: Dec 22, 2026, 12:00 PM SIG Physical AI (@yadunund ) Last Meeting: Dec 9, 2026 Next Meeting: Jan 8, 2027 [@tfoote ] The TGC approved turning the SIG into a full project, Project EAiSy, expected to start in January 2027. FYI only, no action needed from the PMC. Agenda [@tfoote ] Rewrite of the rosdistro cache crawler (rosdistro#209 , WIP for CI validation) The cache now holds much more: package.xml files, launch files, changelogs, READMEs, metadata, GitHub stars and ROS Index data. Fetches run in parallel. The ROS Index job went from 4.5 hours on four buildfarm executors to 35 to 45 minutes on a GitHub runner, with no extra network access. The design is modular, so it can later track URDF references and NoDL definitions. @tfoote will split it into smaller stacked PRs for the infrastructure team to review. Proof-of-concept AI plugins for Claude and Antigravity use the cache to answer package questions locally (rosdistro_agy ). MCP servers, embedded in the plugins or hosted separately, can serve all of index.ros.org ’s content without network requests. @tfoote will test and refine them before announcing them on Discourse. [@claraberendsen ] rosdistro-conformity (repo ) An experimental policy-as-code check with OPA and Rego rules. It checks package.xml conformity (REP 149) and finds undeclared transitive dependencies, daily, for every repository in the active ROS 2 distributions. @andrew_symington : strict dependency checks are essential for Bazel, and will greatly reduce the number of patches needed. @tfoote and @cottsay discussed integrating it with the new cache, and noted circular dependency problems in Rolling. @claraberendsen will formalize the checks for rosdistro_reviewer , and work with @tfoote on using the new cache. The results could also show up as compliance reports on ROS Index. Please try it out and send feedback. The cache crawler and plugins will come back to a meeting with more PMC members present. Related topics Topic Replies Views Activity ROS PMC Minutes for March 3, 2026 ROS PMC 0 159 March 5, 2026 ROS PMC Minutes for December 15, 2026 Projects ros2 , pmc 0 76 December 15, 2026 ROS PMC Minutes for December 8, 2026 Projects ros2 , pmc 0 61 December 11, 2026 ROS PMC Minutes for July 14, 2026 ROS PMC ros , minutes , pmc 0 154 July 14, 2026 ROS PMC Minutes for March 17, 2026 ROS PMC 0 159 March 17, 2026",
+      "articleUrl": "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-22-2026/61422",
+      "articleFetchedAt": "2026-12-25T01:10:11.009269+00:00",
+      "articleStatus": "fetched",
+      "citationIndex": 2
+    },
+    {
+      "title": "Ollama v0.40.26",
+      "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "summary": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API (#20733 ) /v1/chat/completions no longer returns an error when an earlier tool call has empty arguments (#20595 ) Fixed the macOS install script failing to launch Ollama on some systems (#16640 ) Clearer docs on cloud model authentication (#20763 ) New Contributors @BeauDevCode made their first contribution in #16640 Full Changelog : v0.40.25...v0.40.26",
+      "source": "GitHub (Ollama)",
+      "updatedAt": "2026-12-25T00:38:52+00:00",
+      "releaseTag": "v0.40.26",
+      "isPrerelease": false,
+      "section_hint": "AI",
+      "articleStatus": "unavailable:HTTPError",
+      "citationIndex": 3
+    },
+    {
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective customers wary. Some robotics companies are therefore taking a different approach: robots with humanlike upper bodies but wheeled bases instead of legs and feet. Such designs aren’t ideal for deployment in less structured environments like homes, which are full of such things as stairs and narrow doorways, but they’re well suited for more predictable environments like factories and warehouses. The hope is that trading off some capability will yield more near-term scalability. One of the leading companies betting on wheels is Walden Robotics , which emerged from stealth in July 2026 as a spin-off of",
+      "publishedAt": "2026-12-24T14:00:03+00:00",
+      "updatedAt": "2026-12-24T14:00:03+00:00",
+      "source": "IEEE Spectrum",
+      "section_hint": "트렌드",
+      "articleText": "Robotics Magazine Feature Humanoid Robots Humanoid Robots Take a Step Back From Legs 2027 will see more wheeled humanoids in a bid to improve safety Evan Ackerman 5h 5 min read Walden Robotics believes that its humanoid robot, which uses a wheeled base, is a more practical and safer approach than a robot with legs. Walden Robotics The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective customers wary. Some robotics companies are therefore taking a different approach: robots with humanlike upper bodies but wheeled bases instead of legs and feet. Such designs aren’t ideal for deployment in less structured environments like homes, which are full of such things as stairs and narrow doorways, but they’re well suited for more predictable environments like factories and warehouses. The hope is that trading off some capability will yield more near-term scalability. One of the leading companies betting on wheels is Walden Robotics , which emerged from stealth in July 2026 as a spin-off of Toyota Research Institute . In 2027, Walden plans to scale the production version of its Walden 1 wheeled humanoid, and expand commercial partnerships with companies that include Toyota and Samsung . “There are many reasons to build a robot with legs,” says Walden cofounder and CEO Russ Tedrake . “But the question is, what’s the addressable market, and what percentage of it is covered by a wheeled base? I think it’s a very high percentage.” The Case for Wheeled Humanoids There are also many reasons to avoid legged humanoids. One issue is battery life. Legs have to constantly work just to hold the robot upright, whereas wheels don’t consume power when they’re not moving. What’s more, a bipedal robot that’s powerful enough to match a human in lifting capacity needs a large battery, which needs a heavy frame and more powerful motors, which in turn require an even larger battery. Legged robots are also inherently unstable. They rely on dynamic stability, which means that the robot must continuously make small adjustments to its position to keep from falling. Even so, falling is inevitable. “With a bipedal robot, falling is the event that sets the requirements on all of your components—they will experience forces during a fall that they never would during normal operation,” Tedrake explains. “If you can have a robot that doesn’t fall, that changes the design space considerably.” Greater design flexibility can mean increased efficiency and reliability, along with lower cost. If a legged robot falls, it can damage itself and, more importantly, anyone nearby. That’s why bipedal humanoids deployed in warehouses or factories are typically required to remain behind safety barriers. To date, the only bipedal humanoid to directly address this safety issue is Agility Robotics’ recently announced Digit 5 , which will lower itself to the ground and disable its motors whenever it detects a person approaching. It’s an effective solution, if not an elegant one. Wheeled robots don’t have these issues. An Emerging Market for Wheeled Humanoids? “I think a lot of people underestimate safety,” says Tedrake. “The biggest advantage for a humanoid robot with wheels is that factories already have safety cases built around autonomous mobile robots with wheels. We can piggyback on that. Legged robots cannot.” Nick Paine , CTO of the Austin, Texas–based robotics company Apptronik , agrees. “There are more mature standards out there for wheel platforms than there are for legged platforms.” The companies building legged humanoids can’t simply make their platforms safe by applying existing technology, says Paine. “It’s a bit of a science project. It’s possible, but there’s nondeterministic work involved to get there.” While Apptronik offers a legged version of its Apollo robot, the wheeled option offers many advantages where legs aren’t necessary. Apptronik Apptronik, a spin-off of the Human Centered Robotics Lab at the University of Texas at Austin , has been developing legged humanoid robots since 2016 but is now also pursuing wheeled robots. The company’s most recent humanoid robot, Apollo 2 , can use either legs or a wheeled base. Paine says that, for now, most of the company’s customers aren’t looking for legs. “In the environments where you can safely deploy these robots, we’re hearing from the market that a wheeled base is a more desirable and higher performing product than we could field today with a legged platform.” Walden and Apptronik aren’t the only companies commercializing wheeled humanoids. Among the major players, Sunday , based in California, is developing its behatted wheeled humanoid for household use. China is also also investing heavily in this form factor, backing big humanoid companies, including Agibot , Galbot , and Sharpa . Even Agility Robotics , which deployed the first commercial bipedal humanoid robot in 2024 , is starting to consider alternatives to legs, showing an artistic concept of a wheeled base as part of its September 2026 announcement of Digit 5. The Case for Humanoids With Legs Still, there are many contexts in which legs are better than wheels. Legs can navigate stairs, ladders, and complex terrain, while wheels can run into trouble with things most humans might not even notice, like cords, floormats, or the seams in a concrete floor. In 2023, Amazon began testing Agility’s Digit humanoids in one of its older warehouses, looking for a way to add automation to human spaces. “Our buildings are easy for people to navigate,” then director of engineering at Amazon Global Robotics Emily Vetterick explained at the time. “But even small obstructions become barriers that a wheeled robot might struggle with, and where a walking robot might not.” AGIBOT G2 wheeled humanoids work on a consumer electronics assembly line. Mobility keeps the robots flexible, but legs are unnecessary in these kinds of environments. AGIBOT Legged robots are also more adaptable in the way they handle loads. They can alter their base of support in the same way that humans can—by, say, extending a leg to provide extra stability when picking up something in front of them. This is an important feature for robots that have to lift heavy objects, especially if those objects are near the floor or high on a shelf. More broadly, robots that can do work the way that people do are easier for customers to fit into existing workflows built around humans. As Agility cofounder Jonathan Hurst wrote in a 2019 IEEE Spectrum article , “In a world designed for bipeds, no mobility platform could be as versatile as a legged robot.” A final reason why we’re seeing so many bipedal robots is that robots that look like people and have the same capabilities as we do have captured the imagination of investors and the public. This is more of an emotional argument for legs, but it could be the most influential of all. One Small Step for Humanoids In the long term, both Paine and Tedrake are optimistic about the bipedal humanoid design. “I still do believe that legs are the ultimate version of humanoids that have practical benefit,” Paine says. Tedrake agrees: “If the goal is to achieve a general-purpose capability, maybe that’s legs. But in the short term, it’s really about what customers are ready for.” Walden and Apptronik are proceeding carefully. Moving from wheeled bases to legs will require safety standards and certifications. The International Organization for Standardization is currently developing ISO 25785-1 , a set of requirements that addresses the “safety requirements for dynamically stable industrial mobile robots,” but it likely won’t be finalized until 2028. Even then, a general-purpose humanoid may be more of a technological aspiration than a mass-market product. “It’s ironic,” Tedrake says. “I thought about legs for 20 years. That’s the class I teach at MIT . But at some point, we just have to be practical. How much does it cost? What jobs can it do? How fast can it do them? And is it safe? I like my chances better with wheels.” From Your Site Articles The Robot I Didn’t Expect to Build › Hello Robot Sets the Standard for Practical, Safe Home Robots › Walden Robotics Partners With Toyota on Practical Humanoids › Related Articles Around the Web Wheeled Humanoid Robots — Catalog 2026 | HumanoidHub › Wheels in Humanoid Robots - Capabilities & Functions › Wheels - ROBOTS: Your Guide to the World of Robotics › legged robots wheeled robots bipedal robots industrial robots humanoid robots Evan Ackerman Evan Ackerman is a senior editor at IEEE Spectrum . Since 2007, he has written over 6,000 articles on robotics and technology. He has a degree in Martian geology and is excellent at playing bagpipes. Telecommunications News The Top 5 Telecom Stories of 2026 4h 4 min read AI Energy Sponsored Article Computing Can Microfluidics Solve the Biggest Data Center Cooling Challenges? 23 Dec 2026 9 min read AI Magazine Feature Computing AI’s Next New Thing Could Be an Old Idea 22 Dec 2026 7 min read",
+      "articleUrl": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "articleFetchedAt": "2026-12-25T01:10:10.964522+00:00",
+      "articleStatus": "fetched",
+      "citationIndex": 4
+    }
+  ]
+}

@@ -1,27 +1,4 @@
 {
-  "2026-11-04": [
-    "https://discourse.openrobotics.org/t/topic-statistics-and-libstatistics-collector-removed-from-rclcpp-in-rolling-makoa-mata-mata/59481",
-    "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-10-26/59500",
-    "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-november-03-2026/59490",
-    "https://discourse.openrobotics.org/t/microduck-ros-2-integration-running-policies-in-mujoco-with-ros-2/59492",
-    "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-october-27-2026/59486",
-    "https://github.com/ros2/rclcpp/releases/tag/32.0.4",
-    "https://github.com/ros2/rmw_fastrtps/releases/tag/9.6.1",
-    "https://github.com/ros2/rmw_cyclonedds/releases/tag/4.2.2",
-    "https://github.com/ros2/rosbag2/releases/tag/0.35.1",
-    "https://github.com/ros2/rclpy/releases/tag/11.0.4",
-    "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-    "https://openai.com/index/cisco-cyber",
-    "https://openai.com/index/heimstaden",
-    "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-    "https://simonwillison.net/2026/Nov/3/october-newsletter/",
-    "https://wadetregaskis.com/macos-27-golden-gate-does-not-actually-support-corestorage-or-hfs-volumes/",
-    "https://arxiv.org/abs/2611.02618",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.14",
-    "https://www.therobotreport.com/ben-waters-on-the-latest-wireless-charging-strategies/",
-    "https://www.therobotreport.com/new-iso-interoperability-standard-covers-collaboration-among-mobile-robots-from-multiple-vendors/",
-    "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/"
-  ],
   "2026-11-05": [
     "https://discourse.openrobotics.org/t/christophe-bedard-is-the-ros-boss-for-ros-2-makoa-mata-mata/59531",
     "https://discourse.openrobotics.org/t/build-ros-2-lyrical-with-bazel-new-ros-central-registry-release-and-a-call-for-a-working-group/59532",
@@ -319,5 +296,11 @@
     "https://spectrum.ieee.org/top-robots-stories-2026",
     "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
     "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+  ],
+  "2026-12-25": [
+    "https://discourse.openrobotics.org/t/rost2-the-ros2-cli-rewritten-in-rust-with-a-diagnose-command-for-ai-agents/61437",
+    "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-22-2026/61422",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "https://spectrum.ieee.org/wheeled-humanoid-robot"
   ]
 }
