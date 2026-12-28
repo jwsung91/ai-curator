@@ -1,29 +1,4 @@
 {
-  "2026-11-05": [
-    "https://discourse.openrobotics.org/t/christophe-bedard-is-the-ros-boss-for-ros-2-makoa-mata-mata/59531",
-    "https://discourse.openrobotics.org/t/build-ros-2-lyrical-with-bazel-new-ros-central-registry-release-and-a-call-for-a-working-group/59532",
-    "https://discourse.openrobotics.org/t/request-to-remove-archived-package-documentation/59514",
-    "https://discourse.openrobotics.org/t/ai-agents-ai-tools-ai-slop-on-open-robotics-discourse-and-elsewhere/59530",
-    "https://discourse.openrobotics.org/t/interop-sig-05-november-2026-behavior-declarations/59512",
-    "https://openai.com/index/openai-to-acquire-pierre",
-    "https://openai.com/index/daybreak-red-aws-govcloud",
-    "https://openai.com/index/a-thousand-fewer-paths-to-root",
-    "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-    "https://simonwillison.net/2026/Nov/4/datasette-llm/",
-    "https://simonwillison.net/2026/Nov/4/datasette-apps/",
-    "https://simonwillison.net/2026/Nov/3/datasette-agent/",
-    "https://simonwillison.net/2026/Nov/3/llm/",
-    "https://www.ricursive.com/ripple",
-    "https://openai.com/index/openai-to-acquire-pierre/",
-    "https://news.ycombinator.com/item?id=50366117",
-    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.5.0",
-    "https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0",
-    "https://github.com/BerriAI/litellm/releases/tag/v1.108.0",
-    "https://spectrum.ieee.org/drone-delivery-noise",
-    "https://www.therobotreport.com/robotics-startup-radar-2026/",
-    "https://www.therobotreport.com/how-globallogic-helped-haystack-robotics-build-uv-disinfection-robot/",
-    "https://www.therobotreport.com/liberai-unveils-liber-0-a-world-action-model-that-grounds-human-experience-in-robot-action/"
-  ],
   "2026-11-06": [
     "https://discourse.openrobotics.org/t/manyforge-a-new-manipulation-framework/59559",
     "https://discourse.openrobotics.org/t/robotiq-description-and-robotiq-controllers-releases-moving-from-ros2-robotiq-gripper-to-robotiq-ros/59562",
@@ -302,5 +277,16 @@
     "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-22-2026/61422",
     "https://github.com/ollama/ollama/releases/tag/v0.40.26",
     "https://spectrum.ieee.org/wheeled-humanoid-robot"
+  ],
+  "2026-12-28": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
+    "https://spectrum.ieee.org/video-friday-christmas-robot-2026"
   ]
 }
