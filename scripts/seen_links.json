@@ -1,23 +1,4 @@
 {
-  "2026-11-06": [
-    "https://discourse.openrobotics.org/t/manyforge-a-new-manipulation-framework/59559",
-    "https://discourse.openrobotics.org/t/robotiq-description-and-robotiq-controllers-releases-moving-from-ros2-robotiq-gripper-to-robotiq-ros/59562",
-    "https://discourse.openrobotics.org/t/community-meeting-66-november-9-2026-3pm-utc/59560",
-    "https://discourse.openrobotics.org/t/looking-for-research-gaps-in-cooperative-auvs-and-underwater-communication/59573",
-    "https://openai.com/index/cultfit-builds-with-codex",
-    "https://openai.com/index/introducing-gpt-6-cyber",
-    "https://openai.com/index/merge-builds-with-openai",
-    "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-    "https://github.com/anthropics/claude-code/issues/107757",
-    "https://mcp-explained.com/",
-    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.6.0",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.15",
-    "https://github.com/BerriAI/litellm/releases/tag/v1.108.1",
-    "https://www.therobotreport.com/how-did-agility-robotics-perform-on-its-first-day-on-the-stock-market/",
-    "https://www.therobotreport.com/how-ambi-robotics-helps-customers-prepare-peak-season/",
-    "https://www.therobotreport.com/chinese-regulators-block-softbanks-5-4b-acquisition-of-abb-robotics/",
-    "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/"
-  ],
   "2026-12-07": [
     "https://discourse.openrobotics.org/t/kinetifact-compile-urdf-robots-into-glb-assets-with-embedded-joint-behavior/60639",
     "https://discourse.openrobotics.org/t/defence-security-robotics-startup-seeking-a-founding-cto-in-spain-to-build-next-generation-autonomous-maritime-systems/60654",
@@ -288,5 +269,13 @@
     "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
     "https://github.com/BerriAI/litellm/releases/tag/v1.115.1",
     "https://spectrum.ieee.org/video-friday-christmas-robot-2026"
+  ],
+  "2026-12-29": [
+    "https://de-claude.net/",
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "https://github.com/LayoutXML/Umber-Finch-check",
+    "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+    "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+    "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/"
   ]
 }
