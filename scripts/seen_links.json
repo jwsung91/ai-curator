@@ -1,39 +1,4 @@
 {
-  "2026-12-07": [
-    "https://discourse.openrobotics.org/t/kinetifact-compile-urdf-robots-into-glb-assets-with-embedded-joint-behavior/60639",
-    "https://discourse.openrobotics.org/t/defence-security-robotics-startup-seeking-a-founding-cto-in-spain-to-build-next-generation-autonomous-maritime-systems/60654",
-    "https://discourse.openrobotics.org/t/screwing-into-dynamixel-via-nvidia-isaac-gr00t-with-rl/60657",
-    "https://github.com/ros2/rclcpp/releases/tag/33.2.1",
-    "https://github.com/gazebosim/gz-sim/releases/tag/gz-sim8_8.16.0",
-    "https://github.com/eProsima/Fast-DDS/releases/tag/v3.6.3.0",
-    "https://github.com/ros2/rmw_fastrtps/releases/tag/9.6.3",
-    "https://github.com/ros2/rmw_cyclonedds/releases/tag/4.2.3",
-    "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "https://openai.com/index/expanding-ai-access-california-government",
-    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-    "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-    "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-    "https://simonwillison.net/2026/Dec/4/talk-python/",
-    "https://simonwillison.net/2026/Dec/4/november/",
-    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "https://arxiv.org/abs/2612.00568",
-    "https://twitter.com/game00dev/status/2129709935953076495",
-    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
-    "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.21",
-    "https://github.com/BerriAI/litellm/releases/tag/v1.108.26",
-    "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-    "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
-    "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
-    "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
-    "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
-  ],
   "2026-12-08": [
     "https://discourse.openrobotics.org/t/ros-2-logging-subsystem-redesign-requirements-ready-for-feedback/60666",
     "https://discourse.openrobotics.org/t/what-torque-and-price-would-make-you-switch-actuators-75-nm-us-built-cycloidal-design-stage/60677",
@@ -277,5 +242,13 @@
     "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
     "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
     "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/"
+  ],
+  "2026-12-30": [
+    "https://discourse.openrobotics.org/t/runtime-policy-changes-where-should-mission-revalidation-live-in-a-ros-2-architecture/61584",
+    "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
+    "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/"
   ]
 }
