@@ -1,24 +1,4 @@
 {
-  "2026-12-08": [
-    "https://discourse.openrobotics.org/t/ros-2-logging-subsystem-redesign-requirements-ready-for-feedback/60666",
-    "https://discourse.openrobotics.org/t/what-torque-and-price-would-make-you-switch-actuators-75-nm-us-built-cycloidal-design-stage/60677",
-    "https://discourse.openrobotics.org/t/multimodal-uw-dataset-and-ros2-synchronization/60672",
-    "https://discourse.openrobotics.org/t/pre-commit-joint-feasibility-in-multi-fleet-scheduling-catching-window-collisions-while-aggregate-capacity-looks-green/60680",
-    "https://discourse.openrobotics.org/t/navrl-vs-openrmf-for-fleets/60704",
-    "https://github.com/ros2/rosbag2/releases/tag/0.33.5",
-    "https://github.com/ros2/rclpy/releases/tag/10.0.12",
-    "https://simonwillison.net/2026/Dec/7/llm/",
-    "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-    "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-    "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-    "https://getfrostbyte.dev/?via=hn",
-    "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
-    "https://github.com/BerriAI/litellm/releases/tag/v1.112.3",
-    "https://spectrum.ieee.org/robot-sounds",
-    "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
-    "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
-    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
-  ],
   "2026-12-09": [
     "https://discourse.openrobotics.org/t/rover-an-indoor-object-search-robot-on-ros-2-humble-with-the-safety-veto-kept-outside-ros-now-driving-itself-in-a-real-home/60742",
     "https://discourse.openrobotics.org/t/ros2-openvino-toolkit-2026-5-openvino-inference-pipelines-for-ros-2-humble-jazzy-and-lyrical-on-intel-cpu-gpu-and-npu/60730",
@@ -250,5 +230,15 @@
     "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
     "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
     "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/"
+  ],
+  "2026-12-31": [
+    "https://discourse.openrobotics.org/t/ventunovisioncore-60-hz-stereo-depth-in-ros-2-jazzy-on-arduino-ventuno-q/61635",
+    "https://discourse.openrobotics.org/t/new-course-ros-2-motion-perception-and-control-ros-2-jazzy-code-on-github/61610",
+    "https://discourse.openrobotics.org/t/robotics-engineer-ros-2-robot-learning-hub-toulouse-france-on-site/61641",
+    "https://discourse.openrobotics.org/t/zero-dependency-pure-python-ros-2-rosbag2-mcap-zstd-lz4-db3-to-jsonl-urdf-converter-mit/61638",
+    "https://discourse.openrobotics.org/t/ros-trace-package/61643",
+    "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "https://www.jonathanlhuang.com/llms/",
+    "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
   ]
 }
