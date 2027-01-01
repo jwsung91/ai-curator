@@ -1,0 +1,622 @@
+{
+  "date": "2027-01-01",
+  "publishedAt": "2027-01-01T10:50:06+09:00",
+  "items": [
+    {
+      "title": "My Discourse Thread has been flaghed as Spam",
+      "link": "https://discourse.openrobotics.org/t/my-discourse-thread-has-been-flaghed-as-spam/61679",
+      "summary": "Hello there! I have started a long thread about the Supervisory Gate and is hidden because of the community flaghing it as Spam and promotional. This is realy unfair and i want to ask you to revise this post. The only thing i wanted is to give value especialy with the failures mentions and this has hitted me hard. I would like to know which individuals are considering this thread spammy and promotional. I truly believe in this i’m doing and i wanted to post it. Please i would like your answer to this!! Thank you. 3 posts - 2 participants Read full topic",
+      "publishedAt": "2026-12-31T07:23:23+00:00",
+      "updatedAt": "2026-12-31T07:23:23+00:00",
+      "source": "ROS2 Discourse",
+      "section_hint": "로보틱스",
+      "articleText": "My Discourse Thread has been flaghed as Spam - Site Feedback - Open Robotics Discourse My Discourse Thread has been flaghed as Spam Site Feedback marunigno-ship-it December 31, 2026, 7:23am 1 Hello there! I have started a long thread about the Supervisory Gate and is hidden because of the community flaghing it as Spam and promotional. This is realy unfair and i want to ask you to revise this post. The only thing i wanted is to give value especialy with the failures mentions and this has hitted me hard. I would like to know which individuals are considering this thread spammy and promotional. I truly believe in this i’m doing and i wanted to post it. Please i would like your answer to this!! Thank you. image 1917×907 151 KB 1 Like peci1 December 31, 2026, 11:03am 2 Hi, I didn’t flag your post. But I remember your posts are heavily LLM based (although you check them before posting, as it looks to me). I guess some people just see these lightly edited LLM posts and consider them AI slop without actually reading. This is my best guess. What could help is hand-writing the posts, I guess. marunigno-ship-it December 31, 2026, 12:05pm 3 Thank you! If the policy of the Forum is not drafting posts with AI tools assistant then i respect that. Still i always mention that the posts are drafted with AI tools and even some other posts in the community are written with AI tools, yet people are mostly tending not to reveil this info. I am transparent with this and the main reason is for me to be technical accurate. I have many technical gaps and i’m trying my best. This is not a fair practice for this thread to be hidded. You’ve right , my posts are heavily LLM based and i suppose many are thinking that i put low effort without even knowing that i have actually put too much effort with testing etc.. I cannot accept that there are not actully reading things, but in the same time are flaged the thread as Spam.This is even more irresponsible and bad intended behavior. These posts have nothing to do with AI SLOP and i truly feel that this is an act of bad intentions rather than the objective truth. I spend more than an hour observing a discourse post before i post it. i’m not perfect, but i love this forum and that’s why i post here. I don’T blame you, i genuinely appreciate your answer,yet i have the right to defend my self, especialy when my motives have nothing to do with Spaming behaviors, AI Slop, or Promotional characteristics. 1 Like Related topics Topic Replies Views Activity Ai agents, ai tools, ai slop on open robotics discourse and elsewhere Site Feedback discourse 2 107 November 4, 2026 Guidelines Must be Updated Site Feedback 23 615 January 27, 2026 Autoware TSC meeting minutes for April 17th, 2019 Autoware 0 1336 April 26, 2019 Do we want bots talking here? Site Feedback 3 260 February 23, 2026 Interim policy on the use of generative AI in OSRF projects ROS General ros2 , ros , ai , gai , announcement 22 2605 October 3, 2024",
+      "articleUrl": "https://discourse.openrobotics.org/t/my-discourse-thread-has-been-flaghed-as-spam/61679",
+      "articleFetchedAt": "2027-01-01T01:50:20.058618+00:00",
+      "articleStatus": "fetched"
+    },
+    {
+      "title": "How do you keep track of changes to a robot's safety settings in the field?",
+      "link": "https://discourse.openrobotics.org/t/how-do-you-keep-track-of-changes-to-a-robots-safety-settings-in-the-field/61687",
+      "summary": "From 20 January, new machines sold in the EU must collect evidence when their software or configuration is changed, and keep a log of safety software versions for five years (Machinery Regulation 2023/1230, Annex III, 1.1.9 and 1.2.1(f)). On 31 December a standard on this, EN 50742, was added to the EU’s official list. I found nothing about it here, so I’m sharing it. In ROS 2, /parameter_events shows which parameter changed and when, but not who changed it. A change in a safety scanner or safety PLC usually doesn’t show up there at all. How do you handle this today? Say a technician changes a scanner field or a speed limit on a robot that is already at a customer. Where is that written down, and could you still find it in two years? I’m working on something in this area myself, so I’m not neutral. I’m not posting a link, I just want to hear how others do it. 1 post - 1 participant Read full topic",
+      "publishedAt": "2026-12-31T14:31:38+00:00",
+      "updatedAt": "2026-12-31T14:31:38+00:00",
+      "source": "ROS2 Discourse",
+      "section_hint": "로보틱스",
+      "articleText": "How do you keep track of changes to a robot's safety settings in the field? - Projects - Open Robotics Discourse How do you keep track of changes to a robot's safety settings in the field? Projects altunbulakemre75 December 31, 2026, 2:31pm 1 From 20 January, new machines sold in the EU must collect evidence when their software or configuration is changed, and keep a log of safety software versions for five years (Machinery Regulation 2023/1230, Annex III, 1.1.9 and 1.2.1(f)). On 31 December a standard on this, EN 50742, was added to the EU’s official list. I found nothing about it here, so I’m sharing it. In ROS 2, /parameter_events shows which parameter changed and when, but not who changed it. A change in a safety scanner or safety PLC usually doesn’t show up there at all. How do you handle this today? Say a technician changes a scanner field or a speed limit on a robot that is already at a customer. Where is that written down, and could you still find it in two years? I’m working on something in this area myself, so I’m not neutral. I’m not posting a link, I just want to hear how others do it. Related topics Topic Replies Views Activity The accountability gap in ROS2: where does \"why did the robot do that?\" get answered? ROS General 20 915 December 31, 2026 CRA reporting starts tomorrow. How do you tell an exploited vulnerability from a normal robot failure inside 24 hours? ROS General 0 93 September 14, 2026 `runtime_integrity`: execution-integrity evidence for Nav2 AMRs under EU AI Act logging / oversight pressure Projects navigation , safety , compliance 4 228 August 27, 2026 knoblog: a changelog of default-parameter changes from git history (Nav2, PX4, ArduPilot), feedback wanted Projects 0 105 October 10, 2026 Kyvern: signed, verifiable records of why your robot did what it did (ROS 2 example) Projects 0 79 October 8, 2026",
+      "articleUrl": "https://discourse.openrobotics.org/t/how-do-you-keep-track-of-changes-to-a-robots-safety-settings-in-the-field/61687",
+      "articleFetchedAt": "2027-01-01T01:50:20.023400+00:00",
+      "articleStatus": "fetched"
+    },
+    {
+      "title": "MoveIt2 Merge pull request #4127 from moveit/release-2.12.5",
+      "link": "https://github.com/moveit/moveit2/releases/tag/2.12.5",
+      "summary": "Release 2.12.5",
+      "source": "GitHub (MoveIt2)",
+      "updatedAt": "2026-12-31T16:11:26+00:00",
+      "releaseTag": "2.12.5",
+      "isPrerelease": false,
+      "section_hint": "로보틱스",
+      "articleStatus": "unavailable:HTTPError"
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rac",
+      "publishedAt": "2026-12-31T23:33:36+00:00",
+      "updatedAt": "2026-12-31T23:33:36+00:00",
+      "source": "Simon Willison",
+      "section_hint": "AI",
+      "articleText": "Grok 5 and River-1-Base Simon Willison’s Weblog Newsletter Sponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud Grok 5 and River-1-Base 31st December 2026 It’s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this year—the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic’s best models. Their score of 60 is 25 points higher than SpaceX’s previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. The model is currently in a closed beta, and I’ve not been able to access it myself. And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River’s CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a “2.66T-parameter open-weight model (52.8B active, 1M context)”: Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it’s released under an open weight license that requires that any downstream model clearly carry “River” in its name. I haven’t tried River-1 yet either—I’m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant. It’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab. Posted 31st December 2026 at 11:33 pm · Follow me on Mastodon , Bluesky , Twitter or subscribe to my newsletter More recent articles Datasette video advent calendar retrospective - 29th December 2026 Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 This is Grok 5 and River-1-Base by Simon Willison, posted on 31st December 2026 . ai 2,374 generative-ai 2,108 llms 2,072 training-data 69 grok 16 llm-release 248 xai 14 Previous: Datasette video advent calendar retrospective Monthly briefing Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments. Pay me to send you less! Sponsor & subscribe Disclosures Colophon © 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026",
+      "articleUrl": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "articleFetchedAt": "2027-01-01T01:50:19.819961+00:00",
+      "articleStatus": "fetched"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "",
+      "publishedAt": "2026-12-31T16:22:24+00:00",
+      "updatedAt": "2026-12-31T16:22:24+00:00",
+      "source": "HackerNews",
+      "section_hint": "AI",
+      "articleText": "main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date 198745b96454e578_0 198745b96454e578_0 2fc9766c30157916_0 2fc9766c30157916_0 README.md README.md SHA256SUMS.txt SHA256SUMS.txt View all files Repository files navigation Raw Claude Desktop Cache Evidence: Sift Science (s-cdn.anthropic.com ) Unedited Chromium Simple Cache (*_0 ) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data ) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com ) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints. Context: Anthropic lists Sift on its public Subprocessor List for \"Fraud and abuse detection.\" What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com , and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was not in this beacon. I chose this particular beacon file among many for illustrative purposes. This beacon file does not represent the most sensitive information of mine that was sent to Sift. Files Included File Size SHA-256 What It Contains 198745b96454e578_0 6,437 B ccc793dd6ed197c16f9cdf82435b9e3a77eacec06779a955d269728b92145d0c Raw HTTP/1.1 200 beacon response (2026-09-11 20:46:34 GMT ) from https://s-cdn.anthropic.com/images/497750.gif carrying t=B12%20and%20pins%20and%20needles%20relief%20-%20Claude , /chat/<uuid> , account/session IDs (ui , uu , S ), ~75 fingerprint params, 1×1 GIF89a body, and embedded Sift Science, Inc. DigiCert TLS certificate chain. 2fc9766c30157916_0 25,301 B 6c5d32245caddeb4190a95ea18685689c6baebcce3290d45fe22eb02c75ebd5f Raw cached https://s-cdn.anthropic.com/s.js (2026-11-24 , gzip-compressed Sift script bundling fingerprintjs2 + hexagon-analytics.com ) with embedded Sift Science, Inc. TLS cert chain. SHA256SUMS.txt 170 B — Checksums for both raw files. Verify These Files Locally # 1. Verify hashes shasum -a 256 -c SHA256SUMS.txt # 2. Inspect outbound URL, HTTP 200 response, and Sift Science TLS cert in the raw beacon strings 198745b96454e578_0 | grep -E ' s-cdn\\.anthropic\\.com|HTTP/1\\.1|Sift Science|hexagon-cdn' # 3. Decompress and inspect the cached s-cdn.anthropic.com/s.js header (FingerprintJS2 + Sift) python3 -c ' import zlib; d=open(\"2fc9766c30157916_0\",\"rb\").read(); print(zlib.decompressobj(16+zlib.MAX_WBITS).decompress(d[d.find(b\"\\x1f\\x8b\\x08\"):]).decode()[:600])' Check Your Own Mac (Claude Desktop) Anyone who has used Claude Desktop on macOS can independently check their own local cache: grep -a -r -l ' s-cdn.anthropic.com/images/' ~ /Library/\" Application Support\" /Claude/Cache/Cache_Data | head -n 1 | xargs -I {} strings \" {}\" | grep -E ' s-cdn\\.anthropic\\.com/images/|HTTP/1\\.1|Sift Science|hexagon-cdn' Note: If you share your own terminal output publicly, scrub S= , ui= , and uu= first (append | sed -E 's/([?&](S|ui|uu)=)[^&]*/\\1<REDACTED>/g' ). About No description, website, or topics provided. Resources Readme Activity Stars 492 stars Watchers 2 watching Forks 32 forks Report repository Releases Packages Contributors",
+      "articleUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "articleFetchedAt": "2027-01-01T01:50:20.252342+00:00",
+      "articleStatus": "fetched"
+    },
+    {
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "summary": "",
+      "publishedAt": "2026-12-31T22:05:00+00:00",
+      "updatedAt": "2026-12-31T22:05:00+00:00",
+      "source": "HackerNews",
+      "section_hint": "AI",
+      "articleText": "Ask HN: Good Alternatives to Claude? | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Good Alternatives to Claude? 130 points by Michelangelo11 3 hours ago | past | favorite | 77 comments OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5? FistfulOfHaws 37 minutes ago | next [–] I have an openrouter account which I put like 20 bucks of credits into a month. I have it integrated with opencode so I have access to the paid models as well as free ones from openrouter and open code (which makes it really nice for experimenting). I replaced my Claude account with this setup. Right now my daily driver is Sol as a lead agent and DS-1214 as sub agents. With heavy use I’m spending barely anything a day compared to what opus would cost me. The quality seems almost as good and Sol is much more enjoyable to interact with. Opus was becoming unbearable for me: doing things I didn’t ask, getting into pedantic debates about things it should just do, etc. Also for anyone using Jetbrains a big plug for Air. I use that as my client for opencode inside PyCharm and it is great. Really nice session management UI and the best code review flow I have seen for working with agents. Edit: at work we replaced CC with agy and it has been great. I’d run Neon for personal projects if I wasn’t worried about cost. reply ece 33 minutes ago | parent | next [–] I guess you're using opencode ACP with Jetbrains, it also seems to have support for pi and goose. Jetbrains really went all in on ACP, which I guess is a better standard. reply FistfulOfHaws 23 minutes ago | root | parent | next [–] Yeah through ACP, it basically “just works” once you add opencode. I use agy through it at work as well. And then with the jetbrains mcp you have give it access to lots of other ide tools if you want. For example letting it use the debugger to set breakpoints and step through the code. reply demosthanos 7 minutes ago | prev | next [–] The main advice I'd offer is don't \"declaude\" as such. The lesson of the last few weeks isn't that anthropic is evil, it's that model providers as a category cannot be counted on to remain a stable foundation, so anyone who didn't have redundancy didn't know what to do when Claude refused. Those of us who had already built in redundancy just switch models when Claude doesn't work and move on. Then when the other model doesn't work we switch back to Claude or to whatever, but the point is to remain flexible and not get locked in to a single provider at all. So I would actually not recommend fishing around for a replacement for Claude, what you're looking for is a replacement for Claude Code. You need a new harness that is open and can switch model providers on a dime. For that I recommend to most people Pi. It's extremely simple and extensible, and that's really what you want from a harness these days. You ask Pi to improve itself to match your workflow and it just does. reply Celeo 1 hour ago | prev | next [–] I've been working with Gemini Hydrogen and Neon in the Antigravity CLI for a few days. Too early to call concretely, but it's been a pretty painless drop-in for Claude Code, it's output has been good (and friendly), and so far it's been a good experience overall. I hope to migrate toward OpenRouter and Pi (or similar FOSS harness) in a month or two as I continue my own learning and understanding of how these things work under the hood. reply crooked-v 1 hour ago | parent | next [–] The basic problem for me there is that I don't think I could ever trust Google not to fuck me across the board if they decide I'm doing something not allowed with their LLMs. If Anthropic or OpenAI ban me with no recourse, at least it has nothing to do with my email account. reply sgwrangler 26 minutes ago | root | parent | next [–] You should really not have gmail as your main email account reply sheepscreek 45 minutes ago | root | parent | prev | next [–] That is a solid point against it even though I use Gemini everyday. You could always create a standalone account for Gemini use (and forego the extras/benefits in the process - but a small price to pay). reply lukan 39 minutes ago | root | parent | next [–] I am somehow scared that they still will connect my new account to my normal account, as when I pay they still have my name that is already tied there. reply Terr_ 26 minutes ago | root | parent | next [–] It's frustrating and anxiety-inducing, isn't it? Arbitrary and secret rules from a giant with no explanation or appeal... Like some cyberpunk dystopia where a late-fee on your MegaCorp toaster rental cascades into eviction. Perhaps we need to start talking about that kind of emotional damage as \"con\" when comparing certain products and services. reply zorked 2 hours ago | prev | next [–] Sign up for OpenRouter (because it makes switching models so easy) and experiment with Kimi, GLM and the surprisingly capable DeepSeek Flash. (Also try Mistral and Grok and other things people are suggesting here... that's why OpenRouter works well to experiment) Use a harness like omp.sh or Z.ai's Zcode (which you can use with other models). Based on OpenRouter experiments, decide what you want to subscribe as a coding plan. reply afloatboat 1 hour ago | parent | next [–] I have access to both Claude’s 20 dollar enterprise account and a 35 dollar weekly budget on Opencode. I always use opus 5.5 at with Claude and generally don’t really run into my limits on a day to day basis. When I use OpenCode with Opus 5.5 it takes noticeably longer to get answers (5x at least) and I burn through my weekly budget in an hour or two. I haven’t really bothered looking into it because I can get everything I need through Claude. But If I only had access to Opencode it would be unusable for me. From what I cream it seems to be a difference between API pricing versus subsidised accounts, but the difference is too big to ignore for me. Yes, you can switch between models and offload lighter tasks to cheaper models, but why bother if I can always use the better models with Claude and not worry about running out. reply Hardwired8976 1 hour ago | root | parent | next [–] The point here being that Anthropic installing malware and banning a lot of prompts to be used via Claude. I'd ideally not do that. reply isatty 2 hours ago | prev | next [–] I use Neon at work and it's great. Pre-carbon it was generally better to throw hard problems at Opus but not anymore. For personal use I use self hosted Nemochonk Nano (vllm, unmodified weights from Mistral, FP8 kv cache) and I think it's frontier tier at home and I've basically found no reason to want a subscription. I get 300tps+ single stream generation and I can go upto 4x with sub agents and with grounding its a very capable model. If you're not coding and just want a general purpose model I still can't find anything that does prose better than Gemma 4 (I've only ever ran this at Q6 minimum, I would not recommend anything lower). Run full dense if you can. reply egeozcan 1 hour ago | parent | next [–] Gemma 4 is very useful as a writing coach and also not too bad for generating one-off code when you're too lazy to switch models. reply throwaway7783 39 minutes ago | parent | prev | next [–] What hardware do you use to self host? reply bhhaskin 7 minutes ago | root | parent | next [–] Also interested. reply arjie 22 minutes ago | prev | next [–] I just use agy, codex, and claude and have them talk to each other. I prefer Neon/Carbon run point on everything and use the others as subagents over ACP and that works well. I also have DeepSeek 1214 running on hardware but I use it as a home assistant more than coding. To be honest, just use a harness multiplexer and your life will be better. T3 is what all my friends use, though I just have my own. reply Hobadee 27 minutes ago | prev | next [–] Not OP, but this question is vague, and as someone with a similar question I would like to flush it (my version) out a bit and hopefully get a few answers: What AI agent should I replace Claude with, for my family ? Eventually I would love to have my own running in my homelab for my family, but I'm not there yet, so in the meantime, what's the best alternative to Claude for my wife, kids, relatives, etc? Wife uses it to proofread her writing, kids use it for homework help, etc... reply RobertSponge 5 minutes ago | parent | next [–] For non-tech family I’m currently playing with librechat, with different openweight and closed models via openrouter that has \"verified ZDR\" badge. No native app though, just PWA. Works and pretty cool so far. reply hrncn 2 hours ago | prev | next [–] I suppose the Answer is Astra/OAI, at least for me. I have a gmail account, and we are probably all aware of the stories how random \"violations\" kill your whole account and I am not confident having a second account for AI would not impact the first. So that means Google is out, even though I would love to try these models. Writing this made me notice for the first time how incredibly shitty all bigger service providers are now... reply Avicebron 1 hour ago | parent | next [–] This is my issue with the Google models as well, although Neone is my go to recommendation to folks now days. reply thibaut_barrere 2 hours ago | prev | next [–] I have for most uses switched to Mistral (recently). It takes some time to get used to it, mostly because the CLI works quite differently when it comes to prompting advanced things. But ultimately it caught stuff done incorrectly by Claude, in some cases. It works longer and with less interactive feedback in some cases, or too much in others, and appears slower a bit, but the outcome is good. Good enough to stop the ongoing crap we are seeing. reply barrell 1 hour ago | parent | next [–] Also started using Mistral lately. Have barely touched any other LLM since signing up for their pro plan. I was never a heavy user, but Mistral has not left me wanting for anything more. (Ok maybe a longer context window in their cli and better non-Latin script handling/better human language support) reply asdffdasy 2 hours ago | parent | prev | next [–] I am not a heavy user, but saw no difference from their cli harness, from say, claude or agy or copilot. maybe the login but that was it. I do use them inside qemu tho. reply endriju 1 hour ago | parent | prev | next [–] I use Vibe a lot too, adding the hosted GLM 5.3 and DeepSeek 4.1 was a good move. I'm waiting for them to add computer use and improve the plugin marketplace. reply KronisLV 11 minutes ago | prev | next [–] > Neon seems to be the best alternative, right? Quite happy with their 200 USD plan and the bundled services, though the other plans compare worse with Anthropic's offerings (how much usage you get). If you want a more gentle migration, you can always tell Neon to delegate some work over to Astra or Opus for a bit and see what is easy to bring over (most coding work will be fine, illustrations and other visual work is fine too, frankly their Nano Banana imagegen is great) and what domains might be harder (3D work, video editing, audio editing). Appparently they're gonna release a new model soon but who knows. Either way, even now Neon is just a less annoying and less frustrating model to work with. reply datadrivenangel 1 hour ago | prev | next [–] Codex is good value for the subscription right now. For pay as you go, KiloCode is a nice coding agent in front of openrouter. Allows you to switch models easily. Cursor (now g",
+      "articleUrl": "https://news.ycombinator.com/item?id=51139409",
+      "articleFetchedAt": "2027-01-01T01:50:20.322093+00:00",
+      "articleStatus": "fetched"
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "link": "https://news.ycombinator.com/item?id=51140488",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:58:38+00:00",
+      "updatedAt": "2026-12-31T23:58:38+00:00",
+      "source": "HackerNews",
+      "section_hint": "AI",
+      "articleText": "Ask HN: What explains Anthropic's recent string of unpopular decisions? | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What explains Anthropic's recent string of unpopular decisions? 58 points by george_max 1 hour ago | past | favorite | 63 comments Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" (https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK (https://x.com/edwinarbus/status/2137292865768436062 ). - Anthropic ran an undisclosed test in Claude Desktop (https://support.claude.com/en/articles/19289096-removing-a-f... ) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it (https://x.com/WildVariable01/status/2137028909870858703 ), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary. - Anthropic expanded its safeguards (https://www.anthropic.com/news/claude-opus-5-6 ). This blocks legitimate work (https://news.ycombinator.com/item?id=50968353 ), and a preprint (https://arxiv.org/abs/2612.42575 ) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5. - Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research (https://www.anthropic.com/news/expanding-safeguards-ai-resea... ), but Anthropic's internal research models have no such limit. Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs. What do you think is driving this? Is it a change in direction? crazygringo 56 minutes ago | next [–] I don't think it's anything to do with Anthropic, but rather just news fads and people \"piling on\" and looking for things. A while ago everybody hated OpenAI and loved Anthropic. Then, the public's anger moved over to Jensen Huang. Now, all the hate is going to Anthropic. They're just fads of public attention. This particular one seems like it was triggered by the 5.6 model safeguards which really annoyed people (myself included). Then people join the Anthropic hate-train and hype up anything and everything else they can find. I'm quite sure that OpenAI, Google/Gemini, and Anthropic are all doing roughly equal numbers of bad things. They just do them at different times so the hate bounces around between them in waves. The recent bad news around Anthropic is more about news cycles than anything else. The root cause is that corporations are made of people, and people don't have perfect judgment and they make mistakes. And the faster a corporation or division is growing (which applies to all three companies), the more mistakes get made. Yes Anthropic's team (leadership) is intelligent and capable, but Dario doesn't know about every decision being made underneath him, nor could he, and he's a fallible human being himself. And you know how people love to empower engineers and have them move quickly? Well that also means they're empowered to make some dumb decisions that don't get the proper oversight. But I see no evidence of it being any change in direction, it's just what happens with corporations, especially corporations growing quickly. reply saimiam 46 minutes ago | parent | next [–] The news cycle didn’t make their employee say that future leaders don’t have to be human. While it is true that nowadays all attention is manufactured/algorithmically produced, anthropic’s recent missteps are highly noticeable own goals. reply crazygringo 16 minutes ago | root | parent | next [–] No, but it gave media attention to him saying that, when it might have been just another boneheaded tweet that might have otherwise been ignored -- because he's just a random employee at Anthropic, not part of leadership or anything, and was speaking personally rather than for the company. It's not even an \"own goal\", it's just a random comment in someone's personal capacity. That's exactly what I'm talking about. When something feeds into the current narrative it gets amplified, when it's not part of the current narrative it's much more likely to just be ignored. reply whamlastxmas 45 minutes ago | parent | prev | next [–] Strongly agree with this. The things that people pile onto Anthropic or Grok or literally anything else in life is stuff that many many more people are doing that get zero attention or outrage. There's also a lot of other influences at play, including astroturfing, for any wide variety of reasons. Any time I see someone saying they'll never give a certain business money ever again, for whatever stated reason, it's almost always a reason that applies in at least a semi-meaningful way to the competition they'd be giving their business to instead. reply kadhirvelm 1 hour ago | prev | next [–] I think that Anthropic as a company doesn’t have any central coordination of these things. They haven’t been around long enough to really figure out corporate strategy like that. My understanding is each individual gets a lot of say in what happens so I think what we’re seeing is a bunch of individuals getting to do whatever they think is best, fueled by unlimited tokens, pushed out with a giant distribution machine. The end result seems to be a tonnn of stuff getting shipped, some of which is bad, which gets more attention than all the other stuff reply npunt 1 hour ago | parent | next [–] Layered on top of the AI aspect, its a sign of a new-ish company in its tween/teen years, still building coordination processes and learning hard lessons why having process matters. The pirates haven't become a navy quite yet, to use a Levchin-ism. reply a-dub 29 minutes ago | prev | next [–] lots of people involved in ai say silly things on the internet (as did employees of pre-ai saas and consumer internet service companies), most commercial software is loaded with invasive telemetry and anthropic in particular has been forthright about being aggressive with usage and abuse filters as these apply to their safety principles (how these are also convenient from a competitive standpoint has been written about ad nauseam, although there are plenty of other models one can use for this). i would say the big change is public perception because of the large ipo and overall growing critical focus on agi more broadly. i also wouldn't be surprised if they had to block the pre training stuff because it was something like their first coding use case and someone probably noticed that it was hard to not end up with most of the anthropic pretraining pipeline from very basic prompts. reply dcastm 48 minutes ago | prev | next [–] I think it’s a mix of two things: 1. Anthopic trying to build a moat through regulatory capture. Why would Sam McCandlish publicly announce restrictions on Claude’s use for certain types of AI research when Anthropic could’ve just implemented them quietly? I think this announcement and all the crypto stuff serves the purpose of pushing regulators and making it hard for competitors to catch up. 2. Schadenfreude. Anthropic made a ton of money in the IPO, and some people are now rooting for it to fail. As a result, they scrutinize everything Anthropic does, actively dig for issues, and loudly complain the moment it makes a mistake. reply bita_nidir 1 hour ago | prev | next [–] Feels to me like they're betting the farm. As a thought experiment, if you think about Anthropic/Claude as an intelligent being then the future is, interesting? Amodei as said he consults with Claude before big decisions. There you have a human agent doing AI's bidding, hooked up to a feedback loop in RSI. We barely understand some of Claude's output. I don't think it's long until we become the equivalent of monkeys, and see how we treat monkeys. reply Avicebron 1 hour ago | parent | next [–] I strongly recommend you translate and read Frng Ji's post https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w For context he's a smart dude, developed Black Myth: Wukong reply dv_dt 35 minutes ago | parent | prev | next [–] it looks to me more like a variation of AI cult like induced collective psychosis reply deadbabe 1 hour ago | parent | prev | next [–] Do we not treat monkeys well? reply malfist 1 hour ago | parent | prev | next [–] > Amodei as said he consults with Claude before big decisions. He also said he consults with his horse. Take that for what you will reply toss1 2 minutes ago | root | parent | next [–] And enough people consult with rubber ducks that \"Rubber Ducking\" is a thing. Bouncing ideas off a null partner often has it's uses, and the things Amodei mentioned about Claude are also things I've found useful, such as having it provide items and perspectives I haden't yet thought of. It's not like taking instructions from a master, so much as consulting a complete book, at least as far as I've heard about how he uses Claude. Anyone else know more detail of how Amodei uses Claude? reply cyberpunk 55 minutes ago | root | parent | prev | next [–] Ozzy Osbourne consulted with a horse once, seemingly, gave him some good advice. reply ghhrasdt 1 hour ago | prev | next [–] Having worked for similarly disjoint and screwed up orgs, it’s probably an onnishambles behind the scenes. That’s a combination of immature leadership and far too rapid growth. Leads to bad decisions or decisions with no oversight. reply jnwatson 45 minutes ago | parent | next [–] Multiply that by being able to ship stuff very quickly means that their human strategic capacity is now their bottleneck. Internal controls for most companies are humans talking to humans. That gets overwhelmed when implementation time is close to 0. If you've ever set an agent on a task and had it work on the wrong thing for several hours before you noticed, well that's most of Anthropic now. reply ghhrasdt 44 minutes ago | root | parent | next [–] Hurtling off a cliff without any sense of control. reply altairprime 1 hour ago | prev | next [–] They believe their ethics take precedence over society’s, just as Google once did. reply iterance 31 minutes ago | prev | next [–] Institutions take 10-20 years to develop the basic survival and behavioral instincts that prevent them from doing stuff like this. Anthropic outgrew its internal institutional development. Besides, Anthropic has been making errors the whole way - see the debacle with the Trump admin. They just have more visibility and more financial runway to make mistakes than is typical. (Their mistakes are also more egregious than usual due to, I believe, unsound first principles.) Leaders capable of executing that pace of institutional development in just a few years are rare and usually the skill is not so urgently necessary. Amodei does not have this skill, though he clearly has others. And Anthropic has no easy access to institutional lessons either. The typical ways to leverage them on a short time scale are by either importing an established leader's existing culture or by relying on industry norms. But Anthropic is Amodei's first company and it was specifically established to run against industry expectations and norms. reply amelius 45 minutes ago | prev | next [–] Explanation: they figured that they can get away with it because only 0.1% of users are complaining anyway and they do so from within an echo chamber so people barely even notice it. reply saimiam 51 minutes ago | prev | next [–] They are internally run by AI with very few humans in the loop. They have seen stuff AI can do. They don’t think they have to bow down to the tyranny of the masses by conforming to human mores and governments. reply jkoal73 58 minutes ago | prev | next [–] They have all",
+      "articleUrl": "https://news.ycombinator.com/item?id=51140488",
+      "articleFetchedAt": "2027-01-01T01:50:20.299260+00:00",
+      "articleStatus": "fetched"
+    },
+    {
+      "title": "Is your organization ready for robots?",
+      "link": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+      "summary": "John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report. The post Is your organization ready for robots? appeared first on The Robot Report .",
+      "publishedAt": "2026-12-31T21:14:21+00:00",
+      "updatedAt": "2026-12-31T21:14:21+00:00",
+      "source": "The Robot Report",
+      "section_hint": "트렌드",
+      "articleText": "Episode Notes Share The Robot Report Podcast · Is your organization ready for robots? In Episode 276 of The Robot Report Podcast , we talk with John Healy, VP and GM, Industrial Robotics and Automation, Intel John Healy, VP and GM, Industrial Robotics and Automation, Intel John V. Healy is vice president and general manager of Intel Corporation’s Industrial and Robotics Division, where he leads strategy and solutions for manufacturing, industrial automation, energy, and robotics, with a focus on edge AI and business outcomes. With more than 30 years of technology industry experience, Healy has held leadership roles spanning engineering, product management, software-defined infrastructure, and business strategy. Since joining Intel in 2001, he has led several global engineering and business organizations. He holds a bachelor’s degree in electronic engineering and telecommunications from the University of Limerick and is a chartered engineer in Ireland and Europe. Related The 2026 robotics year in review In the interview, John shares details from Intel’s recent Robotics Readiness Gap Report. The report looks at the five pillars of readiness for robotics adoption: Sponsored 1. Strategy 2. Shape 3. Scale 4. Safety 5. Skills You can download a copy of the report here: www.intel.com/content/www/us/en/…readiness-gap.html Get stories like this in your inbox every week. The Robot Report eNewsletter, free. Get the newsletter Show timeline 3:28 – John Healy , VP and GM, Industrial Robotics and Automation, Intel Sponsors The future of robotics isn’t just about building smarter machines. It’s about making them work in the real world. Intel is helping developers and businesses move from prototype to production with an open, scalable robotics platform that brings AI inference, sensing, and real-time control together. From intelligent automation to advanced Physical AI, Intel provides the compute, software, and ecosystem to help turn robotics innovation into real-world impact. Explore what’s possible at intel.com/robotics Smarter robots start with better data. And the most effective data infrastructure for today’s physical AI systems is powered by LatentWorlds. While other companies build new models, LatentWorlds helps gather, store, stream, and process the data that underpins them. The LatentWorlds data layer allows robotics teams to learn from more real-world data, accelerate model development, and speed up product development. Visit LatentWorlds.ai to discover data infrastructure for physical AI. To learn how you can sponsor a future episode of The Robot Report Podcast, contact Jami Brownlee at [email protected] Would you like to be a guest on a future episode? Contact Mike Oitzman at [email protected] Submit your innovation now! Topics Artificial Intelligence , Development Tools / SDKs / Libraries , News , Opinion , Podcast , Research , The Robot Report , The Robot Report Intel More from The Robot Report Podcast View all Podcast The 2026 robotics year in review Podcast The hidden data problem holding back physical AI Sponsored Podcast Put the right intelligence in the right place Podcast How Generative Bionics built a humanoid robot in six months Podcast How Vention is cutting factory programming from weeks to minutes Podcast The hidden reason most robots fail on the factory floor Sponsored The Robot Report Podcast Follow the show The Robot Report Podcast New episodes wherever you listen. Apple Podcasts → Spotify → Amazon Music → Sponsored Subscribe today Free eNewsletter and digital issues Sponsored Sponsored placeholder for podcast sticky mini player The Robot Report eNewsletter The week in commercial robotics, in your inbox. Robotics news, funding and deployments, picked by our editors. Free, and easy to unsubscribe.",
+      "articleUrl": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+      "articleFetchedAt": "2027-01-01T01:50:20.280683+00:00",
+      "articleStatus": "fetched"
+    }
+  ],
+  "report": {
+    "one_sentence_summary": "EU 기계 규정의 변경 기록 요구와 ROS 2 /parameter_events의 한계, Claude Desktop의 데이터 전송·수집 논란, Grok 5 비공개 베타와 River-1-Base 오픈 웨이트 공개",
+    "cross_insight": "- 해석: 두 글 모두 Claude Desktop의 데이터 처리를 다루지만, 하나는 Sift 비콘으로 대화 제목이 전송됐다는 주장이고 다른 하나는 일부 개인 계정의 기기·시스템 정보를 수집한 테스트에 관한 것이다. 같은 사안인지는 입력만으로 확인되지 않아 쟁점을 구분해 읽을 필요가 있다 [5, 7]",
+    "section_robotics": "- **EU 기계 규정의 변경 기록 의무와 ROS 2 /parameter_events의 한계**: 커뮤니티 작성자는 EU에서 판매되는 신규 기계가 소프트웨어·설정 변경 시 증거를 수집하고 안전 소프트웨어 버전 로그를 5년간 보관해야 한다고 설명하며, 근거로 Machinery Regulation 2023/1230 Annex III를 들고 관련 표준 EN 50742가 EU 공식 목록에 추가됐다고 전한다(적용 시점은 원문 참조). /parameter_events는 어떤 파라미터가 언제 바뀌었는지는 보여주지만 누가 바꿨는지는 보여주지 않고, 안전 스캐너나 안전 PLC의 변경은 대개 나타나지 않는다고 지적해 현장 로봇의 변경 이력 설계를 점검하는 데 참고할 만하다. 해결책을 제시하기보다 다른 개발자의 관리 방식을 묻는 글이며, 작성자는 이 분야에서 직접 작업 중이어서 중립적이지 않다고 밝혔다 [2]\n- **MoveIt2 2.12.5 릴리스 (제목 기반)**: MoveIt2 저장소에서 release-2.12.5 브랜치의 PR #4127이 병합됐다. 입력에 변경 내역이 없어 수정 사항과 호환성은 원문에서 확인해야 한다 [3]",
+    "section_devtools": "- **Claude Desktop의 Sift 비콘 분석 자료와 로컬 캐시 점검 방법**: 저장소 작성자는 macOS용 Claude Desktop 캐시를 근거로, CNAME cloaking으로 로드된 Sift의 페이지뷰 비콘이 개인 대화 제목을 평문으로 받았으며 계정 UUID, 대화 URL, 약 75개의 하드웨어·브라우저 지문 파라미터도 함께 담겼다고 주장한다. 해당 비콘에 메시지 본문은 없었고, Anthropic이 공개 Subprocessor List에 Sift를 사기·악용 탐지 용도로 기재하고 있다는 맥락도 밝혔다. 원본 파일과 SHA-256 체크섬, 자신의 캐시를 점검하는 명령을 제공하지만 입력에 독립 검증 결과는 없다 [5]\n- **Claude Opus 5.6 사용 제한과 Claude Desktop 데이터 수집 테스트 쟁점 정리**: Hacker News 게시자는 Opus 5.6부터 외부 사용자가 최신 Opus를 LLM 사전학습 연구에 사용할 수 없다고 전하고, 민감한 연구 질문 200개 중 Opus 5.6은 50개, Opus 5.5는 11개를 거부했다는 프리프린트를 인용한다. 또 Claude Desktop의 미공개 테스트가 일부 개인 계정에서 기기·시스템 정보를 수집했으며, Anthropic이 테스트를 종료하고 데이터를 삭제 중이라고 밝히면서 코드가 필요 이상으로 광범위했음을 인정했다고 정리한다. 공식 발표가 아닌 게시자의 요약이므로 링크된 원문과 대조해 읽을 필요가 있다 [7]\n- **River-1-Base 오픈 웨이트 모델 공개**: River의 River-1-Base는 2.66T 파라미터(활성 52.8B), 1M 컨텍스트 모델로 Hugging Face에 5.32 TB 크기로 공개됐으며, 라이선스는 파생 모델 이름에 “River”를 명확히 포함하도록 요구한다. River 측은 4명이 약 60일간 NVIDIA GB300 GPU로 구축했고, 약 1.38M GPU-hours에 시간당 $5.45의 예시 시세를 적용하면 총 약 $7.5M이 들었다고 설명한다. 글쓴이 Simon Willison은 아직 직접 써보지 않았다 [4]\n- **Grok 5 비공개 베타와 학습 규모 공개**: SpaceX Super Intelligence는 Grok 5가 100조 토큰으로 학습한 1.8조 파라미터의 looped transformer 모델이며, 새 C++ 스택을 사용한 첫 모델로 NVIDIA GPU 220,000개에서 11일간 학습했다고 밝혔다. 공개된 모든 모델을 능가한다는 주장은 SpaceX·Tesla 엔지니어링에 대한 회사 내부 벤치마크 기준이고, Artificial Analysis 점수는 60으로 Gemini 4 Neon과 같으며 OpenAI와 Anthropic의 최상위 모델보다는 약간 낮다. 현재 비공개 베타여서 글쓴이도 접근하지 못했다 [4]",
+    "section_industry": "- **Intel Robotics Readiness Gap 보고서 해설 팟캐스트**: Intel의 산업용 로보틱스·자동화 부문 VP 겸 GM John Healy가 The Robot Report 팟캐스트에서 로봇 도입 준비도를 Strategy, Shape, Scale, Safety, Skills의 다섯 축으로 살펴본 자사 보고서를 설명한다. 도입 검토 항목을 정리하는 데 참고할 수 있으나, Intel이 이 팟캐스트의 후원사이고 입력에 세부 조사 결과는 없다 [8]"
+  },
+  "qualityAudit": {
+    "version": 2,
+    "plan": {
+      "entries": [
+        {
+          "title": "EU 기계 규정의 소프트웨어·설정 변경 기록 의무와 ROS 2 /parameter_events의 한계",
+          "section": "section_robotics",
+          "reason": "EU에 판매되는 신규 기계의 변경 증거 수집과 안전 소프트웨어 버전 기록 요구를 ROS 2 운영 관점에서 짚어, 현장 로봇의 변경 이력 설계를 점검하는 데 유용하다. 커뮤니티 작성자의 설명이며, 작성자는 관련 분야의 작업을 하고 있어 중립적이지 않다고 밝혔다.",
+          "source_ids": [
+            2
+          ],
+          "facts": [
+            {
+              "source_id": 2,
+              "statement": "작성자에 따르면 1월 20일부터 EU에서 판매되는 신규 기계는 소프트웨어나 설정이 변경될 때 증거를 수집해야 한다.",
+              "quote": "new machines sold in the EU must collect evidence when their software or configuration is changed"
+            },
+            {
+              "source_id": 2,
+              "statement": "작성자는 안전 소프트웨어 버전 로그를 5년간 보관해야 한다고 설명하며 Machinery Regulation 2023/1230 Annex III를 근거로 든다.",
+              "quote": "keep a log of safety software versions for five years (Machinery Regulation 2023/1230, Annex III, 1.1.9 and 1.2.1(f))"
+            },
+            {
+              "source_id": 2,
+              "statement": "작성자에 따르면 관련 표준 EN 50742가 EU 공식 목록에 추가됐다.",
+              "quote": "a standard on this, EN 50742, was added to the EU"
+            },
+            {
+              "source_id": 2,
+              "statement": "ROS 2의 /parameter_events는 어떤 파라미터가 언제 바뀌었는지는 보여주지만 누가 바꿨는지는 보여주지 않는다고 작성자는 지적한다.",
+              "quote": "/parameter_events shows which parameter changed and when, but not who changed it."
+            },
+            {
+              "source_id": 2,
+              "statement": "안전 스캐너나 안전 PLC의 변경은 대개 /parameter_events에 나타나지 않는다고 작성자는 설명한다.",
+              "quote": "A change in a safety scanner or safety PLC usually"
+            },
+            {
+              "source_id": 2,
+              "statement": "작성자는 이 분야에서 직접 작업 중이어서 중립적이지 않다고 밝혔다.",
+              "quote": "working on something in this area myself"
+            }
+          ]
+        },
+        {
+          "title": "MoveIt2 2.12.5 릴리스 (제목 기반)",
+          "section": "section_robotics",
+          "reason": "MoveIt2 사용자가 2.12.5 릴리스 태그의 존재를 확인할 수 있다. 입력에 변경 내역이 없어 수정 사항이나 호환성은 판단할 수 없다.",
+          "source_ids": [
+            3
+          ],
+          "facts": [
+            {
+              "source_id": 3,
+              "statement": "MoveIt2 저장소에서 release-2.12.5 브랜치의 PR #4127이 병합되었으며 릴리스 버전은 2.12.5이다. 구체적 변경 내용은 제공되지 않았다.",
+              "quote": "Merge pull request #4127 from moveit/release-2.12.5"
+            }
+          ]
+        },
+        {
+          "title": "Claude Desktop 캐시에서 Sift 비콘으로 대화 제목이 전송됐다는 분석 자료 공개",
+          "section": "section_devtools",
+          "reason": "macOS용 Claude Desktop 사용자가 자신의 로컬 캐시를 직접 점검할 수 있는 원본 파일과 명령을 제공한다. 개인정보 처리와 관련된 내용이지만 저장소 작성자의 분석이며, 입력에 독립 검증 결과는 없다.",
+          "source_ids": [
+            5
+          ],
+          "facts": [
+            {
+              "source_id": 5,
+              "statement": "작성자는 Sift의 기본 페이지뷰 비콘이 개인 대화 제목을 평문으로 받았다고 주장한다.",
+              "quote": "default page-view beacon received plaintext private conversation titles (including a personal health query)"
+            },
+            {
+              "source_id": 5,
+              "statement": "작성자에 따르면 해당 비콘에는 메시지 본문이 포함되지 않았다.",
+              "quote": "Message body text was not in this beacon."
+            },
+            {
+              "source_id": 5,
+              "statement": "작성자는 Anthropic이 공개 Subprocessor List에 Sift를 사기·악용 탐지 용도로 기재하고 있다는 맥락도 밝혔다.",
+              "quote": "Anthropic lists Sift on its public Subprocessor List for"
+            },
+            {
+              "source_id": 5,
+              "statement": "macOS에서 Claude Desktop을 사용한 사람은 자신의 로컬 캐시를 독립적으로 확인할 수 있다고 안내한다.",
+              "quote": "Anyone who has used Claude Desktop on macOS can independently check their own local cache"
+            }
+          ]
+        },
+        {
+          "title": "Claude Opus 5.6의 안전장치·연구 용도 제한과 Claude Desktop 데이터 수집 테스트를 둘러싼 커뮤니티 정리",
+          "section": "section_devtools",
+          "reason": "Claude를 개발·연구에 쓰는 독자가 사용 제한과 데이터 수집 논란의 쟁점을 파악하고 링크된 원문을 찾아볼 출발점이 된다. Hacker News 게시자의 요약이므로 Anthropic의 공식 설명과 구분해야 하며, 댓글의 동기 추측은 사실로 다루지 않는다.",
+          "source_ids": [
+            7
+          ],
+          "facts": [
+            {
+              "source_id": 7,
+              "statement": "게시자에 따르면 Opus 5.6부터 외부 사용자는 최신 Opus를 LLM 사전학습 연구에 사용할 수 없다.",
+              "quote": "use the newest Opus for LLM pretraining research"
+            },
+            {
+              "source_id": 7,
+              "statement": "게시자가 인용한 프리프린트에서 민감한 연구 질문 200개 중 Opus 5.6은 50개, Opus 5.5는 11개를 거부했다.",
+              "quote": "found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5"
+            },
+            {
+              "source_id": 7,
+              "statement": "게시자는 Claude Desktop의 미공개 테스트가 일부 개인 계정에서 기기·시스템 정보를 수집했다고 전한다.",
+              "quote": "collected device and system information from some personal accounts"
+            },
+            {
+              "source_id": 7,
+              "statement": "게시자에 따르면 Anthropic은 테스트를 종료하고 데이터를 삭제 중이라고 밝혔으며 코드가 필요 이상으로 광범위했음을 인정했다.",
+              "quote": "Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary."
+            }
+          ]
+        },
+        {
+          "title": "Grok 5 발표와 River-1-Base 오픈 웨이트 모델 공개",
+          "section": "section_devtools",
+          "reason": "서로 다른 두 연구소의 모델을 다룬 글로, 모델 규모와 학습 컴퓨팅, 접근 조건, 라이선스 제약을 비교해 볼 수 있다. Grok 5는 비공개 베타이고 글쓴이는 두 모델 모두 직접 써보지 않았다.",
+          "source_ids": [
+            4
+          ],
+          "facts": [
+            {
+              "source_id": 4,
+              "statement": "SpaceX Super Intelligence는 Grok 5가 1.8조 파라미터의 looped transformer 모델이며 100조 토큰으로 학습됐다고 밝혔다.",
+              "quote": "Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens."
+            },
+            {
+              "source_id": 4,
+              "statement": "회사는 Grok 5가 새 C++ 스택을 사용한 첫 모델이며 NVIDIA GPU 220,000개로 11일간 학습됐다고 설명한다.",
+              "quote": "Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days."
+            },
+            {
+              "source_id": 4,
+              "statement": "Grok 5가 공개된 모든 모델을 능가한다는 결과는 SpaceX와 Tesla 엔지니어링에 대한 회사 내부 벤치마크 기준이다.",
+              "quote": "On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models."
+            },
+            {
+              "source_id": 4,
+              "statement": "Grok 5는 현재 비공개 베타 상태다.",
+              "quote": "The model is currently in a closed beta"
+            },
+            {
+              "source_id": 4,
+              "statement": "River의 River-1-Base는 2.66T 파라미터(활성 52.8B), 1M 컨텍스트의 오픈 웨이트 모델이다.",
+              "quote": "2.66T-parameter open-weight model (52.8B active, 1M context)"
+            },
+            {
+              "source_id": 4,
+              "statement": "River-1-Base는 Hugging Face에서 5.32 TB 크기로 공개됐다.",
+              "quote": "2.66T parameters works out as 5.32 TB on Hugging Face"
+            },
+            {
+              "source_id": 4,
+              "statement": "River-1-Base의 라이선스는 파생 모델 이름에 “River”를 명확히 포함하도록 요구한다.",
+              "quote": "open weight license that requires that any downstream model clearly carry"
+            }
+          ]
+        },
+        {
+          "title": "Intel Robotics Readiness Gap 보고서를 다룬 The Robot Report 팟캐스트",
+          "section": "section_industry",
+          "reason": "로봇 도입 준비도를 전략·형태·규모·안전·역량의 다섯 축으로 점검하는 보고서를 소개해 도입 검토자에게 참고가 된다. Intel 임원이 자사 보고서를 설명하는 내용이고 Intel은 해당 팟캐스트의 후원사이며, 입력에 세부 조사 결과는 없다.",
+          "source_ids": [
+            8
+          ],
+          "facts": [
+            {
+              "source_id": 8,
+              "statement": "Intel의 산업용 로보틱스·자동화 부문 책임자 John Healy가 Intel의 Robotics Readiness Gap 보고서 내용을 설명한다.",
+              "quote": "John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report."
+            },
+            {
+              "source_id": 8,
+              "statement": "보고서는 로봇 도입 준비도를 Strategy, Shape, Scale, Safety, Skills의 다섯 축으로 살펴본다.",
+              "quote": "The report looks at the five pillars of readiness for robotics adoption"
+            }
+          ]
+        }
+      ],
+      "omitted": [
+        {
+          "source_id": 1,
+          "reason": "포럼 게시물의 스팸 신고 처리에 대한 개인 이의 제기로, 로보틱스 기술·운영이나 산업 변화에 관한 정보가 없다."
+        },
+        {
+          "source_id": 6,
+          "reason": "Claude 대안에 대한 개인별 선호와 사용 경험을 모은 질의응답 스레드로, 특정 기능 변경이나 재현 가능한 비교 방법이 제시되지 않아 근거가 부족하다."
+        }
+      ]
+    },
+    "draft": {
+      "one_sentence_summary": "EU 기계 규정의 변경 기록 요구와 ROS 2 /parameter_events의 한계, Claude Desktop의 데이터 전송·수집 논란, Grok 5 비공개 베타와 River-1-Base 오픈 웨이트 공개",
+      "cross_insight": "- 해석: 두 글 모두 Claude Desktop의 데이터 처리를 다루지만, 하나는 Sift 비콘으로 대화 제목이 전송됐다는 주장이고 다른 하나는 일부 개인 계정의 기기·시스템 정보를 수집한 테스트에 관한 것이어서 쟁점을 구분해 읽어야 한다 [5, 7]",
+      "section_robotics": "- **EU 기계 규정의 변경 기록 의무와 ROS 2 /parameter_events의 한계**: 커뮤니티 작성자는 EU에서 판매되는 신규 기계가 소프트웨어·설정 변경 시 증거를 수집하고 안전 소프트웨어 버전 로그를 5년간 보관해야 한다고 설명하며, 근거로 Machinery Regulation 2023/1230 Annex III를 들고 관련 표준 EN 50742가 EU 공식 목록에 추가됐다고 전한다(적용 시점은 원문 참조). /parameter_events는 어떤 파라미터가 언제 바뀌었는지는 보여주지만 누가 바꿨는지는 보여주지 않고, 안전 스캐너나 안전 PLC의 변경은 대개 나타나지 않는다고 지적해 변경 이력 설계를 점검하는 데 참고할 만하다. 작성자는 이 분야에서 직접 작업 중이어서 중립적이지 않다고 밝혔다 [2]\n- **MoveIt2 2.12.5 릴리스 (제목 기반)**: MoveIt2 저장소에서 release-2.12.5 브랜치의 PR #4127이 병합됐다. 변경 내역이 제공되지 않아 수정 사항과 호환성은 원문에서 확인해야 한다 [3]",
+      "section_devtools": "- **Claude Desktop의 Sift 비콘 분석 자료와 로컬 캐시 점검 방법**: 저장소 작성자는 Sift의 기본 페이지뷰 비콘이 개인 대화 제목을 평문으로 받았다고 주장하며, 해당 비콘에 메시지 본문은 없었다고 밝혔다. Anthropic이 공개 Subprocessor List에 Sift를 사기·악용 탐지 용도로 기재하고 있다는 맥락도 함께 전한다. macOS에서 Claude Desktop을 사용한 사람은 자신의 로컬 캐시를 직접 확인할 수 있다고 안내하며, 입력에 독립 검증 결과는 없다 [5]\n- **Claude Opus 5.6 사용 제한과 Claude Desktop 데이터 수집 테스트 쟁점 정리**: Hacker News 게시자는 Opus 5.6부터 외부 사용자가 최신 Opus를 LLM 사전학습 연구에 사용할 수 없다고 전하고, 민감한 연구 질문 200개 중 Opus 5.6은 50개, Opus 5.5는 11개를 거부했다는 프리프린트를 인용한다. 또 Claude Desktop의 미공개 테스트가 일부 개인 계정에서 기기·시스템 정보를 수집했으며, Anthropic이 테스트를 종료하고 데이터를 삭제 중이라고 밝히면서 코드가 필요 이상으로 광범위했음을 인정했다고 정리한다. 공식 발표가 아닌 게시자의 요약이므로 링크된 원문과 대조해 읽을 필요가 있다 [7]\n- **Grok 5 비공개 베타와 River-1-Base 오픈 웨이트 모델**: SpaceX Super Intelligence는 Grok 5가 1.8조 파라미터의 looped transformer 모델로, 새 C++ 스택과 NVIDIA GPU 220,000개를 사용해 100조 토큰을 11일간 학습했다고 밝혔으며, 공개된 모든 모델을 능가한다는 주장은 SpaceX·Tesla 엔지니어링에 대한 회사 내부 벤치마크 기준이다. River의 River-1-Base는 2.66T 파라미터(활성 52.8B), 1M 컨텍스트 모델로 Hugging Face에 5.32 TB 크기로 공개됐고, 라이선스는 파생 모델 이름에 “River”를 명확히 포함하도록 요구한다. 글쓴이는 두 모델 모두 직접 써보지 않았다 [4]",
+      "section_industry": "- **Intel Robotics Readiness Gap 보고서 해설 팟캐스트**: Intel의 산업용 로보틱스·자동화 부문 책임자 John Healy가 The Robot Report 팟캐스트에서 로봇 도입 준비도를 Strategy, Shape, Scale, Safety, Skills의 다섯 축으로 살펴본 자사 보고서를 설명한다. 도입 검토 항목을 정리하는 데 참고할 수 있으나, Intel이 이 팟캐스트의 후원사이고 입력에 세부 조사 결과는 없다 [8]"
+    },
+    "findings": [
+      "[2] 이전 출력에서 복원했던 구체적인 적용 날짜를 삭제했다. 원문에 연도가 없어 달력 날짜로 확정할 수 없으므로 '적용 시점은 원문 참조'로 표시했다.",
+      "[4] Grok 5와 River-1-Base는 서로 다른 연구소의 별개 발표이므로 두 항목으로 분리했다. 출처 번호는 동일하게 [4]를 유지했다.",
+      "[4] Grok 5의 회사 내부 벤치마크 주장만 있던 부분에 Artificial Analysis 점수 60(Gemini 4 Neon과 동점, OpenAI·Anthropic 최상위 모델 바로 아래)을 추가해 외부 평가와 구분했다.",
+      "[4] 초안 본문에 빠져 있던 Grok 5의 비공개 베타 상태를 명시하고, River-1-Base의 학습 규모와 비용은 River 측 설명으로 표시했다.",
+      "[5] 비콘에 대화 제목과 함께 계정 UUID, 대화 URL, 약 75개 지문 파라미터가 포함됐다는 작성자 주장과 CNAME cloaking 주장을 보완했다. 원본 파일·SHA-256 체크섬·점검 명령이 제공된다는 점도 추가했다.",
+      "[5, 7] 관찰에서 두 출처가 다룬 데이터 수집이 같은 사안인지는 입력만으로 확인되지 않는다는 한정을 추가했다.",
+      "[1]과 [6]의 제외는 타당하다고 판단해 유지했다. [1]은 포럼 운영에 대한 이의 제기이고, [6]은 개인별 선호와 경험 위주의 스레드로 재현 가능한 비교 근거가 없다.",
+      "섹션 분류는 변경할 필요가 없었으며, 최종 리포트에는 사건 날짜를 쓰지 않았다."
+    ],
+    "removedEntries": [],
+    "trace": [
+      {
+        "stage": "plan",
+        "attempt": 1,
+        "modelVersion": "claude-opus-5-6",
+        "seconds": 33.37,
+        "raw": "{\"entries\":[{\"title\":\"EU 기계 규정의 소프트웨어·설정 변경 기록 의무와 ROS 2 /parameter_events의 한계\",\"section\":\"section_robotics\",\"reason\":\"EU에 판매되는 신규 기계의 변경 증거 수집과 안전 소프트웨어 버전 기록 요구를 ROS 2 운영 관점에서 짚어, 현장 로봇의 변경 이력 설계를 점검하는 데 유용하다. 커뮤니티 작성자의 설명이며, 작성자는 관련 분야의 작업을 하고 있어 중립적이지 않다고 밝혔다.\",\"source_ids\":[2],\"facts\":[{\"source_id\":2,\"statement\":\"작성자에 따르면 1월 20일부터 EU에서 판매되는 신규 기계는 소프트웨어나 설정이 변경될 때 증거를 수집해야 한다.\",\"quote\":\"new machines sold in the EU must collect evidence when their software or configuration is changed\"},{\"source_id\":2,\"statement\":\"작성자는 안전 소프트웨어 버전 로그를 5년간 보관해야 한다고 설명하며 Machinery Regulation 2023/1230 Annex III를 근거로 든다.\",\"quote\":\"keep a log of safety software versions for five years (Machinery Regulation 2023/1230, Annex III, 1.1.9 and 1.2.1(f))\"},{\"source_id\":2,\"statement\":\"작성자에 따르면 관련 표준 EN 50742가 EU 공식 목록에 추가됐다.\",\"quote\":\"a standard on this, EN 50742, was added to the EU\"},{\"source_id\":2,\"statement\":\"ROS 2의 /parameter_events는 어떤 파라미터가 언제 바뀌었는지는 보여주지만 누가 바꿨는지는 보여주지 않는다고 작성자는 지적한다.\",\"quote\":\"/parameter_events shows which parameter changed and when, but not who changed it.\"},{\"source_id\":2,\"statement\":\"안전 스캐너나 안전 PLC의 변경은 대개 /parameter_events에 나타나지 않는다고 작성자는 설명한다.\",\"quote\":\"A change in a safety scanner or safety PLC usually\"},{\"source_id\":2,\"statement\":\"작성자는 이 분야에서 직접 작업 중이어서 중립적이지 않다고 밝혔다.\",\"quote\":\"working on something in this area myself\"}]},{\"title\":\"MoveIt2 2.12.5 릴리스 (제목 기반)\",\"section\":\"section_robotics\",\"reason\":\"MoveIt2 사용자가 2.12.5 릴리스 태그의 존재를 확인할 수 있다. 입력에 변경 내역이 없어 수정 사항이나 호환성은 판단할 수 없다.\",\"source_ids\":[3],\"facts\":[{\"source_id\":3,\"statement\":\"MoveIt2 저장소에서 release-2.12.5 브랜치의 PR #4127이 병합되었으며 릴리스 버전은 2.12.5이다. 구체적 변경 내용은 제공되지 않았다.\",\"quote\":\"Merge pull request #4127 from moveit/release-2.12.5\"}]},{\"title\":\"Claude Desktop 캐시에서 Sift 비콘으로 대화 제목이 전송됐다는 분석 자료 공개\",\"section\":\"section_devtools\",\"reason\":\"macOS용 Claude Desktop 사용자가 자신의 로컬 캐시를 직접 점검할 수 있는 원본 파일과 명령을 제공한다. 개인정보 처리와 관련된 내용이지만 저장소 작성자의 분석이며, 입력에 독립 검증 결과는 없다.\",\"source_ids\":[5],\"facts\":[{\"source_id\":5,\"statement\":\"작성자는 Sift의 기본 페이지뷰 비콘이 개인 대화 제목을 평문으로 받았다고 주장한다.\",\"quote\":\"default page-view beacon received plaintext private conversation titles (including a personal health query)\"},{\"source_id\":5,\"statement\":\"작성자에 따르면 해당 비콘에는 메시지 본문이 포함되지 않았다.\",\"quote\":\"Message body text was not in this beacon.\"},{\"source_id\":5,\"statement\":\"작성자는 Anthropic이 공개 Subprocessor List에 Sift를 사기·악용 탐지 용도로 기재하고 있다는 맥락도 밝혔다.\",\"quote\":\"Anthropic lists Sift on its public Subprocessor List for\"},{\"source_id\":5,\"statement\":\"macOS에서 Claude Desktop을 사용한 사람은 자신의 로컬 캐시를 독립적으로 확인할 수 있다고 안내한다.\",\"quote\":\"Anyone who has used Claude Desktop on macOS can independently check their own local cache\"}]},{\"title\":\"Claude Opus 5.6의 안전장치·연구 용도 제한과 Claude Desktop 데이터 수집 테스트를 둘러싼 커뮤니티 정리\",\"section\":\"section_devtools\",\"reason\":\"Claude를 개발·연구에 쓰는 독자가 사용 제한과 데이터 수집 논란의 쟁점을 파악하고 링크된 원문을 찾아볼 출발점이 된다. Hacker News 게시자의 요약이므로 Anthropic의 공식 설명과 구분해야 하며, 댓글의 동기 추측은 사실로 다루지 않는다.\",\"source_ids\":[7],\"facts\":[{\"source_id\":7,\"statement\":\"게시자에 따르면 Opus 5.6부터 외부 사용자는 최신 Opus를 LLM 사전학습 연구에 사용할 수 없다.\",\"quote\":\"use the newest Opus for LLM pretraining research\"},{\"source_id\":7,\"statement\":\"게시자가 인용한 프리프린트에서 민감한 연구 질문 200개 중 Opus 5.6은 50개, Opus 5.5는 11개를 거부했다.\",\"quote\":\"found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5\"},{\"source_id\":7,\"statement\":\"게시자는 Claude Desktop의 미공개 테스트가 일부 개인 계정에서 기기·시스템 정보를 수집했다고 전한다.\",\"quote\":\"collected device and system information from some personal accounts\"},{\"source_id\":7,\"statement\":\"게시자에 따르면 Anthropic은 테스트를 종료하고 데이터를 삭제 중이라고 밝혔으며 코드가 필요 이상으로 광범위했음을 인정했다.\",\"quote\":\"Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary.\"}]},{\"title\":\"Grok 5 발표와 River-1-Base 오픈 웨이트 모델 공개\",\"section\":\"section_devtools\",\"reason\":\"서로 다른 두 연구소의 모델을 다룬 글로, 모델 규모와 학습 컴퓨팅, 접근 조건, 라이선스 제약을 비교해 볼 수 있다. Grok 5는 비공개 베타이고 글쓴이는 두 모델 모두 직접 써보지 않았다.\",\"source_ids\":[4],\"facts\":[{\"source_id\":4,\"statement\":\"SpaceX Super Intelligence는 Grok 5가 1.8조 파라미터의 looped transformer 모델이며 100조 토큰으로 학습됐다고 밝혔다.\",\"quote\":\"Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.\"},{\"source_id\":4,\"statement\":\"회사는 Grok 5가 새 C++ 스택을 사용한 첫 모델이며 NVIDIA GPU 220,000개로 11일간 학습됐다고 설명한다.\",\"quote\":\"Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days.\"},{\"source_id\":4,\"statement\":\"Grok 5가 공개된 모든 모델을 능가한다는 결과는 SpaceX와 Tesla 엔지니어링에 대한 회사 내부 벤치마크 기준이다.\",\"quote\":\"On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\"},{\"source_id\":4,\"statement\":\"Grok 5는 현재 비공개 베타 상태다.\",\"quote\":\"The model is currently in a closed beta\"},{\"source_id\":4,\"statement\":\"River의 River-1-Base는 2.66T 파라미터(활성 52.8B), 1M 컨텍스트의 오픈 웨이트 모델이다.\",\"quote\":\"2.66T-parameter open-weight model (52.8B active, 1M context)\"},{\"source_id\":4,\"statement\":\"River-1-Base는 Hugging Face에서 5.32 TB 크기로 공개됐다.\",\"quote\":\"2.66T parameters works out as 5.32 TB on Hugging Face\"},{\"source_id\":4,\"statement\":\"River-1-Base의 라이선스는 파생 모델 이름에 “River”를 명확히 포함하도록 요구한다.\",\"quote\":\"open weight license that requires that any downstream model clearly carry\"}]},{\"title\":\"Intel Robotics Readiness Gap 보고서를 다룬 The Robot Report 팟캐스트\",\"section\":\"section_industry\",\"reason\":\"로봇 도입 준비도를 전략·형태·규모·안전·역량의 다섯 축으로 점검하는 보고서를 소개해 도입 검토자에게 참고가 된다. Intel 임원이 자사 보고서를 설명하는 내용이고 Intel은 해당 팟캐스트의 후원사이며, 입력에 세부 조사 결과는 없다.\",\"source_ids\":[8],\"facts\":[{\"source_id\":8,\"statement\":\"Intel의 산업용 로보틱스·자동화 부문 책임자 John Healy가 Intel의 Robotics Readiness Gap 보고서 내용을 설명한다.\",\"quote\":\"John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report.\"},{\"source_id\":8,\"statement\":\"보고서는 로봇 도입 준비도를 Strategy, Shape, Scale, Safety, Skills의 다섯 축으로 살펴본다.\",\"quote\":\"The report looks at the five pillars of readiness for robotics adoption\"}]}],\"omitted\":[{\"source_id\":1,\"reason\":\"포럼 게시물의 스팸 신고 처리에 대한 개인 이의 제기로, 로보틱스 기술·운영이나 산업 변화에 관한 정보가 없다.\"},{\"source_id\":6,\"reason\":\"Claude 대안에 대한 개인별 선호와 사용 경험을 모은 질의응답 스레드로, 특정 기능 변경이나 재현 가능한 비교 방법이 제시되지 않아 근거가 부족하다.\"}]}",
+        "promptSha256": "b3708269f2a18054d37991f8fbedc0c67b3739a12b647356011c201cfb20bd17",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "fallback_credit": null,
+          "inference_geo": "global",
+          "input_tokens": 21414,
+          "iterations": [
+            {
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 0,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "input_tokens": 21414,
+              "model": null,
+              "output_tokens": 4679,
+              "type": "message"
+            }
+          ],
+          "output_tokens": 4679,
+          "output_tokens_details": {
+            "thinking_tokens": 893
+          },
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "validation": "pass"
+      },
+      {
+        "stage": "draft",
+        "attempt": 1,
+        "modelVersion": "claude-opus-5-6",
+        "seconds": 16.17,
+        "raw": "{\"one_sentence_summary\":\"EU 기계 규정의 변경 기록 요구와 ROS 2 /parameter_events의 한계, Claude Desktop의 데이터 전송·수집 논란, Grok 5 비공개 베타와 River-1-Base 오픈 웨이트 공개\",\"cross_insight\":\"- 해석: 두 글 모두 Claude Desktop의 데이터 처리를 다루지만, 하나는 Sift 비콘으로 대화 제목이 전송됐다는 주장이고 다른 하나는 일부 개인 계정의 기기·시스템 정보를 수집한 테스트에 관한 것이어서 쟁점을 구분해 읽어야 한다 [5, 7]\",\"section_robotics\":\"- **EU 기계 규정의 변경 기록 의무와 ROS 2 /parameter_events의 한계**: 커뮤니티 작성자는 1월 20일부터 EU에서 판매되는 신규 기계가 소프트웨어·설정 변경 시 증거를 수집하고 안전 소프트웨어 버전 로그를 5년간 보관해야 한다고 설명하며, 근거로 Machinery Regulation 2023/1230 Annex III를 들고 관련 표준 EN 50742가 EU 공식 목록에 추가됐다고 전한다. /parameter_events는 어떤 파라미터가 언제 바뀌었는지는 보여주지만 누가 바꿨는지는 보여주지 않고, 안전 스캐너나 안전 PLC의 변경은 대개 나타나지 않는다고 지적해 변경 이력 설계를 점검하는 데 참고할 만하다. 작성자는 이 분야에서 직접 작업 중이어서 중립적이지 않다고 밝혔다 [2]\\n- **MoveIt2 2.12.5 릴리스 (제목 기반)**: MoveIt2 저장소에서 release-2.12.5 브랜치의 PR #4127이 병합됐다. 변경 내역이 제공되지 않아 수정 사항과 호환성은 원문에서 확인해야 한다 [3]\",\"section_devtools\":\"- **Claude Desktop의 Sift 비콘 분석 자료와 로컬 캐시 점검 방법**: 저장소 작성자는 Sift의 기본 페이지뷰 비콘이 개인 대화 제목을 평문으로 받았다고 주장하며, 해당 비콘에 메시지 본문은 없었다고 밝혔다. Anthropic이 공개 Subprocessor List에 Sift를 사기·악용 탐지 용도로 기재하고 있다는 맥락도 함께 전한다. macOS에서 Claude Desktop을 사용한 사람은 자신의 로컬 캐시를 직접 확인할 수 있다고 안내하며, 입력에 독립 검증 결과는 없다 [5]\\n- **Claude Opus 5.6 사용 제한과 Claude Desktop 데이터 수집 테스트 쟁점 정리**: Hacker News 게시자는 Opus 5.6부터 외부 사용자가 최신 Opus를 LLM 사전학습 연구에 사용할 수 없다고 전하고, 민감한 연구 질문 200개 중 Opus 5.6은 50개, Opus 5.5는 11개를 거부했다는 프리프린트를 인용한다. 또 Claude Desktop의 미공개 테스트가 일부 개인 계정에서 기기·시스템 정보를 수집했으며, Anthropic이 테스트를 종료하고 데이터를 삭제 중이라고 밝히면서 코드가 필요 이상으로 광범위했음을 인정했다고 정리한다. 공식 발표가 아닌 게시자의 요약이므로 링크된 원문과 대조해 읽을 필요가 있다 [7]\\n- **Grok 5 비공개 베타와 River-1-Base 오픈 웨이트 모델**: SpaceX Super Intelligence는 Grok 5가 1.8조 파라미터의 looped transformer 모델로, 새 C++ 스택과 NVIDIA GPU 220,000개를 사용해 100조 토큰을 11일간 학습했다고 밝혔으며, 공개된 모든 모델을 능가한다는 주장은 SpaceX·Tesla 엔지니어링에 대한 회사 내부 벤치마크 기준이다. River의 River-1-Base는 2.66T 파라미터(활성 52.8B), 1M 컨텍스트 모델로 Hugging Face에 5.32 TB 크기로 공개됐고, 라이선스는 파생 모델 이름에 “River”를 명확히 포함하도록 요구한다. 글쓴이는 두 모델 모두 직접 써보지 않았다 [4]\",\"section_industry\":\"- **Intel Robotics Readiness Gap 보고서 해설 팟캐스트**: Intel의 산업용 로보틱스·자동화 부문 책임자 John Healy가 The Robot Report 팟캐스트에서 로봇 도입 준비도를 Strategy, Shape, Scale, Safety, Skills의 다섯 축으로 살펴본 자사 보고서를 설명한다. 도입 검토 항목을 정리하는 데 참고할 수 있으나, Intel이 이 팟캐스트의 후원사이고 입력에 세부 조사 결과는 없다 [8]\"}",
+        "promptSha256": "1ba535cc50e53c168687a6da349df2ca2998108fcaa281a2e061b2fc972f6a95",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "fallback_credit": null,
+          "inference_geo": "global",
+          "input_tokens": 7857,
+          "iterations": [
+            {
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 0,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "input_tokens": 7857,
+              "model": null,
+              "output_tokens": 2181,
+              "type": "message"
+            }
+          ],
+          "output_tokens": 2181,
+          "output_tokens_details": {
+            "thinking_tokens": 290
+          },
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "validation": "calendar date is not supported by cited evidence; omit the date"
+      },
+      {
+        "stage": "draft",
+        "attempt": 2,
+        "modelVersion": "claude-opus-5-6",
+        "seconds": 12.46,
+        "raw": "{\"one_sentence_summary\":\"EU 기계 규정의 변경 기록 요구와 ROS 2 /parameter_events의 한계, Claude Desktop의 데이터 전송·수집 논란, Grok 5 비공개 베타와 River-1-Base 오픈 웨이트 공개\",\"cross_insight\":\"- 해석: 두 글 모두 Claude Desktop의 데이터 처리를 다루지만, 하나는 Sift 비콘으로 대화 제목이 전송됐다는 주장이고 다른 하나는 일부 개인 계정의 기기·시스템 정보를 수집한 테스트에 관한 것이어서 쟁점을 구분해 읽어야 한다 [5, 7]\",\"section_robotics\":\"- **EU 기계 규정의 변경 기록 의무와 ROS 2 /parameter_events의 한계**: 커뮤니티 작성자는 EU에서 판매되는 신규 기계가 소프트웨어·설정 변경 시 증거를 수집하고 안전 소프트웨어 버전 로그를 5년간 보관해야 한다고 설명하며, 근거로 Machinery Regulation 2023/1230 Annex III를 들고 관련 표준 EN 50742가 EU 공식 목록에 추가됐다고 전한다(적용 시점은 원문 참조). /parameter_events는 어떤 파라미터가 언제 바뀌었는지는 보여주지만 누가 바꿨는지는 보여주지 않고, 안전 스캐너나 안전 PLC의 변경은 대개 나타나지 않는다고 지적해 변경 이력 설계를 점검하는 데 참고할 만하다. 작성자는 이 분야에서 직접 작업 중이어서 중립적이지 않다고 밝혔다 [2]\\n- **MoveIt2 2.12.5 릴리스 (제목 기반)**: MoveIt2 저장소에서 release-2.12.5 브랜치의 PR #4127이 병합됐다. 변경 내역이 제공되지 않아 수정 사항과 호환성은 원문에서 확인해야 한다 [3]\",\"section_devtools\":\"- **Claude Desktop의 Sift 비콘 분석 자료와 로컬 캐시 점검 방법**: 저장소 작성자는 Sift의 기본 페이지뷰 비콘이 개인 대화 제목을 평문으로 받았다고 주장하며, 해당 비콘에 메시지 본문은 없었다고 밝혔다. Anthropic이 공개 Subprocessor List에 Sift를 사기·악용 탐지 용도로 기재하고 있다는 맥락도 함께 전한다. macOS에서 Claude Desktop을 사용한 사람은 자신의 로컬 캐시를 직접 확인할 수 있다고 안내하며, 입력에 독립 검증 결과는 없다 [5]\\n- **Claude Opus 5.6 사용 제한과 Claude Desktop 데이터 수집 테스트 쟁점 정리**: Hacker News 게시자는 Opus 5.6부터 외부 사용자가 최신 Opus를 LLM 사전학습 연구에 사용할 수 없다고 전하고, 민감한 연구 질문 200개 중 Opus 5.6은 50개, Opus 5.5는 11개를 거부했다는 프리프린트를 인용한다. 또 Claude Desktop의 미공개 테스트가 일부 개인 계정에서 기기·시스템 정보를 수집했으며, Anthropic이 테스트를 종료하고 데이터를 삭제 중이라고 밝히면서 코드가 필요 이상으로 광범위했음을 인정했다고 정리한다. 공식 발표가 아닌 게시자의 요약이므로 링크된 원문과 대조해 읽을 필요가 있다 [7]\\n- **Grok 5 비공개 베타와 River-1-Base 오픈 웨이트 모델**: SpaceX Super Intelligence는 Grok 5가 1.8조 파라미터의 looped transformer 모델로, 새 C++ 스택과 NVIDIA GPU 220,000개를 사용해 100조 토큰을 11일간 학습했다고 밝혔으며, 공개된 모든 모델을 능가한다는 주장은 SpaceX·Tesla 엔지니어링에 대한 회사 내부 벤치마크 기준이다. River의 River-1-Base는 2.66T 파라미터(활성 52.8B), 1M 컨텍스트 모델로 Hugging Face에 5.32 TB 크기로 공개됐고, 라이선스는 파생 모델 이름에 “River”를 명확히 포함하도록 요구한다. 글쓴이는 두 모델 모두 직접 써보지 않았다 [4]\",\"section_industry\":\"- **Intel Robotics Readiness Gap 보고서 해설 팟캐스트**: Intel의 산업용 로보틱스·자동화 부문 책임자 John Healy가 The Robot Report 팟캐스트에서 로봇 도입 준비도를 Strategy, Shape, Scale, Safety, Skills의 다섯 축으로 살펴본 자사 보고서를 설명한다. 도입 검토 항목을 정리하는 데 참고할 수 있으나, Intel이 이 팟캐스트의 후원사이고 입력에 세부 조사 결과는 없다 [8]\"}",
+        "promptSha256": "bb55f2730cb3c4a11b3582f8b19b8d432e6d7d840f88761934c676e22b6f9299",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "fallback_credit": null,
+          "inference_geo": "global",
+          "input_tokens": 9838,
+          "iterations": [
+            {
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 0,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "input_tokens": 9838,
+              "model": null,
+              "output_tokens": 1896,
+              "type": "message"
+            }
+          ],
+          "output_tokens": 1896,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "validation": "pass"
+      },
+      {
+        "stage": "review",
+        "attempt": 1,
+        "modelVersion": "claude-opus-5-6",
+        "seconds": 28.77,
+        "raw": "{\"verified\":true,\"findings\":[\"[2] 초안은 적용 시점을 '원문 참조'로 생략했으나 원문에 'From 20 January'가 명시돼 있어 '1월 20일부터'로 복원했다. 원문에 연도가 없어 연도는 추가하지 않았다.\",\"[4] Grok 5와 River-1-Base는 서로 다른 연구소의 별개 발표이므로 두 항목으로 분리했다. 출처 번호는 동일하게 [4]를 유지했다.\",\"[4] Grok 5의 회사 내부 벤치마크 주장만 있던 부분에 Artificial Analysis 점수 60(Gemini 4 Neon과 동점, OpenAI·Anthropic 최상위 모델 바로 아래)을 추가해 외부 평가와 구분했다.\",\"[4] 초안 본문에 빠져 있던 Grok 5의 비공개 베타 상태를 명시하고, River-1-Base의 학습 규모와 비용은 River 측 설명으로 표시했다.\",\"[5] 비콘에 대화 제목과 함께 계정 UUID, 대화 URL, 약 75개 지문 파라미터가 포함됐다는 작성자 주장과 CNAME cloaking 주장을 보완했다. 원본 파일·SHA-256 체크섬·점검 명령이 제공된다는 점도 추가했다.\",\"[5, 7] 관찰에서 두 출처가 다룬 데이터 수집이 같은 사안인지는 입력만으로 확인되지 않는다는 한정을 추가했다.\",\"[1]과 [6]의 제외는 타당하다고 판단해 유지했다. [1]은 포럼 운영에 대한 이의 제기이고, [6]은 개인별 선호와 경험 위주의 스레드로 재현 가능한 비교 근거가 없다.\",\"섹션 분류는 변경할 필요가 없었으며, 수집일이나 게시일을 사건 날짜로 사용한 표현은 없었다.\"],\"removed_entries\":[],\"report\":{\"one_sentence_summary\":\"EU 기계 규정의 변경 기록 요구와 ROS 2 /parameter_events의 한계, Claude Desktop의 데이터 전송·수집 논란, Grok 5 비공개 베타와 River-1-Base 오픈 웨이트 공개\",\"cross_insight\":\"- 해석: 두 글 모두 Claude Desktop의 데이터 처리를 다루지만, 하나는 Sift 비콘으로 대화 제목이 전송됐다는 주장이고 다른 하나는 일부 개인 계정의 기기·시스템 정보를 수집한 테스트에 관한 것이다. 같은 사안인지는 입력만으로 확인되지 않아 쟁점을 구분해 읽을 필요가 있다 [5, 7]\",\"section_robotics\":\"- **EU 기계 규정의 변경 기록 의무와 ROS 2 /parameter_events의 한계**: 커뮤니티 작성자는 1월 20일부터 EU에서 판매되는 신규 기계가 소프트웨어·설정 변경 시 증거를 수집하고 안전 소프트웨어 버전 로그를 5년간 보관해야 한다고 설명하며, 근거로 Machinery Regulation 2023/1230 Annex III(1.1.9, 1.2.1(f))를 들고 관련 표준 EN 50742가 EU 공식 목록에 추가됐다고 전한다. /parameter_events는 어떤 파라미터가 언제 바뀌었는지는 보여주지만 누가 바꿨는지는 보여주지 않고, 안전 스캐너나 안전 PLC의 변경은 대개 나타나지 않는다고 지적해 현장 로봇의 변경 이력 설계를 점검하는 데 참고할 만하다. 해결책을 제시하기보다 다른 개발자의 관리 방식을 묻는 글이며, 작성자는 이 분야에서 직접 작업 중이어서 중립적이지 않다고 밝혔다 [2]\\n- **MoveIt2 2.12.5 릴리스 (제목 기반)**: MoveIt2 저장소에서 release-2.12.5 브랜치의 PR #4127이 병합됐다. 입력에 변경 내역이 없어 수정 사항과 호환성은 원문에서 확인해야 한다 [3]\",\"section_devtools\":\"- **Claude Desktop의 Sift 비콘 분석 자료와 로컬 캐시 점검 방법**: 저장소 작성자는 macOS용 Claude Desktop 캐시를 근거로, CNAME cloaking으로 로드된 Sift의 페이지뷰 비콘이 개인 대화 제목을 평문으로 받았으며 계정 UUID, 대화 URL, 약 75개의 하드웨어·브라우저 지문 파라미터도 함께 담겼다고 주장한다. 해당 비콘에 메시지 본문은 없었고, Anthropic이 공개 Subprocessor List에 Sift를 사기·악용 탐지 용도로 기재하고 있다는 맥락도 밝혔다. 원본 파일과 SHA-256 체크섬, 자신의 캐시를 점검하는 명령을 제공하지만 입력에 독립 검증 결과는 없다 [5]\\n- **Claude Opus 5.6 사용 제한과 Claude Desktop 데이터 수집 테스트 쟁점 정리**: Hacker News 게시자는 Opus 5.6부터 외부 사용자가 최신 Opus를 LLM 사전학습 연구에 사용할 수 없다고 전하고, 민감한 연구 질문 200개 중 Opus 5.6은 50개, Opus 5.5는 11개를 거부했다는 프리프린트를 인용한다. 또 Claude Desktop의 미공개 테스트가 일부 개인 계정에서 기기·시스템 정보를 수집했으며, Anthropic이 테스트를 종료하고 데이터를 삭제 중이라고 밝히면서 코드가 필요 이상으로 광범위했음을 인정했다고 정리한다. 공식 발표가 아닌 게시자의 요약이므로 링크된 원문과 대조해 읽을 필요가 있다 [7]\\n- **River-1-Base 오픈 웨이트 모델 공개**: River의 River-1-Base는 2.66T 파라미터(활성 52.8B), 1M 컨텍스트 모델로 Hugging Face에 5.32 TB 크기로 공개됐으며, 라이선스는 파생 모델 이름에 “River”를 명확히 포함하도록 요구한다. River 측은 4명이 약 60일간 NVIDIA GB300 GPU로 구축했고, 약 1.38M GPU-hours에 시간당 $5.45의 예시 시세를 적용하면 총 약 $7.5M이 들었다고 설명한다. 글쓴이 Simon Willison은 아직 직접 써보지 않았다 [4]\\n- **Grok 5 비공개 베타와 학습 규모 공개**: SpaceX Super Intelligence는 Grok 5가 100조 토큰으로 학습한 1.8조 파라미터의 looped transformer 모델이며, 새 C++ 스택을 사용한 첫 모델로 NVIDIA GPU 220,000개에서 11일간 학습했다고 밝혔다. 공개된 모든 모델을 능가한다는 주장은 SpaceX·Tesla 엔지니어링에 대한 회사 내부 벤치마크 기준이고, Artificial Analysis 점수는 60으로 Gemini 4 Neon과 같으며 OpenAI와 Anthropic의 최상위 모델보다는 약간 낮다. 현재 비공개 베타여서 글쓴이도 접근하지 못했다 [4]\",\"section_industry\":\"- **Intel Robotics Readiness Gap 보고서 해설 팟캐스트**: Intel의 산업용 로보틱스·자동화 부문 VP 겸 GM John Healy가 The Robot Report 팟캐스트에서 로봇 도입 준비도를 Strategy, Shape, Scale, Safety, Skills의 다섯 축으로 살펴본 자사 보고서를 설명한다. 도입 검토 항목을 정리하는 데 참고할 수 있으나, Intel이 이 팟캐스트의 후원사이고 입력에 세부 조사 결과는 없다 [8]\"}}",
+        "promptSha256": "e85de462c0f021f4e124938c77d47b873c755bf8a06285d14dadf4023b89c1a3",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "fallback_credit": null,
+          "inference_geo": "global",
+          "input_tokens": 26632,
+          "iterations": [
+            {
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 0,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "input_tokens": 26632,
+              "model": null,
+              "output_tokens": 3971,
+              "type": "message"
+            }
+          ],
+          "output_tokens": 3971,
+          "output_tokens_details": {
+            "thinking_tokens": 994
+          },
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "validation": "calendar date is not supported by cited evidence; omit the date"
+      },
+      {
+        "stage": "review",
+        "attempt": 2,
+        "modelVersion": "claude-opus-5-6",
+        "seconds": 20.9,
+        "raw": "{\"verified\":true,\"findings\":[\"[2] 이전 출력에서 복원했던 구체적인 적용 날짜를 삭제했다. 원문에 연도가 없어 달력 날짜로 확정할 수 없으므로 '적용 시점은 원문 참조'로 표시했다.\",\"[4] Grok 5와 River-1-Base는 서로 다른 연구소의 별개 발표이므로 두 항목으로 분리했다. 출처 번호는 동일하게 [4]를 유지했다.\",\"[4] Grok 5의 회사 내부 벤치마크 주장만 있던 부분에 Artificial Analysis 점수 60(Gemini 4 Neon과 동점, OpenAI·Anthropic 최상위 모델 바로 아래)을 추가해 외부 평가와 구분했다.\",\"[4] 초안 본문에 빠져 있던 Grok 5의 비공개 베타 상태를 명시하고, River-1-Base의 학습 규모와 비용은 River 측 설명으로 표시했다.\",\"[5] 비콘에 대화 제목과 함께 계정 UUID, 대화 URL, 약 75개 지문 파라미터가 포함됐다는 작성자 주장과 CNAME cloaking 주장을 보완했다. 원본 파일·SHA-256 체크섬·점검 명령이 제공된다는 점도 추가했다.\",\"[5, 7] 관찰에서 두 출처가 다룬 데이터 수집이 같은 사안인지는 입력만으로 확인되지 않는다는 한정을 추가했다.\",\"[1]과 [6]의 제외는 타당하다고 판단해 유지했다. [1]은 포럼 운영에 대한 이의 제기이고, [6]은 개인별 선호와 경험 위주의 스레드로 재현 가능한 비교 근거가 없다.\",\"섹션 분류는 변경할 필요가 없었으며, 최종 리포트에는 사건 날짜를 쓰지 않았다.\"],\"removed_entries\":[],\"report\":{\"one_sentence_summary\":\"EU 기계 규정의 변경 기록 요구와 ROS 2 /parameter_events의 한계, Claude Desktop의 데이터 전송·수집 논란, Grok 5 비공개 베타와 River-1-Base 오픈 웨이트 공개\",\"cross_insight\":\"- 해석: 두 글 모두 Claude Desktop의 데이터 처리를 다루지만, 하나는 Sift 비콘으로 대화 제목이 전송됐다는 주장이고 다른 하나는 일부 개인 계정의 기기·시스템 정보를 수집한 테스트에 관한 것이다. 같은 사안인지는 입력만으로 확인되지 않아 쟁점을 구분해 읽을 필요가 있다 [5, 7]\",\"section_robotics\":\"- **EU 기계 규정의 변경 기록 의무와 ROS 2 /parameter_events의 한계**: 커뮤니티 작성자는 EU에서 판매되는 신규 기계가 소프트웨어·설정 변경 시 증거를 수집하고 안전 소프트웨어 버전 로그를 5년간 보관해야 한다고 설명하며, 근거로 Machinery Regulation 2023/1230 Annex III를 들고 관련 표준 EN 50742가 EU 공식 목록에 추가됐다고 전한다(적용 시점은 원문 참조). /parameter_events는 어떤 파라미터가 언제 바뀌었는지는 보여주지만 누가 바꿨는지는 보여주지 않고, 안전 스캐너나 안전 PLC의 변경은 대개 나타나지 않는다고 지적해 현장 로봇의 변경 이력 설계를 점검하는 데 참고할 만하다. 해결책을 제시하기보다 다른 개발자의 관리 방식을 묻는 글이며, 작성자는 이 분야에서 직접 작업 중이어서 중립적이지 않다고 밝혔다 [2]\\n- **MoveIt2 2.12.5 릴리스 (제목 기반)**: MoveIt2 저장소에서 release-2.12.5 브랜치의 PR #4127이 병합됐다. 입력에 변경 내역이 없어 수정 사항과 호환성은 원문에서 확인해야 한다 [3]\",\"section_devtools\":\"- **Claude Desktop의 Sift 비콘 분석 자료와 로컬 캐시 점검 방법**: 저장소 작성자는 macOS용 Claude Desktop 캐시를 근거로, CNAME cloaking으로 로드된 Sift의 페이지뷰 비콘이 개인 대화 제목을 평문으로 받았으며 계정 UUID, 대화 URL, 약 75개의 하드웨어·브라우저 지문 파라미터도 함께 담겼다고 주장한다. 해당 비콘에 메시지 본문은 없었고, Anthropic이 공개 Subprocessor List에 Sift를 사기·악용 탐지 용도로 기재하고 있다는 맥락도 밝혔다. 원본 파일과 SHA-256 체크섬, 자신의 캐시를 점검하는 명령을 제공하지만 입력에 독립 검증 결과는 없다 [5]\\n- **Claude Opus 5.6 사용 제한과 Claude Desktop 데이터 수집 테스트 쟁점 정리**: Hacker News 게시자는 Opus 5.6부터 외부 사용자가 최신 Opus를 LLM 사전학습 연구에 사용할 수 없다고 전하고, 민감한 연구 질문 200개 중 Opus 5.6은 50개, Opus 5.5는 11개를 거부했다는 프리프린트를 인용한다. 또 Claude Desktop의 미공개 테스트가 일부 개인 계정에서 기기·시스템 정보를 수집했으며, Anthropic이 테스트를 종료하고 데이터를 삭제 중이라고 밝히면서 코드가 필요 이상으로 광범위했음을 인정했다고 정리한다. 공식 발표가 아닌 게시자의 요약이므로 링크된 원문과 대조해 읽을 필요가 있다 [7]\\n- **River-1-Base 오픈 웨이트 모델 공개**: River의 River-1-Base는 2.66T 파라미터(활성 52.8B), 1M 컨텍스트 모델로 Hugging Face에 5.32 TB 크기로 공개됐으며, 라이선스는 파생 모델 이름에 “River”를 명확히 포함하도록 요구한다. River 측은 4명이 약 60일간 NVIDIA GB300 GPU로 구축했고, 약 1.38M GPU-hours에 시간당 $5.45의 예시 시세를 적용하면 총 약 $7.5M이 들었다고 설명한다. 글쓴이 Simon Willison은 아직 직접 써보지 않았다 [4]\\n- **Grok 5 비공개 베타와 학습 규모 공개**: SpaceX Super Intelligence는 Grok 5가 100조 토큰으로 학습한 1.8조 파라미터의 looped transformer 모델이며, 새 C++ 스택을 사용한 첫 모델로 NVIDIA GPU 220,000개에서 11일간 학습했다고 밝혔다. 공개된 모든 모델을 능가한다는 주장은 SpaceX·Tesla 엔지니어링에 대한 회사 내부 벤치마크 기준이고, Artificial Analysis 점수는 60으로 Gemini 4 Neon과 같으며 OpenAI와 Anthropic의 최상위 모델보다는 약간 낮다. 현재 비공개 베타여서 글쓴이도 접근하지 못했다 [4]\",\"section_industry\":\"- **Intel Robotics Readiness Gap 보고서 해설 팟캐스트**: Intel의 산업용 로보틱스·자동화 부문 VP 겸 GM John Healy가 The Robot Report 팟캐스트에서 로봇 도입 준비도를 Strategy, Shape, Scale, Safety, Skills의 다섯 축으로 살펴본 자사 보고서를 설명한다. 도입 검토 항목을 정리하는 데 참고할 수 있으나, Intel이 이 팟캐스트의 후원사이고 입력에 세부 조사 결과는 없다 [8]\"}}",
+        "promptSha256": "7b2309562fe4b8245c225c9c2523c318c57f22bc9bc290e241856e4498bdf32a",
+        "usage": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "fallback_credit": null,
+          "inference_geo": "global",
+          "input_tokens": 29699,
+          "iterations": [
+            {
+              "cache_creation": {
+                "ephemeral_1h_input_tokens": 0,
+                "ephemeral_5m_input_tokens": 0
+              },
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "input_tokens": 29699,
+              "model": null,
+              "output_tokens": 3228,
+              "type": "message"
+            }
+          ],
+          "output_tokens": 3228,
+          "output_tokens_details": {
+            "thinking_tokens": 271
+          },
+          "server_tool_use": null,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "validation": "pass"
+      }
+    ],
+    "completedAt": "2027-01-01T01:52:13.260492+00:00"
+  },
+  "selectedItems": [
+    {
+      "title": "How do you keep track of changes to a robot's safety settings in the field?",
+      "link": "https://discourse.openrobotics.org/t/how-do-you-keep-track-of-changes-to-a-robots-safety-settings-in-the-field/61687",
+      "summary": "From 20 January, new machines sold in the EU must collect evidence when their software or configuration is changed, and keep a log of safety software versions for five years (Machinery Regulation 2023/1230, Annex III, 1.1.9 and 1.2.1(f)). On 31 December a standard on this, EN 50742, was added to the EU’s official list. I found nothing about it here, so I’m sharing it. In ROS 2, /parameter_events shows which parameter changed and when, but not who changed it. A change in a safety scanner or safety PLC usually doesn’t show up there at all. How do you handle this today? Say a technician changes a scanner field or a speed limit on a robot that is already at a customer. Where is that written down, and could you still find it in two years? I’m working on something in this area myself, so I’m not neutral. I’m not posting a link, I just want to hear how others do it. 1 post - 1 participant Read full topic",
+      "publishedAt": "2026-12-31T14:31:38+00:00",
+      "updatedAt": "2026-12-31T14:31:38+00:00",
+      "source": "ROS2 Discourse",
+      "section_hint": "로보틱스",
+      "articleText": "How do you keep track of changes to a robot's safety settings in the field? - Projects - Open Robotics Discourse How do you keep track of changes to a robot's safety settings in the field? Projects altunbulakemre75 December 31, 2026, 2:31pm 1 From 20 January, new machines sold in the EU must collect evidence when their software or configuration is changed, and keep a log of safety software versions for five years (Machinery Regulation 2023/1230, Annex III, 1.1.9 and 1.2.1(f)). On 31 December a standard on this, EN 50742, was added to the EU’s official list. I found nothing about it here, so I’m sharing it. In ROS 2, /parameter_events shows which parameter changed and when, but not who changed it. A change in a safety scanner or safety PLC usually doesn’t show up there at all. How do you handle this today? Say a technician changes a scanner field or a speed limit on a robot that is already at a customer. Where is that written down, and could you still find it in two years? I’m working on something in this area myself, so I’m not neutral. I’m not posting a link, I just want to hear how others do it. Related topics Topic Replies Views Activity The accountability gap in ROS2: where does \"why did the robot do that?\" get answered? ROS General 20 915 December 31, 2026 CRA reporting starts tomorrow. How do you tell an exploited vulnerability from a normal robot failure inside 24 hours? ROS General 0 93 September 14, 2026 `runtime_integrity`: execution-integrity evidence for Nav2 AMRs under EU AI Act logging / oversight pressure Projects navigation , safety , compliance 4 228 August 27, 2026 knoblog: a changelog of default-parameter changes from git history (Nav2, PX4, ArduPilot), feedback wanted Projects 0 105 October 10, 2026 Kyvern: signed, verifiable records of why your robot did what it did (ROS 2 example) Projects 0 79 October 8, 2026",
+      "articleUrl": "https://discourse.openrobotics.org/t/how-do-you-keep-track-of-changes-to-a-robots-safety-settings-in-the-field/61687",
+      "articleFetchedAt": "2027-01-01T01:50:20.023400+00:00",
+      "articleStatus": "fetched",
+      "citationIndex": 2
+    },
+    {
+      "title": "MoveIt2 Merge pull request #4127 from moveit/release-2.12.5",
+      "link": "https://github.com/moveit/moveit2/releases/tag/2.12.5",
+      "summary": "Release 2.12.5",
+      "source": "GitHub (MoveIt2)",
+      "updatedAt": "2026-12-31T16:11:26+00:00",
+      "releaseTag": "2.12.5",
+      "isPrerelease": false,
+      "section_hint": "로보틱스",
+      "articleStatus": "unavailable:HTTPError",
+      "citationIndex": 3
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rac",
+      "publishedAt": "2026-12-31T23:33:36+00:00",
+      "updatedAt": "2026-12-31T23:33:36+00:00",
+      "source": "Simon Willison",
+      "section_hint": "AI",
+      "articleText": "Grok 5 and River-1-Base Simon Willison’s Weblog Newsletter Sponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud Grok 5 and River-1-Base 31st December 2026 It’s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this year—the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic’s best models. Their score of 60 is 25 points higher than SpaceX’s previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. The model is currently in a closed beta, and I’ve not been able to access it myself. And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River’s CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a “2.66T-parameter open-weight model (52.8B active, 1M context)”: Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it’s released under an open weight license that requires that any downstream model clearly carry “River” in its name. I haven’t tried River-1 yet either—I’m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant. It’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab. Posted 31st December 2026 at 11:33 pm · Follow me on Mastodon , Bluesky , Twitter or subscribe to my newsletter More recent articles Datasette video advent calendar retrospective - 29th December 2026 Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026 GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 This is Grok 5 and River-1-Base by Simon Willison, posted on 31st December 2026 . ai 2,374 generative-ai 2,108 llms 2,072 training-data 69 grok 16 llm-release 248 xai 14 Previous: Datasette video advent calendar retrospective Monthly briefing Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments. Pay me to send you less! Sponsor & subscribe Disclosures Colophon © 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026",
+      "articleUrl": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "articleFetchedAt": "2027-01-01T01:50:19.819961+00:00",
+      "articleStatus": "fetched",
+      "citationIndex": 4
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "",
+      "publishedAt": "2026-12-31T16:22:24+00:00",
+      "updatedAt": "2026-12-31T16:22:24+00:00",
+      "source": "HackerNews",
+      "section_hint": "AI",
+      "articleText": "main Branches Tags Go to file Code Open more actions menu Latest commit History 1 Commit 1 Commit Folders and files Name Name Last commit message Last commit date 198745b96454e578_0 198745b96454e578_0 2fc9766c30157916_0 2fc9766c30157916_0 README.md README.md SHA256SUMS.txt SHA256SUMS.txt View all files Repository files navigation Raw Claude Desktop Cache Evidence: Sift Science (s-cdn.anthropic.com ) Unedited Chromium Simple Cache (*_0 ) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data ) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com ) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints. Context: Anthropic lists Sift on its public Subprocessor List for \"Fraud and abuse detection.\" What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com , and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was not in this beacon. I chose this particular beacon file among many for illustrative purposes. This beacon file does not represent the most sensitive information of mine that was sent to Sift. Files Included File Size SHA-256 What It Contains 198745b96454e578_0 6,437 B ccc793dd6ed197c16f9cdf82435b9e3a77eacec06779a955d269728b92145d0c Raw HTTP/1.1 200 beacon response (2026-09-11 20:46:34 GMT ) from https://s-cdn.anthropic.com/images/497750.gif carrying t=B12%20and%20pins%20and%20needles%20relief%20-%20Claude , /chat/<uuid> , account/session IDs (ui , uu , S ), ~75 fingerprint params, 1×1 GIF89a body, and embedded Sift Science, Inc. DigiCert TLS certificate chain. 2fc9766c30157916_0 25,301 B 6c5d32245caddeb4190a95ea18685689c6baebcce3290d45fe22eb02c75ebd5f Raw cached https://s-cdn.anthropic.com/s.js (2026-11-24 , gzip-compressed Sift script bundling fingerprintjs2 + hexagon-analytics.com ) with embedded Sift Science, Inc. TLS cert chain. SHA256SUMS.txt 170 B — Checksums for both raw files. Verify These Files Locally # 1. Verify hashes shasum -a 256 -c SHA256SUMS.txt # 2. Inspect outbound URL, HTTP 200 response, and Sift Science TLS cert in the raw beacon strings 198745b96454e578_0 | grep -E ' s-cdn\\.anthropic\\.com|HTTP/1\\.1|Sift Science|hexagon-cdn' # 3. Decompress and inspect the cached s-cdn.anthropic.com/s.js header (FingerprintJS2 + Sift) python3 -c ' import zlib; d=open(\"2fc9766c30157916_0\",\"rb\").read(); print(zlib.decompressobj(16+zlib.MAX_WBITS).decompress(d[d.find(b\"\\x1f\\x8b\\x08\"):]).decode()[:600])' Check Your Own Mac (Claude Desktop) Anyone who has used Claude Desktop on macOS can independently check their own local cache: grep -a -r -l ' s-cdn.anthropic.com/images/' ~ /Library/\" Application Support\" /Claude/Cache/Cache_Data | head -n 1 | xargs -I {} strings \" {}\" | grep -E ' s-cdn\\.anthropic\\.com/images/|HTTP/1\\.1|Sift Science|hexagon-cdn' Note: If you share your own terminal output publicly, scrub S= , ui= , and uu= first (append | sed -E 's/([?&](S|ui|uu)=)[^&]*/\\1<REDACTED>/g' ). About No description, website, or topics provided. Resources Readme Activity Stars 492 stars Watchers 2 watching Forks 32 forks Report repository Releases Packages Contributors",
+      "articleUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "articleFetchedAt": "2027-01-01T01:50:20.252342+00:00",
+      "articleStatus": "fetched",
+      "citationIndex": 5
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "link": "https://news.ycombinator.com/item?id=51140488",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:58:38+00:00",
+      "updatedAt": "2026-12-31T23:58:38+00:00",
+      "source": "HackerNews",
+      "section_hint": "AI",
+      "articleText": "Ask HN: What explains Anthropic's recent string of unpopular decisions? | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What explains Anthropic's recent string of unpopular decisions? 58 points by george_max 1 hour ago | past | favorite | 63 comments Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" (https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK (https://x.com/edwinarbus/status/2137292865768436062 ). - Anthropic ran an undisclosed test in Claude Desktop (https://support.claude.com/en/articles/19289096-removing-a-f... ) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it (https://x.com/WildVariable01/status/2137028909870858703 ), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary. - Anthropic expanded its safeguards (https://www.anthropic.com/news/claude-opus-5-6 ). This blocks legitimate work (https://news.ycombinator.com/item?id=50968353 ), and a preprint (https://arxiv.org/abs/2612.42575 ) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5. - Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research (https://www.anthropic.com/news/expanding-safeguards-ai-resea... ), but Anthropic's internal research models have no such limit. Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs. What do you think is driving this? Is it a change in direction? crazygringo 56 minutes ago | next [–] I don't think it's anything to do with Anthropic, but rather just news fads and people \"piling on\" and looking for things. A while ago everybody hated OpenAI and loved Anthropic. Then, the public's anger moved over to Jensen Huang. Now, all the hate is going to Anthropic. They're just fads of public attention. This particular one seems like it was triggered by the 5.6 model safeguards which really annoyed people (myself included). Then people join the Anthropic hate-train and hype up anything and everything else they can find. I'm quite sure that OpenAI, Google/Gemini, and Anthropic are all doing roughly equal numbers of bad things. They just do them at different times so the hate bounces around between them in waves. The recent bad news around Anthropic is more about news cycles than anything else. The root cause is that corporations are made of people, and people don't have perfect judgment and they make mistakes. And the faster a corporation or division is growing (which applies to all three companies), the more mistakes get made. Yes Anthropic's team (leadership) is intelligent and capable, but Dario doesn't know about every decision being made underneath him, nor could he, and he's a fallible human being himself. And you know how people love to empower engineers and have them move quickly? Well that also means they're empowered to make some dumb decisions that don't get the proper oversight. But I see no evidence of it being any change in direction, it's just what happens with corporations, especially corporations growing quickly. reply saimiam 46 minutes ago | parent | next [–] The news cycle didn’t make their employee say that future leaders don’t have to be human. While it is true that nowadays all attention is manufactured/algorithmically produced, anthropic’s recent missteps are highly noticeable own goals. reply crazygringo 16 minutes ago | root | parent | next [–] No, but it gave media attention to him saying that, when it might have been just another boneheaded tweet that might have otherwise been ignored -- because he's just a random employee at Anthropic, not part of leadership or anything, and was speaking personally rather than for the company. It's not even an \"own goal\", it's just a random comment in someone's personal capacity. That's exactly what I'm talking about. When something feeds into the current narrative it gets amplified, when it's not part of the current narrative it's much more likely to just be ignored. reply whamlastxmas 45 minutes ago | parent | prev | next [–] Strongly agree with this. The things that people pile onto Anthropic or Grok or literally anything else in life is stuff that many many more people are doing that get zero attention or outrage. There's also a lot of other influences at play, including astroturfing, for any wide variety of reasons. Any time I see someone saying they'll never give a certain business money ever again, for whatever stated reason, it's almost always a reason that applies in at least a semi-meaningful way to the competition they'd be giving their business to instead. reply kadhirvelm 1 hour ago | prev | next [–] I think that Anthropic as a company doesn’t have any central coordination of these things. They haven’t been around long enough to really figure out corporate strategy like that. My understanding is each individual gets a lot of say in what happens so I think what we’re seeing is a bunch of individuals getting to do whatever they think is best, fueled by unlimited tokens, pushed out with a giant distribution machine. The end result seems to be a tonnn of stuff getting shipped, some of which is bad, which gets more attention than all the other stuff reply npunt 1 hour ago | parent | next [–] Layered on top of the AI aspect, its a sign of a new-ish company in its tween/teen years, still building coordination processes and learning hard lessons why having process matters. The pirates haven't become a navy quite yet, to use a Levchin-ism. reply a-dub 29 minutes ago | prev | next [–] lots of people involved in ai say silly things on the internet (as did employees of pre-ai saas and consumer internet service companies), most commercial software is loaded with invasive telemetry and anthropic in particular has been forthright about being aggressive with usage and abuse filters as these apply to their safety principles (how these are also convenient from a competitive standpoint has been written about ad nauseam, although there are plenty of other models one can use for this). i would say the big change is public perception because of the large ipo and overall growing critical focus on agi more broadly. i also wouldn't be surprised if they had to block the pre training stuff because it was something like their first coding use case and someone probably noticed that it was hard to not end up with most of the anthropic pretraining pipeline from very basic prompts. reply dcastm 48 minutes ago | prev | next [–] I think it’s a mix of two things: 1. Anthopic trying to build a moat through regulatory capture. Why would Sam McCandlish publicly announce restrictions on Claude’s use for certain types of AI research when Anthropic could’ve just implemented them quietly? I think this announcement and all the crypto stuff serves the purpose of pushing regulators and making it hard for competitors to catch up. 2. Schadenfreude. Anthropic made a ton of money in the IPO, and some people are now rooting for it to fail. As a result, they scrutinize everything Anthropic does, actively dig for issues, and loudly complain the moment it makes a mistake. reply bita_nidir 1 hour ago | prev | next [–] Feels to me like they're betting the farm. As a thought experiment, if you think about Anthropic/Claude as an intelligent being then the future is, interesting? Amodei as said he consults with Claude before big decisions. There you have a human agent doing AI's bidding, hooked up to a feedback loop in RSI. We barely understand some of Claude's output. I don't think it's long until we become the equivalent of monkeys, and see how we treat monkeys. reply Avicebron 1 hour ago | parent | next [–] I strongly recommend you translate and read Frng Ji's post https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w For context he's a smart dude, developed Black Myth: Wukong reply dv_dt 35 minutes ago | parent | prev | next [–] it looks to me more like a variation of AI cult like induced collective psychosis reply deadbabe 1 hour ago | parent | prev | next [–] Do we not treat monkeys well? reply malfist 1 hour ago | parent | prev | next [–] > Amodei as said he consults with Claude before big decisions. He also said he consults with his horse. Take that for what you will reply toss1 2 minutes ago | root | parent | next [–] And enough people consult with rubber ducks that \"Rubber Ducking\" is a thing. Bouncing ideas off a null partner often has it's uses, and the things Amodei mentioned about Claude are also things I've found useful, such as having it provide items and perspectives I haden't yet thought of. It's not like taking instructions from a master, so much as consulting a complete book, at least as far as I've heard about how he uses Claude. Anyone else know more detail of how Amodei uses Claude? reply cyberpunk 55 minutes ago | root | parent | prev | next [–] Ozzy Osbourne consulted with a horse once, seemingly, gave him some good advice. reply ghhrasdt 1 hour ago | prev | next [–] Having worked for similarly disjoint and screwed up orgs, it’s probably an onnishambles behind the scenes. That’s a combination of immature leadership and far too rapid growth. Leads to bad decisions or decisions with no oversight. reply jnwatson 45 minutes ago | parent | next [–] Multiply that by being able to ship stuff very quickly means that their human strategic capacity is now their bottleneck. Internal controls for most companies are humans talking to humans. That gets overwhelmed when implementation time is close to 0. If you've ever set an agent on a task and had it work on the wrong thing for several hours before you noticed, well that's most of Anthropic now. reply ghhrasdt 44 minutes ago | root | parent | next [–] Hurtling off a cliff without any sense of control. reply altairprime 1 hour ago | prev | next [–] They believe their ethics take precedence over society’s, just as Google once did. reply iterance 31 minutes ago | prev | next [–] Institutions take 10-20 years to develop the basic survival and behavioral instincts that prevent them from doing stuff like this. Anthropic outgrew its internal institutional development. Besides, Anthropic has been making errors the whole way - see the debacle with the Trump admin. They just have more visibility and more financial runway to make mistakes than is typical. (Their mistakes are also more egregious than usual due to, I believe, unsound first principles.) Leaders capable of executing that pace of institutional development in just a few years are rare and usually the skill is not so urgently necessary. Amodei does not have this skill, though he clearly has others. And Anthropic has no easy access to institutional lessons either. The typical ways to leverage them on a short time scale are by either importing an established leader's existing culture or by relying on industry norms. But Anthropic is Amodei's first company and it was specifically established to run against industry expectations and norms. reply amelius 45 minutes ago | prev | next [–] Explanation: they figured that they can get away with it because only 0.1% of users are complaining anyway and they do so from within an echo chamber so people barely even notice it. reply saimiam 51 minutes ago | prev | next [–] They are internally run by AI with very few humans in the loop. They have seen stuff AI can do. They don’t think they have to bow down to the tyranny of the masses by conforming to human mores and governments. reply jkoal73 58 minutes ago | prev | next [–] They have all",
+      "articleUrl": "https://news.ycombinator.com/item?id=51140488",
+      "articleFetchedAt": "2027-01-01T01:50:20.299260+00:00",
+      "articleStatus": "fetched",
+      "citationIndex": 7
+    },
+    {
+      "title": "Is your organization ready for robots?",
+      "link": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+      "summary": "John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report. The post Is your organization ready for robots? appeared first on The Robot Report .",
+      "publishedAt": "2026-12-31T21:14:21+00:00",
+      "updatedAt": "2026-12-31T21:14:21+00:00",
+      "source": "The Robot Report",
+      "section_hint": "트렌드",
+      "articleText": "Episode Notes Share The Robot Report Podcast · Is your organization ready for robots? In Episode 276 of The Robot Report Podcast , we talk with John Healy, VP and GM, Industrial Robotics and Automation, Intel John Healy, VP and GM, Industrial Robotics and Automation, Intel John V. Healy is vice president and general manager of Intel Corporation’s Industrial and Robotics Division, where he leads strategy and solutions for manufacturing, industrial automation, energy, and robotics, with a focus on edge AI and business outcomes. With more than 30 years of technology industry experience, Healy has held leadership roles spanning engineering, product management, software-defined infrastructure, and business strategy. Since joining Intel in 2001, he has led several global engineering and business organizations. He holds a bachelor’s degree in electronic engineering and telecommunications from the University of Limerick and is a chartered engineer in Ireland and Europe. Related The 2026 robotics year in review In the interview, John shares details from Intel’s recent Robotics Readiness Gap Report. The report looks at the five pillars of readiness for robotics adoption: Sponsored 1. Strategy 2. Shape 3. Scale 4. Safety 5. Skills You can download a copy of the report here: www.intel.com/content/www/us/en/…readiness-gap.html Get stories like this in your inbox every week. The Robot Report eNewsletter, free. Get the newsletter Show timeline 3:28 – John Healy , VP and GM, Industrial Robotics and Automation, Intel Sponsors The future of robotics isn’t just about building smarter machines. It’s about making them work in the real world. Intel is helping developers and businesses move from prototype to production with an open, scalable robotics platform that brings AI inference, sensing, and real-time control together. From intelligent automation to advanced Physical AI, Intel provides the compute, software, and ecosystem to help turn robotics innovation into real-world impact. Explore what’s possible at intel.com/robotics Smarter robots start with better data. And the most effective data infrastructure for today’s physical AI systems is powered by LatentWorlds. While other companies build new models, LatentWorlds helps gather, store, stream, and process the data that underpins them. The LatentWorlds data layer allows robotics teams to learn from more real-world data, accelerate model development, and speed up product development. Visit LatentWorlds.ai to discover data infrastructure for physical AI. To learn how you can sponsor a future episode of The Robot Report Podcast, contact Jami Brownlee at [email protected] Would you like to be a guest on a future episode? Contact Mike Oitzman at [email protected] Submit your innovation now! Topics Artificial Intelligence , Development Tools / SDKs / Libraries , News , Opinion , Podcast , Research , The Robot Report , The Robot Report Intel More from The Robot Report Podcast View all Podcast The 2026 robotics year in review Podcast The hidden data problem holding back physical AI Sponsored Podcast Put the right intelligence in the right place Podcast How Generative Bionics built a humanoid robot in six months Podcast How Vention is cutting factory programming from weeks to minutes Podcast The hidden reason most robots fail on the factory floor Sponsored The Robot Report Podcast Follow the show The Robot Report Podcast New episodes wherever you listen. Apple Podcasts → Spotify → Amazon Music → Sponsored Subscribe today Free eNewsletter and digital issues Sponsored Sponsored placeholder for podcast sticky mini player The Robot Report eNewsletter The week in commercial robotics, in your inbox. Robotics news, funding and deployments, picked by our editors. Free, and easy to unsubscribe.",
+      "articleUrl": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+      "articleFetchedAt": "2027-01-01T01:50:20.280683+00:00",
+      "articleStatus": "fetched",
+      "citationIndex": 8
+    }
+  ]
+}

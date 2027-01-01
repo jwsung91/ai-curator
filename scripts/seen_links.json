@@ -1,25 +1,4 @@
 {
-  "2026-12-09": [
-    "https://discourse.openrobotics.org/t/rover-an-indoor-object-search-robot-on-ros-2-humble-with-the-safety-veto-kept-outside-ros-now-driving-itself-in-a-real-home/60742",
-    "https://discourse.openrobotics.org/t/ros2-openvino-toolkit-2026-5-openvino-inference-pipelines-for-ros-2-humble-jazzy-and-lyrical-on-intel-cpu-gpu-and-npu/60730",
-    "https://discourse.openrobotics.org/t/sbom-generation-for-ros-2-packages-existing-initiatives-and-collaboration-opportunities/60731",
-    "https://discourse.openrobotics.org/t/ros2gen-automatic-cmakelists-txt-package-xml-and-setup-py-for-ros-2/60707",
-    "https://github.com/ros2/launch/releases/tag/3.9.10",
-    "https://openai.com/index/vulnerability-response-with-ai",
-    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "https://openai.com/index/millennium-expands-openai-access",
-    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "https://simonwillison.net/2026/Dec/8/earshot/",
-    "https://simonwillison.net/2026/Dec/8/anthropic/",
-    "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-    "https://github.com/BerriAI/litellm/releases/tag/v1.113.0",
-    "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
-    "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
-    "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
-    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
-  ],
   "2026-12-10": [
     "https://discourse.openrobotics.org/t/running-the-universal-robots-ros-2-driver-on-the-camera-oak-4-lite-tof-on-a-ur7e-wrist/60761",
     "https://discourse.openrobotics.org/t/open-robotics-joins-the-space-grade-linux-foundation/60782",
@@ -240,5 +219,15 @@
     "https://simonwillison.net/2026/Dec/30/helen-toner/",
     "https://www.jonathanlhuang.com/llms/",
     "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
+  ],
+  "2027-01-01": [
+    "https://discourse.openrobotics.org/t/my-discourse-thread-has-been-flaghed-as-spam/61679",
+    "https://discourse.openrobotics.org/t/how-do-you-keep-track-of-changes-to-a-robots-safety-settings-in-the-field/61687",
+    "https://github.com/moveit/moveit2/releases/tag/2.12.5",
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://news.ycombinator.com/item?id=51139409",
+    "https://news.ycombinator.com/item?id=51140488",
+    "https://www.therobotreport.com/is-your-organization-ready-for-robots/"
   ]
 }
